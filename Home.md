@@ -1,6 +1,6 @@
 ## Welcome to the Serial Monitor Project wiki!
 
-Documentation for the project will we located here as it is written.
+Documentation for the project will we located here as it is written. [Updates](https://github.com/hampussandberg/Serial-Monitor-Project/wiki#updates) are available on the bottom of this page.
 
 ### Introduction
 This project is aiming to create a serial monitor for displaying data from various serial ports. The came from my recent purchase of a [Rigol DG1032Z](http://www.rigolna.com/products/waveform-generators/dg1000z/dg1032z/), which is an Arbitrary Waveform Function Generator. I started thinking what other types of equipment I could need in my electronics lab to help me with my projects. One thing that came to mind was this serial monitor which you can connect to for example the TX and RX pins of an Arduino and don't have to open up the Arduino Enviroment and the serial monitor there.  
