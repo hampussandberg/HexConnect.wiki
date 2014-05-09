@@ -8,3 +8,6 @@ To get the fastest frame update as possible the parallell 16-bit 8080 interface 
 
 ## Capacitive Touch
 The LCD module is using the FT5206 IC ([datasheet](http://www.buydisplay.com/download/ic/FT5206.pdf)) for the capacitive touch panel.
+
+## Resistive Touch
+A good thing about [this LCD](http://www.buydisplay.com/default/7-inch-lcd-module-capacitive-touch-screen-panel-i2c-spi-serial) is that one can choose a resistive touch panel as well. To interface with the touch panel one simply send some commands to the [RA8875 controller](http://www.buy-display.com/download/ic/RA8875.pdf) which has built in support for this type of panel. It will therefore not require any change in the hardware, only some extra software.
