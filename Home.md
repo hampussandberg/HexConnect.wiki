@@ -9,10 +9,10 @@ Inspiration was also taken from the oscilloscope I have, a [Rigol DS1052E](http:
 
 ### Specifications
 The serial monitor should be able to listen/display to these serial interfaces:
-* UART at TTL-levels
-* RS232
-* CAN
-* I2C
+* [UART](http://en.wikipedia.org/wiki/Uart) at TTL-levels
+* [RS232](http://en.wikipedia.org/wiki/Rs232)
+* [CAN](http://en.wikipedia.org/wiki/Controller_area_network)
+* [I2C](http://en.wikipedia.org/wiki/I2C)
 
 
 ### Hardware
