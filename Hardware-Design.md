@@ -40,7 +40,7 @@ The outputs are controlled by a relay to be able to disconnect the device comple
 </p>
 
 **Termination:**  
-On a CAN bus there has to be a termination resistor in each end of the bus with a typical value of around 120 ohm [Wikipedia](http://en.wikipedia.org/wiki/Electrical_termination#Controller_Area_Network). For the Serial Monitor the user should be able to switch in and out a termination resistor depending on the setup it is used in. This is done with the relay shown in the image below. It's basically the same circuit as for the switching relay but now a resistor is switched between CAN-High and CAN-Low instead.  
+On a CAN bus there has to be a termination resistor in each end of the bus with a typical value of around 120 ohm ([Wikipedia](http://en.wikipedia.org/wiki/Electrical_termination#Controller_Area_Network)). For the Serial Monitor the user should be able to switch in and out a termination resistor depending on the setup it is used in. This is done with the relay shown in the image below. It's basically the same circuit as for the switching relay but now a resistor is switched between CAN-High and CAN-Low instead.  
 <p align="center">
   <img src="https://github.com/hampussandberg/Serial-Monitor-Project/raw/master/Documentation/images/hardware/can1-termination.png" alt="Termination relay for CAN1"/>
 <br/>
