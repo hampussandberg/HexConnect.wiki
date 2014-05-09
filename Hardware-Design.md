@@ -23,14 +23,28 @@ The CAN controllers on the microcontroller has to be connected to CAN transceive
 <em>Isolator and Transceiver for CAN1</em>
 </p>
 
-**Termination:**  
-
 **Isolation:**  
 As can be seen in the image above the signals coming from the MCU (CAN1_RX and CAN1_TX) are isolated using an [ADUM1201](http://www.analog.com/en/interface-isolation/digital-isolators/adum1201/products/product.html) dual channel digital isolator. This will isolate the communication signals but the power has to isolated as well so that everything on the right side of the ADUM1201 is physically disconnected from the left side. This is done using a [CME0505SC](http://www.murata-ps.com/en/cme0505sc.html) isolated DC/DC converter as can be seen in the image below.  
 <p align="center">
   <img src="https://github.com/hampussandberg/Serial-Monitor-Project/raw/master/Documentation/images/hardware/can1-iso-pwr.png" alt="CAN1 Power Isolation"/>
 <br/>
 <em>Power Isolation for CAN1</em>
+</p>
+
+**Switching Relay:**  
+The outputs are controlled by a relay to be able to disconnect the device completely from the CAN bus which is connected at the input. This is done using a [EC2-5NU](http://www.digikey.com/product-detail/en/EC2-5NU/399-11052-5-ND/4291118) DPDT relay. The control signal _CAN1_Switch_ is coming directly from the MCU but because of the nature of a relay it will be isolated from the CAN signals, so the isolation will not be broken. An image of the circuit for CAN1 can be seen below. The diode across the relay is a so called [Flyback diode](http://en.wikipedia.org/wiki/Flyback_diode) used to protect the rest of the circuit.  
+<p align="center">
+  <img src="https://github.com/hampussandberg/Serial-Monitor-Project/raw/master/Documentation/images/hardware/can1-switch.png" alt="Switching relay for CAN1"/>
+<br/>
+<em>Switching relay for CAN1</em>
+</p>
+
+**Termination:**  
+On a CAN bus there has to be a termination resistor in each end of the bus with a typical value of around 120 ohm [Wikipedia](http://en.wikipedia.org/wiki/Electrical_termination#Controller_Area_Network). For the Serial Monitor the user should be able to switch in and out a termination resistor depending on the setup it is used in. This is done with the relay shown in the image below. It's basically the same circuit as for the switching relay but now a resistor is switched between CAN-High and CAN-Low instead.  
+<p align="center">
+  <img src="https://github.com/hampussandberg/Serial-Monitor-Project/raw/master/Documentation/images/hardware/can1-termination.png" alt="Termination relay for CAN1"/>
+<br/>
+<em>Termination relay for CAN1</em>
 </p>
 
 ### UART
