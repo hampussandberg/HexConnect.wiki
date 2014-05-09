@@ -41,7 +41,7 @@ Inspiration was also taken from the oscilloscope I have, a [Rigol DS1052E](http:
 * The termination resistor should be located after the disconnect relay so that it can be terminated without the channel being on.
 
 **I2C:**
-* Pull-up should be able to be switched on or off.
+* Pull-ups should be able to be switched on or off.
 * The power should be switchable between the internal isolated 5 V or external power supplied by the I2C connector.
 * The device should be able to scan the I2C bus for other devices.
 
@@ -53,7 +53,7 @@ Inspiration was also taken from the oscilloscope I have, a [Rigol DS1052E](http:
 * A temperature sensor should be available to display the temperature on the screen.
 
 **Storage:**
-* SD-card
+* SD-card should be removable by the user in order to save/load data.
 * FLASH-memory
 
 **Wireless communication:**
