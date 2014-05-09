@@ -24,7 +24,7 @@ Inspiration was also taken from the oscilloscope I have, a [Rigol DS1052E](http:
 **Power:**
 * It should be portable in the sense that no bulky power supply should be needed.
 * A USB port should be available to power the device from an USB external battery pack.
-* A pluggable terminal block for power should be available with input protection and with at least 24 Vin.
+* A pluggable terminal block for power should be available with input protection and with at least 24 Vin capability.
 * It should be possible to adjust the screen brightness if one wants to decrees the power consumption.
 * All channels should supply the isolated power and ground in the connector with the power limitations of the isolated DC/DC converter specified.
 
