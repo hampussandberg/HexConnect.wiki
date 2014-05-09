@@ -1,4 +1,5 @@
 ## Circuit Design
+The circuit design for the different blocks will be described below.
 ### MCU
 
 ### CAN
@@ -16,3 +17,4 @@
 ### Communication
 
 ## PCB Design
+The design of the PCB will be described here.
