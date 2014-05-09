@@ -1,0 +1,1 @@
+The GUI Mockup can be found [here](https://github.com/hampussandberg/Serial-Monitor-Project/blob/master/Documentation/GUI%20Mockup.pdf)
