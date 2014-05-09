@@ -15,20 +15,62 @@ A [STM32F407VG](http://www.st.com/web/catalog/mmc/FM141/SC1169/SS1577/LN11/PF252
 One good thing about the STM32 series of microcontroller (and many other ARM based ones) is the ability to map the peripherals to many different pins. This makes it easier to design as you have more choices where on the package you want your inputs and outputs. A pinmapping for this project can be found as a PDF [here](https://github.com/hampussandberg/Serial-Monitor-Project/raw/master/Hardware/STM32F407%20Pin%20Mapping.pdf).
 
 ### CAN
+**CAN Transceiver:**  
+
+**Isolation:**  
+
 
 ### UART
+**Power Switching Relay:**  
+
+**Isolation:**  
+
 
 ### RS232
+**RS232 Transceiver:**  
+
+**Isolation:**  
+
 
 ### I2C
+**Pull-ups:**  
+
+**Power Switching Relay:**  
+
+**Isolation:**  
+
 
 ### Power
+**Raw Power:**  
+
+**USB Power:**  
+
+**Power Switching Circuit:**  
+
 
 ### ADC
+**Voltage Divider:**  
+
+**PGA:**  
+
+**ADC:**  
+
+**Isolation:**  
+
 
 ### Communication
+**USB:**  
+
+**Spark Core:**  
+
+**Switching Relay:**  
+
 
 ### Storage
+**External FLASH:**  
+
+**SD Card:**  
+
 
 ### Temperature Sensor
 
