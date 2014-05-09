@@ -6,6 +6,9 @@ To get the fastest frame update as possible the parallell 16-bit 8080 interface 
 **TODO:** insert image of schematic  
 **TODO:** Calculations for FSMC interface
 
+## RA8875
+
+
 ## Capacitive Touch
 The LCD module is using the FT5206 IC ([datasheet](http://www.buydisplay.com/download/ic/FT5206.pdf)) for the capacitive touch panel.
 
