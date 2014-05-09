@@ -6,7 +6,8 @@ To get the fastest frame update as possible the parallell 16-bit 8080 interface 
 **TODO:** insert image of schematic  
 **TODO:** Calculations for FSMC interface
 
-## RA8875
+## RA8875 TFT LCD Controller
+Datasheet for the controller can be found [here](http://www.buydisplay.com/download/ic/RA8875.pdf)
 
 
 ## Capacitive Touch
