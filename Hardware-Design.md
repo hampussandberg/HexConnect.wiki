@@ -1,4 +1,4 @@
-## Schematics
+## Circuit Design
 ### MCU
 
 ### CAN
@@ -15,4 +15,4 @@
 
 ### Communication
 
-## PCB
+## PCB Design
