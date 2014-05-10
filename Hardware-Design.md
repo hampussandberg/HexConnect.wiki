@@ -10,7 +10,7 @@ A [STM32F407VG](http://www.st.com/web/catalog/mmc/FM141/SC1169/SS1577/LN11/PF252
 * 2 x I2C, one for external channel and one used internally
 * SDIO interface for SD card
 * Real-time Clock (RTC)
-* Available as part of the [STM32F4DISCOVERY](http://www.st.com/web/catalog/tools/FM116/SC959/SS1532/PF252419) evaluation tool. -> Possible to test the system before sending the PCB off for manufacturing.
+* Available as part of the [STM32F4DISCOVERY](http://www.st.com/web/catalog/tools/FM116/SC959/SS1532/PF252419) evaluation tool -> Makes it possible to test the system before sending the PCB off for manufacturing.
 
 One good thing about the STM32 series of microcontroller (and many other ARM based ones) is the ability to map the peripherals to many different pins. This makes it easier to design as you have more choices where on the package you want your inputs and outputs. A pinmapping for this project can be found as a PDF [here](https://github.com/hampussandberg/Serial-Monitor-Project/raw/master/Hardware/STM32F407%20Pin%20Mapping.pdf).
 
