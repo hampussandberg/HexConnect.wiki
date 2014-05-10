@@ -17,6 +17,8 @@ The circuit design for the different blocks will be described below.
 
 **[PCB Design](#pcb-design)**
 
+***
+
 ### MCU
 A [STM32F407VG](http://www.st.com/web/catalog/mmc/FM141/SC1169/SS1577/LN11/PF252140) was chosen for the project. This is an ARM Cortex-M4 microcontroller in a 100-pin LQFP package with the following important key features:
 * 1 Mbyte of Flash memory
@@ -30,6 +32,8 @@ A [STM32F407VG](http://www.st.com/web/catalog/mmc/FM141/SC1169/SS1577/LN11/PF252
 * Available as part of the [STM32F4DISCOVERY](http://www.st.com/web/catalog/tools/FM116/SC959/SS1532/PF252419) evaluation tool -> Makes it possible to test the system before sending the PCB off for manufacturing.
 
 One good thing about the STM32 series of microcontroller (and many other ARM based ones) is the ability to map the peripherals to many different pins. This makes it easier to design as you have more choices where on the package you want your inputs and outputs. A pinmapping for this project can be found as a PDF [here](https://github.com/hampussandberg/Serial-Monitor-Project/raw/master/Hardware/STM32F407%20Pin%20Mapping.pdf).
+
+***
 
 ### CAN
 **CAN Transceiver:**  
@@ -64,6 +68,8 @@ On a CAN bus there has to be a termination resistor in each end of the bus with 
 <em>Termination relay for CAN1</em>
 </p>
 
+***
+
 ### UART
 **Isolation:**  
 For simplicity and also to keep the number of different components to a minimum the ADUM1201 is used to isolate the UART channels as well as can be seen in the image below.
@@ -97,11 +103,14 @@ The [CME series](http://www.murata-ps.com/data/power/ncl/kdc_cme.pdf) DC/DC conv
 <em>UART1 Isolated Power</em>
 </p>
 
+***
+
 ### RS232
 **RS232 Transceiver:**  
 
 **Isolation:**  
 
+***
 
 ### I2C
 **Pull-ups:**  
@@ -110,6 +119,7 @@ The [CME series](http://www.murata-ps.com/data/power/ncl/kdc_cme.pdf) DC/DC conv
 
 **Isolation:**  
 
+***
 
 ### Power
 **Raw Power:**  
@@ -118,6 +128,7 @@ The [CME series](http://www.murata-ps.com/data/power/ncl/kdc_cme.pdf) DC/DC conv
 
 **Power Switching Circuit:**  
 
+***
 
 ### ADC
 **Voltage Divider:**  
@@ -128,6 +139,7 @@ The [CME series](http://www.murata-ps.com/data/power/ncl/kdc_cme.pdf) DC/DC conv
 
 **Isolation:**  
 
+***
 
 ### Communication
 **USB:**  
@@ -142,6 +154,7 @@ Wireless connectivity is an optional part of the device and to make it really si
 
 **Switching Relay:**  
 
+***
 
 ### Storage
 **External FLASH:**  
@@ -154,8 +167,11 @@ To store settings data or other data relevant to the operation of the device an 
 
 **SD Card:**  
 
+***
 
 ### Temperature Sensor
+
+***
 
 ### Input Protection
 For hobby projects there's usually not that much thought that goes into protection of the device designed and the biggest reason is probably cost. There might be a fuse somewhere to protect against a short circuit and those are quite cheap but ESD protection is a bit more expensive for something your device will work without. That's probably one of the main differences between a hobby device and a more commercial device and it makes sense to pay more attention to protection on a device you don't know where and how it's going to be used. For this project there's ESD protection on all input channels which can be left off if cost is a problem. NXP has an [application guide](http://www.nxp.com/documents/brochure/75017480.pdf) on this kind of protection with some examples of protection devices for various interfaces. Most of the protection used here is following those examples.
@@ -169,6 +185,8 @@ For hobby projects there's usually not that much thought that goes into protecti
 **I2C:**  
 
 **ADC:**  
+
+***
 
 ## PCB Design
 The design of the PCB will be described here.
