@@ -140,5 +140,18 @@ To store settings data or other data relevant to the operation of the device an 
 
 ### Temperature Sensor
 
+### Input Protection
+For hobby projects there's usually not that much thought that goes into protection of the device designed and the biggest reason is probably cost. There might be a fuse somewhere to protect against a short circuit and those are quite cheap but ESD protection is a bit more expensive for something your device will work without. That's probably one of the main differences between a hobby device and a more commercial device and it makes sense to pay more attention to protection on a device you don't know where and how it's going to be used. For this project there's ESD protection on all input channels which can be left off if cost is a problem. NXP has an [application guide](http://www.nxp.com/documents/brochure/75017480.pdf) on this kind of protection with some examples of protection devices for various interfaces. Most of the protection used here is following those examples.
+
+**CAN:**  
+
+**UART:**  
+
+**RS232:**  
+
+**I2C:**  
+
+**ADC:**  
+
 ## PCB Design
 The design of the PCB will be described here.
