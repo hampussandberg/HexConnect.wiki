@@ -116,6 +116,12 @@ The [CME series](http://www.murata-ps.com/data/power/ncl/kdc_cme.pdf) DC/DC conv
 **USB:**  
 
 **Spark Core:**  
+Wireless connectivity is an optional part of the device and to make it really simple the [Spark Core](https://www.spark.io/) was chosen. It's basically an Arduino Compatible, Wi-Fi enabled development platform with great [documentation](http://docs.spark.io/) and it's open source too so there's not much else to ask for. The alternative would have been to use a CC3000 module (which the Spark Core uses) or some other wireless module and start writing code to interface with it but it didn't make any sense when it's an optional part of the device. With the Spark Core it's basically plug and play and the software that has to be written for it is probably way less and it also off-loads the connectivity from the main microcontroller. Another good thing with using this development platform is that the header used to mount it can be used for a custom module if someone has other needs. The headers have 5 V power and a UART interface talking to the main MCU which means you could make a [nRF24L01+](https://www.nordicsemi.com/eng/Products/2.4GHz-RF/nRF24L01P) or a [Xbee](http://www.digi.com/xbee/) module. As long as the pin header has the same spacing as the Spark Core you could plug in anything you want.
+<p align="center">
+  <img src="https://github.com/hampussandberg/Serial-Monitor-Project/raw/master/Documentation/images/hardware/spark-core.png" alt="Spark Core"/>
+<br/>
+<em>Spark Core</em>
+</p>
 
 **Switching Relay:**  
 
