@@ -1,3 +1,6 @@
+## Circuit Design
+The circuit design for the different blocks will be described below.
+
 ## Index
 **[Circuit Design](#circuit-design)**
 - [MCU](#mcu)
@@ -14,9 +17,6 @@
 
 **[PCB Design](#pcb-design)**
 
-
-## Circuit Design
-The circuit design for the different blocks will be described below.
 ### MCU
 A [STM32F407VG](http://www.st.com/web/catalog/mmc/FM141/SC1169/SS1577/LN11/PF252140) was chosen for the project. This is an ARM Cortex-M4 microcontroller in a 100-pin LQFP package with the following important key features:
 * 1 Mbyte of Flash memory
