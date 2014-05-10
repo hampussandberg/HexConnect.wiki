@@ -1,3 +1,20 @@
+## Index
+### [Circuit Design](circuit-design)
+- [MCU](#mcu)
+- [CAN](#can)
+- [UART](#uart)
+- [RS232](#rs232)
+- [I2C](#i2c)
+- [Power](#power)
+- [ADC](#adc)
+- [Communication](#communication)
+- [Storage](#storage)
+- [Temperature Sensor](#temperature-sensor)
+- [Input Protection](#input-protection)
+
+### [PCB Design](pcb-design)
+
+
 ## Circuit Design
 The circuit design for the different blocks will be described below.
 ### MCU
