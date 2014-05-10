@@ -1,5 +1,5 @@
 ## Index
-### [Circuit Design](circuit-design)
+**[Circuit Design](circuit-design)**
 - [MCU](#mcu)
 - [CAN](#can)
 - [UART](#uart)
@@ -12,7 +12,7 @@
 - [Temperature Sensor](#temperature-sensor)
 - [Input Protection](#input-protection)
 
-### [PCB Design](pcb-design)
+**[PCB Design](pcb-design)**
 
 
 ## Circuit Design
