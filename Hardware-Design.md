@@ -122,6 +122,12 @@ The [CME series](http://www.murata-ps.com/data/power/ncl/kdc_cme.pdf) DC/DC conv
 
 ### Storage
 **External FLASH:**  
+To store settings data or other data relevant to the operation of the device an external FLASH memory is used. The [SST25VF016B](http://www.microchip.com/wwwproducts/Devices.aspx?product=SST25VF016B) was chosen as it provides 16 Mbit (2 Mbyte) of memory at a low cost. It's pin compatible with [SST25VF032B](http://www.microchip.com/wwwproducts/Devices.aspx?product=SST25VF032B) if one wants more storage but for that it's probably better to use the SD Card. To interface with the memory SPI is used as can be seen in the schematic below.
+<p align="center">
+  <img src="https://github.com/hampussandberg/Serial-Monitor-Project/raw/master/Documentation/images/hardware/external-flash.png" alt="External FLASH"/>
+<br/>
+<em>External FLASH</em>
+</p>
 
 **SD Card:**  
 
