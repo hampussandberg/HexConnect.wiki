@@ -57,7 +57,7 @@ Inspiration was also taken from the oscilloscope I have, a [Rigol DS1052E](http:
 * FLASH-memory
 
 **Wireless communication:**
-* [Spark Core](https://www.spark.io/) socket
+* [Spark Core](https://www.spark.io/) socket, optional part
 
 ## Hardware
 * [LCD](https://github.com/hampussandberg/Serial-Monitor-Project/wiki/LCD)
