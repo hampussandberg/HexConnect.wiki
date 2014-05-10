@@ -48,10 +48,37 @@ On a CAN bus there has to be a termination resistor in each end of the bus with 
 </p>
 
 ### UART
-**Power Switching Relay:**  
-
 **Isolation:**  
+For simplicity and also to keep the number of different components to a minimum the ADUM1201 is used to isolate the UART channels as well as can be seen in the image below.
+<p align="center">
+  <img src="https://github.com/hampussandberg/Serial-Monitor-Project/raw/master/Documentation/images/hardware/uart1-isolation.png" alt="UART1 Isolation"/>
+<br/>
+<em>UART1 Isolation</em>
+</p>
 
+**Switching Relay:**  
+The outputs are switchable as well using the same type of relay as with the CAN channels.
+<p align="center">
+  <img src="https://github.com/hampussandberg/Serial-Monitor-Project/raw/master/Documentation/images/hardware/uart1-switch.png" alt="UART1 Switch"/>
+<br/>
+<em>UART1 Switch</em>
+</p>
+
+**Voltage Selection Relay:**  
+To be able to connect the UART to many different peripherals one must take care of the voltage level at which the UART is operating at. Some devices might take damage if you send a 5 V signal and it can only accept 3.3 V. Therefore another relay is used to let the user switch between 5 V and 3.3 V, with 3.3 V being the default to be safe. Some jumper resistors are also available if this switching functionality is not needed and you want to use a fixed voltage.
+<p align="center">
+  <img src="https://github.com/hampussandberg/Serial-Monitor-Project/raw/master/Documentation/images/hardware/uart1-voltage-relay.png" alt="UART1 Voltage Relay"/>
+<br/>
+<em>UART1 Voltage Relay</em>
+</p>
+
+**Power:**  
+The [CME series](http://www.murata-ps.com/data/power/ncl/kdc_cme.pdf) DC/DC converters chosen are pin compatible with other parts as well, for example the [TME series](http://www.tracopower.com/products/tme.pdf), the [RO series](http://www.recom-power.com/pdf/Econoline/RO.pdf) or the [PDS1-S series](http://www.cui.com/product/resource/pds1-s.pdf) just to name a few. This makes it possible to replace the converters if the one you want is not in stock or for any other reason. The isolated 3.3 V and 5 V used for UART1 is shown in the schematic below:
+<p align="center">
+  <img src="https://github.com/hampussandberg/Serial-Monitor-Project/raw/master/Documentation/images/hardware/uart1-iso-pwr.png" alt="UART1 Isolated Power"/>
+<br/>
+<em>UART1 Isolated Power</em>
+</p>
 
 ### RS232
 **RS232 Transceiver:**  
