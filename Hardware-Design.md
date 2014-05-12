@@ -6,7 +6,7 @@ The circuit design for the different blocks will be described below.
 - [MCU](#mcu)
 - [CAN](#can)
 - [UART](#uart)
-- [RS232](#rs232)
+- [RS-232](#rs-232)
 - [I2C](#i2c)
 - [Power](#power)
 - [ADC](#adc)
@@ -36,20 +36,20 @@ One good thing about the STM32 series of microcontroller (and many other ARM bas
 ***
 
 ### CAN
-**CAN Transceiver:**  
-The CAN controllers on the microcontroller has to be connected to CAN transceivers in order to communicate with other CAN devices on the bus. It's the transceivers job to provide an interface between the CAN controller and the physical two-wire CAN bus described [here](http://en.wikipedia.org/wiki/Controller_area_network#Layers) on Wikipedia. This will provide the differential signals CAN-High and CAN-Low used on the bus. There are many different CAN Transceiver available as can be seen by doing a quick search on DigiKey for example. For this project the [TJA1051](http://www.nxp.com/products/interface_and_connectivity/transceivers/can_transceivers/series/TJA1051.html) from NXP was chosen which is pin compatible with some of the other transceivers.  
-<p align="center">
-  <img src="https://github.com/hampussandberg/Serial-Monitor-Project/raw/master/Documentation/images/hardware/can1-transceiver.png" alt="CAN1 Transceiver"/>
-<br/>
-<em>Isolator and Transceiver for CAN1</em>
-</p>
-
 **Isolation:**  
 As can be seen in the image above the signals coming from the MCU (CAN1_RX and CAN1_TX) are isolated using an [ADUM1201](http://www.analog.com/en/interface-isolation/digital-isolators/adum1201/products/product.html) dual channel digital isolator. This will isolate the communication signals but the power has to isolated as well so that everything on the right side of the ADUM1201 is physically disconnected from the left side. This is done using a [CME0505SC](http://www.murata-ps.com/en/cme0505sc.html) isolated DC/DC converter as can be seen in the image below.  
 <p align="center">
   <img src="https://github.com/hampussandberg/Serial-Monitor-Project/raw/master/Documentation/images/hardware/can1-iso-pwr.png" alt="CAN1 Power Isolation"/>
 <br/>
 <em>Power Isolation for CAN1</em>
+</p>
+
+**CAN Transceiver:**  
+The CAN controllers on the microcontroller has to be connected to CAN transceivers in order to communicate with other CAN devices on the bus. It's the transceivers job to provide an interface between the CAN controller and the physical two-wire CAN bus described [here](http://en.wikipedia.org/wiki/Controller_area_network#Layers) on Wikipedia. This will provide the differential signals CAN-High and CAN-Low used on the bus. There are many different CAN Transceiver available as can be seen by doing a quick search on DigiKey for example. For this project the [TJA1051](http://www.nxp.com/products/interface_and_connectivity/transceivers/can_transceivers/series/TJA1051.html) from NXP was chosen which is pin compatible with some of the other transceivers.  
+<p align="center">
+  <img src="https://github.com/hampussandberg/Serial-Monitor-Project/raw/master/Documentation/images/hardware/can1-transceiver.png" alt="CAN1 Transceiver"/>
+<br/>
+<em>Isolator and Transceiver for CAN1</em>
 </p>
 
 **Switching Relay:**  
@@ -105,10 +105,26 @@ The [CME series](http://www.murata-ps.com/data/power/ncl/kdc_cme.pdf) DC/DC conv
 
 ***
 
-### RS232
-**RS232 Transceiver:**  
-
+### RS-232
 **Isolation:**  
+As the signals coming from the MCU going to the RS-232 transceiver are basically the same as those for the UART channels the isolation is identical as can be seen in the image below.
+<p align="center">
+  <img src="https://github.com/hampussandberg/Serial-Monitor-Project/raw/master/Documentation/images/hardware/rs-232-isolation.png" alt="RS-232 Isolation"/>
+<br/>
+<em>RS-232 Isolation</em>
+</p>
+
+**RS-232 Transceiver:**  
+To convert the logic levels coming from the MCU through the isolator to RS232 compatible levels the [MAX3311](http://www.maximintegrated.com/datasheet/index.mvp/id/2466) is used.  
+**TODO: Not complete**
+
+**Switching Relay:**  
+The same design is used as for the [UART channels](#uart) so take a look there for more details.
+<p align="center">
+  <img src="https://github.com/hampussandberg/Serial-Monitor-Project/raw/master/Documentation/images/hardware/rs-232-switch.png" alt="RS-232 Switch"/>
+<br/>
+<em>RS-232 Switch</em>
+</p>
 
 ***
 
