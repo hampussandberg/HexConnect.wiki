@@ -113,11 +113,23 @@ The [CME series](http://www.murata-ps.com/data/power/ncl/kdc_cme.pdf) DC/DC conv
 ***
 
 ### I2C
-**Pull-ups:**  
-
-**Power Switching Relay:**  
-
 **Isolation:**  
+To isolate I2C an [ADUM1250](http://www.analog.com/en/interface-isolation/digital-isolators/adum1250/products/product.html) is used which is designed for specifically I2C isolation and it support up to 1000 kHz operation. One thing to remember is that pull-ups are needed on both sides of the isolator as I2C is an open-drain type of bus. For power isolation a CME0505SC is used like all the other channels. The image below show the isolator in the schematic.
+<p align="center">
+  <img src="https://github.com/hampussandberg/Serial-Monitor-Project/raw/master/Documentation/images/hardware/i2c-isolation.png" alt="I2C Isolation"/>
+<br/>
+<em>I2C Isolation</em>
+</p>
+
+**Pull-ups:**  
+On the isolated side of the I2C-interface it might be useful for the user to be able to select if pull-ups should be used or not. If the Serial Monitor is connected to an I2C-bus which already has pull-ups it's probably preferable to not used it here. Therefore are the pull-ups switchable with a relay as can be seen in the image below. As default they are not switched in.
+<p align="center">
+  <img src="https://github.com/hampussandberg/Serial-Monitor-Project/raw/master/Documentation/images/hardware/i2c-pull-ups.png" alt="I2C Pull-ups"/>
+<br/>
+<em>I2C Pull-ups</em>
+</p>
+
+**Voltage Selection Relay:**  
 
 ***
 
