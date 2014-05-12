@@ -129,7 +129,21 @@ On the isolated side of the I2C-interface it might be useful for the user to be 
 <em>I2C Pull-ups</em>
 </p>
 
+**Switching Relay:**  
+The same design is used as for the [UART channels](#uart) so take a look there for more details.
+<p align="center">
+  <img src="https://github.com/hampussandberg/Serial-Monitor-Project/raw/master/Documentation/images/hardware/i2c-switch.png" alt="I2C Switch"/>
+<br/>
+<em>I2C Switch</em>
+</p>
+
 **Voltage Selection Relay:**  
+The same design is used as for the [UART channels](#uart) so take a look there for more details.
+<p align="center">
+  <img src="https://github.com/hampussandberg/Serial-Monitor-Project/raw/master/Documentation/images/hardware/i2c-voltage-relay.png" alt="I2C Voltage Relay"/>
+<br/>
+<em>I2C Voltage Relay</em>
+</p>
 
 ***
 
