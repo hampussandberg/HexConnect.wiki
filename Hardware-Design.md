@@ -115,8 +115,12 @@ As the signals coming from the MCU going to the RS-232 transceiver are basically
 </p>
 
 **RS-232 Transceiver:**  
-To convert the logic levels coming from the MCU through the isolator to RS232 compatible levels the [MAX3311](http://www.maximintegrated.com/datasheet/index.mvp/id/2466) is used.  
-**TODO: Not complete**
+To convert the logic levels coming from the MCU through the isolator to RS-232 compatible levels the [MAX3311](http://www.maximintegrated.com/datasheet/index.mvp/id/2466) is used. The circuit for this is quite straightforward with only a few external capacitors which are used to generate the voltage levels for RS-232.
+<p align="center">
+  <img src="https://github.com/hampussandberg/Serial-Monitor-Project/raw/master/Documentation/images/hardware/rs-232-max3311.png" alt="MAX3311 RS-232 Transceiver"/>
+<br/>
+<em>MAX3311 RS-232 Transceiver</em>
+</p>
 
 **Switching Relay:**  
 The same design is used as for the [UART channels](#uart) so take a look there for more details.
