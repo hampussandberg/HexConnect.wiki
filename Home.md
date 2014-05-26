@@ -7,7 +7,7 @@ This project is aiming to create a serial monitor for displaying data from vario
 
 Inspiration was also taken from the oscilloscope I have, a [Rigol DS1052E](http://www.rigolna.com/products/digital-oscilloscopes/ds1000e/ds1052e/). It might seem like I'm trying to advertise for Rigol here but it's more like I'm on a student budget, though they are both great equipments I'm really happy with. Anyway, I wanted the GUI of the Serial Monitor to resemble that of an oscilloscope with different colors for the channels and a big section for the data you want to see. The mockup I've come up with is available in the [GUI section](https://github.com/hampussandberg/Serial-Monitor-Project/wiki/GUI) of the wiki. Enough of the introduction, let's get to the specifications.
 
-## Specifications
+## Requirement Specification
 **The serial monitor should be able to listen to and display these serial interfaces:**
 * 2 x [UART](http://en.wikipedia.org/wiki/Uart) at TTL-levels
 * 1 x [RS232](http://en.wikipedia.org/wiki/Rs232)
