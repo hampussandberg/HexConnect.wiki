@@ -227,7 +227,13 @@ To store settings data or other data relevant to the operation of the device an 
 <em>External FLASH</em>
 </p>
 
-**SD Card:**  
+**Micro SD Card:**  
+The Micro SD Card slot is located on the back of the LCD as can be seen in the image below.
+<p align="center">
+  <img src="https://github.com/hampussandberg/Serial-Monitor-Project/raw/master/Documentation/images/hardware/lcd/lcd-micro-sd.png" alt="Micro SD Card Slot on LCD"/>
+<br/>
+<em>Micro SD Card Slot on LCD</em>
+</p>
 
 ***
 
