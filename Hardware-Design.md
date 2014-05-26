@@ -17,7 +17,12 @@
 ***
 
 ## Circuit Design
-The circuit design for the different blocks will be described below.
+The circuit can be divided into the blocks in the image below. Each block is later described in the corresponding section.
+<p align="center">
+  <img src="https://github.com/hampussandberg/Serial-Monitor-Project/raw/master/Documentation/images/hardware/hardware-blocks.png" alt="Hardware Blocks"/>
+<br/>
+<em>Hardware Blocks</em>
+</p>
 
 ### MCU
 A [STM32F407VG](http://www.st.com/web/catalog/mmc/FM141/SC1169/SS1577/LN11/PF252140) was chosen for the project. This is an ARM Cortex-M4 microcontroller in a 100-pin LQFP package with the following important key features:
