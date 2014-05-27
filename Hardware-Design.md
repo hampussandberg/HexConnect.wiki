@@ -178,7 +178,7 @@ To be able to power the device from as many different kinds of sources as possib
 As with many other aspect of the overall design a converter was chosen which was as standard as possible so that it could be replaced if more power is needed or if that particular model is out of stock. More specifically it's a [Murata NCS6S1205C](http://www.murata-ps.com/data/power/ncl/kdc_ncs6.pdf) packaged in a common 24-DIP metal can. It's a 6 Watt module with an input voltage range of 9-36 VDC and a 5 VDC output. As an example it can be replaced by a [Murata NCS12S1205C](http://www.murata-ps.com/data/power/ncl/kdc_ncs12.pdf) if 12 Watt is needed. These DC/DC converters are also isolated.
 
 **USB Power:**  
-The USB Power input is not meant to be plugged in to a computer to get power from there as the device will draw quite a lot of power. It is instead meant for a portable USB battery pack as for example on of the [Limefuel](http://www.limefuel.com/) products. The idea is to be able to have a somewhat portable device this way as a battery pack is usually quite small and light. One important thing to note is that the USB Power is not isolated from the rest of the device and it doesn't make much sense to do so if an external (floating) battery pack is used. A fuse is used here too in case something bad happens.
+The USB Power input is not meant to be plugged in to a computer to get power from there as the device will draw quite a lot of power. It is instead meant for a portable USB battery pack as for example on of the [Limefuel](http://www.limefuel.com/) products. The idea is to be able to have a somewhat portable device this way, as a battery pack is usually quite small and light. One important thing to note is that the USB Power is not isolated from the rest of the device, and it doesn't make much sense to do so if an external (floating) battery pack is used. A fuse is used here too in case something bad happens.
 
 **Limitations:**  
 With this design of the power circuitry it is very important that the raw power and USB power **ARE NOT** connected at the same time.
@@ -193,7 +193,22 @@ With this design of the power circuitry it is very important that the raw power 
 ***
 
 ### ADC
+The ADC channel is an optional part of the device mainly implemented because it might be fun to try to do some kind of oscilloscope or digital multimeter. It should be able to handle +-50 V, that is it should be possible to connect the inputs the opposite way and get a negative voltage (like a multimeter). This requires some care because most AD converters can't handle such high input voltage.  
+
 **Voltage Divider:**  
+The first stage after the input connector is a voltage divider for both the (+)-channel and (-)-channel. With the values shown below we will get a division by two so for example -24 V in will give -12 V on the output of the divider.
+<p align="center">
+  <img src="https://github.com/hampussandberg/Serial-Monitor-Project/raw/master/Documentation/images/hardware/adc-voltage-divider.png" alt="Voltage Divider"/>
+<br/>
+<em>Voltage Divider</em>
+</p>
+
+It might look a bit strange if one is used to Single-Ended signals where the (-)-channel is ground but it's possible to simulate this circuit using for example [Multisim](http://www.ni.com/multisim/). A screen capture of a simulation is shown below where one can verify the functionality.
+<p align="center">
+  <img src="https://github.com/hampussandberg/Serial-Monitor-Project/raw/master/Documentation/images/hardware/adc-voltage-divider-simulation.png" alt="Voltage Divider Simulation"/>
+<br/>
+<em>Voltage Divider Simulation</em>
+</p>
 
 **PGA:**  
 
