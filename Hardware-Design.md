@@ -210,11 +210,35 @@ It might look a bit strange if one is used to Single-Ended signals where the (-)
 <em>Voltage Divider Simulation</em>
 </p>
 
-**PGA:**  
+**AD Converter:**  
+One crucial specification for the AD converter is that the inputs should be able to handle a differential signal. Luckily there's a bunch of converters that do. The other important parameter has do to with the wide input scale the ADC-channels should be able to handle (+-50 V) as it would be bad to use the whole scale if for example only a 5 V signal is measured. By amplifying the signal it is possible to get a better resolution for low voltage signals. This can be done with a [Programmable-gain amplifier](http://en.wikipedia.org/wiki/Programmable-gain_amplifier) (PGA) which can be a separate chip or even better included in the AD converter. [MAX1301](http://www.maximintegrated.com/en/products/analog/data-converters/analog-to-digital-converters/MAX1301.html) is a 16-bit converter of that type and it also has differential inputs, perfect! As can be seen in the datasheet (figure 8 on page 19) there are three possible input voltage ranges (gain levels) when using it in differential mode:
+* +- 6.144 V
+* +- 12.288 V
+* +- 24.576 V
 
-**ADC:**  
+This means we can change the range according to the input signal to get the best possible resolution. Together with the voltage divider we can measure these input signals with the resolution in brackets:
+* +- 12.288 V (0.375 mV/bit)
+* +- 24.576 V (0.75 mV/bit)
+* +- 49.152 V (1.5 mV/bit)
+
+**Voltage Reference:**  
+The MAX1301 has an internal 4.096 V voltage reference with an accuracy of 40 mV and temperature coefficient of +- 30 ppm/°C. It's not that important with absolute accuracy as it's possible to calibrate the device in software by applying a known signal and reading the output of the AD converter but the relative accuracy, i.e. the temperature coefficient is important. If the temperature were to increase or decrease (which it will) the voltage reference will change. In [this application note](http://cds.linear.com/docs/en/application-note/an82f.pdf) from Linear Technology they have a very handy translator between different units on the first page. Because the MAX1301 is a 16-bit converter it will translate to roughly 15 ppm/bit so a 30 ppm change will likely be noticeable in the conversion process. Therefore an external reference called [MAX6126A41+](http://www.maximintegrated.com/en/products/analog/voltage-references/MAX6126.html) was chosen which has an accuracy of +-0.06 % and a temperature coefficient 3 ppm/°C maximum. The whole circuit with the AD converter and voltage reference can be seen below. A [reference design](http://www.maximintegrated.com/en/app-notes/index.mvp/id/5561) is available for this combination which is partly why it was chosen.
+<p align="center">
+  <img src="https://github.com/hampussandberg/Serial-Monitor-Project/raw/master/Documentation/images/hardware/adc-circuit.png" alt="AD converter with voltage reference"/>
+<br/>
+<em>AD converter with voltage reference</em>
+</p>
+
+**Sample Rate:**  
+The sample rate for the MAX1301 is specified as 115 ksps maximum. A good explanation on how this relates to the highest frequency possible to measure can be found [here](http://www.ni.com/white-paper/2709/en/). Basically it is limited by the so-called [Nyquist Theorem](http://en.wikipedia.org/wiki/Nyquist%E2%80%93Shannon_sampling_theorem) which states that the sample rate has to be at least twice the highest frequency component in the signal we want to measure. That means the highest frequency this circuit will be able to measure is below 115/2 = **60 kHz**.  
 
 **Isolation:**  
+To isolate the ADC channel an [ADUM1401](http://www.analog.com/en/interface-isolation/digital-isolators/adum1401/products/product.html) digital isolator is used as it fits well with the four-wire SPI bus used. The circuit is shown below.
+<p align="center">
+  <img src="https://github.com/hampussandberg/Serial-Monitor-Project/raw/master/Documentation/images/hardware/adc-isolation.png" alt="ADC Isolation"/>
+<br/>
+<em>ADC Isolation</em>
+</p>
 
 ***
 
