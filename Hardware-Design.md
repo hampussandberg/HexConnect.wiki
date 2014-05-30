@@ -17,7 +17,7 @@
 ***
 
 ## Circuit Design
-The circuit can be divided into the blocks in the image below. Each block is later described in the corresponding section.
+The circuit can be divided into the blocks in the image below. Each block is described in the corresponding section.
 <p align="center">
   <img src="https://github.com/hampussandberg/Serial-Monitor-Project/raw/master/Documentation/images/hardware/hardware-blocks.png" alt="Hardware Blocks"/>
 <br/>
@@ -34,15 +34,15 @@ A [STM32F407VG](http://www.st.com/web/catalog/mmc/FM141/SC1169/SS1577/LN11/PF252
 * 2 x I2C, one for external channel and one used internally
 * SDIO interface for SD card
 * Real-time Clock (RTC)
-* Available as part of the [STM32F4DISCOVERY](http://www.st.com/web/catalog/tools/FM116/SC959/SS1532/PF252419) evaluation tool -> Makes it possible to test the system before sending the PCB off for manufacturing.
+* Available as part of the [STM32F4DISCOVERY](http://www.st.com/web/catalog/tools/FM116/SC959/SS1532/PF252419) evaluation tool -> This makes it possible to test the system before sending the PCB off for manufacturing.
 
-One good thing about the STM32 series of microcontroller (and many other ARM based ones) is the ability to map the peripherals to many different pins. This makes it easier to design as you have more choices where on the package you want your inputs and outputs. A pinmapping for this project can be found as a PDF [here](https://github.com/hampussandberg/Serial-Monitor-Project/raw/master/Hardware/STM32F407%20Pin%20Mapping.pdf).
+One good thing about the STM32 series of microcontroller (and many other ARM based ones) is the ability to map the peripherals to many different pins. This makes it easier to design, as you have more choices where to put the inputs and outputs. A pin mapping for this project can be found as a PDF [here](https://github.com/hampussandberg/Serial-Monitor-Project/raw/master/Hardware/STM32F407%20Pin%20Mapping.pdf).
 
 ***
 
 ### CAN
 **Isolation:**  
-As can be seen in the image above the signals coming from the MCU (CAN1_RX and CAN1_TX) are isolated using an [ADUM1201](http://www.analog.com/en/interface-isolation/digital-isolators/adum1201/products/product.html) dual channel digital isolator. This will isolate the communication signals but the power has to isolated as well so that everything on the right side of the ADUM1201 is physically disconnected from the left side. This is done using a [CME0505SC](http://www.murata-ps.com/en/cme0505sc.html) isolated DC/DC converter as can be seen in the image below.  
+The signals coming from the MCU (CAN1_RX and CAN1_TX) are isolated using an [ADUM1201](http://www.analog.com/en/interface-isolation/digital-isolators/adum1201/products/product.html) dual channel digital isolator. This will isolate the communication signals but the power has to isolated as well so that everything on the right side of the ADUM1201 is physically disconnected from the left side. This is done using a [CME0505SC](http://www.murata-ps.com/en/cme0505sc.html) isolated DC/DC converter as can be seen in the image below.  
 <p align="center">
   <img src="https://github.com/hampussandberg/Serial-Monitor-Project/raw/master/Documentation/images/hardware/can1-iso-pwr.png" alt="CAN1 Power Isolation"/>
 <br/>
@@ -50,7 +50,7 @@ As can be seen in the image above the signals coming from the MCU (CAN1_RX and C
 </p>
 
 **CAN Transceiver:**  
-The CAN controllers on the microcontroller has to be connected to CAN transceivers in order to communicate with other CAN devices on the bus. It's the transceivers job to provide an interface between the CAN controller and the physical two-wire CAN bus described [here](http://en.wikipedia.org/wiki/Controller_area_network#Layers) on Wikipedia. This will provide the differential signals CAN-High and CAN-Low used on the bus. There are many different CAN Transceiver available as can be seen by doing a quick search on DigiKey for example. For this project the [TJA1051](http://www.nxp.com/products/interface_and_connectivity/transceivers/can_transceivers/series/TJA1051.html) from NXP was chosen which is pin compatible with some of the other transceivers.  
+The CAN controllers on the microcontroller has to be connected to CAN transceivers in order to communicate with other CAN devices on the bus. It's the transceivers job to provide an interface between the CAN controller and the physical two-wire CAN bus described [here](http://en.wikipedia.org/wiki/Controller_area_network#Layers) on Wikipedia. This will provide the differential signals CAN-High and CAN-Low used on the bus. There are many different CAN Transceiver available, as can be seen by doing a quick search on DigiKey for example. For this project the [TJA1051](http://www.nxp.com/products/interface_and_connectivity/transceivers/can_transceivers/series/TJA1051.html) from NXP was chosen which is pin compatible with some of the other transceivers.  
 <p align="center">
   <img src="https://github.com/hampussandberg/Serial-Monitor-Project/raw/master/Documentation/images/hardware/can1-transceiver.png" alt="CAN1 Transceiver"/>
 <br/>
@@ -58,7 +58,7 @@ The CAN controllers on the microcontroller has to be connected to CAN transceive
 </p>
 
 **Switching Relay:**  
-The outputs are controlled by a relay to be able to disconnect the device completely from the CAN bus which is connected at the input. This is done using a [EC2-5NU](http://www.digikey.com/product-detail/en/EC2-5NU/399-11052-5-ND/4291118) DPDT relay. The control signal _CAN1_Switch_ is coming directly from the MCU but because of the nature of a relay it will be isolated from the CAN signals, so the isolation will not be broken. An image of the circuit for CAN1 can be seen below. The diode across the relay is a so called [Flyback diode](http://en.wikipedia.org/wiki/Flyback_diode) used to protect the rest of the circuit.  
+The outputs are controlled by a relay to be able to disconnect the device completely from the CAN bus which is connected at the input. This is done using a [EC2-5NU](http://www.digikey.com/product-detail/en/EC2-5NU/399-11052-5-ND/4291118) DPDT (double pole, double throw) relay. The control signal _CAN1_Switch_ is coming directly from the MCU but because of how a relay is constructed it will be isolated from the CAN signals, so the isolation will not be broken. An image of the circuit for CAN1 can be seen below. The diode across the relay is a so called [Flyback diode](http://en.wikipedia.org/wiki/Flyback_diode) used to protect the rest of the circuit from possible voltage spikes.  
 <p align="center">
   <img src="https://github.com/hampussandberg/Serial-Monitor-Project/raw/master/Documentation/images/hardware/can1-switch.png" alt="Switching relay for CAN1"/>
 <br/>
@@ -77,7 +77,7 @@ On a CAN bus there has to be a termination resistor in each end of the bus with 
 
 ### UART
 **Isolation:**  
-For simplicity and also to keep the number of different components to a minimum the ADUM1201 is used to isolate the UART channels as well as can be seen in the image below.
+For simplicity and also to keep the number of different components to a minimum the ADUM1201 is used to isolate the UART channels as well, as can be seen in the image below.
 <p align="center">
   <img src="https://github.com/hampussandberg/Serial-Monitor-Project/raw/master/Documentation/images/hardware/uart1-isolation.png" alt="UART1 Isolation"/>
 <br/>
@@ -85,7 +85,7 @@ For simplicity and also to keep the number of different components to a minimum 
 </p>
 
 **Switching Relay:**  
-The outputs are switchable as well using the same type of relay as with the CAN channels.
+The outputs are switchable using the same type of relay as with the CAN channels.
 <p align="center">
   <img src="https://github.com/hampussandberg/Serial-Monitor-Project/raw/master/Documentation/images/hardware/uart1-switch.png" alt="UART1 Switch"/>
 <br/>
@@ -93,7 +93,7 @@ The outputs are switchable as well using the same type of relay as with the CAN 
 </p>
 
 **Voltage Selection Relay:**  
-To be able to connect the UART to many different peripherals one must take care of the voltage level at which the UART is operating at. Some devices might take damage if you send a 5 V signal and it can only accept 3.3 V. Therefore another relay is used to let the user switch between 5 V and 3.3 V, with 3.3 V being the default to be safe. Some jumper resistors are also available if this switching functionality is not needed and you want to use a fixed voltage.
+To be able to connect the UART to many different peripherals one must take care of the voltage level at which the UART is operating at. Some devices might take damage if you send a 5 V signal and it can only accept 3.3 V. Therefore a third relay is used to let the user switch between 5 V and 3.3 V, with 3.3 V being the default to be safe. Some jumper resistors are also available if this switching functionality is not needed and you want to use a fixed voltage.
 <p align="center">
   <img src="https://github.com/hampussandberg/Serial-Monitor-Project/raw/master/Documentation/images/hardware/uart1-voltage-relay.png" alt="UART1 Voltage Relay"/>
 <br/>
@@ -101,7 +101,7 @@ To be able to connect the UART to many different peripherals one must take care 
 </p>
 
 **Power:**  
-The [CME series](http://www.murata-ps.com/data/power/ncl/kdc_cme.pdf) DC/DC converters chosen are pin compatible with other parts as well, for example the [TME series](http://www.tracopower.com/products/tme.pdf), the [RO series](http://www.recom-power.com/pdf/Econoline/RO.pdf) or the [PDS1-S series](http://www.cui.com/product/resource/pds1-s.pdf) just to name a few. This makes it possible to replace the converters if the one you want is not in stock or for any other reason. The isolated 3.3 V and 5 V used for UART1 is shown in the schematic below:
+The [CME series](http://www.murata-ps.com/data/power/ncl/kdc_cme.pdf) DC/DC converters chosen are pin compatible with converters from other manufacturers, for example the [TME series](http://www.tracopower.com/products/tme.pdf), the [RO series](http://www.recom-power.com/pdf/Econoline/RO.pdf) or the [PDS1-S series](http://www.cui.com/product/resource/pds1-s.pdf) just to name a few. This makes it possible to replace the converters if the one you want is not in stock or for any other reason. The isolated 3.3 V and 5 V used for UART1 is shown in the schematic below:
 <p align="center">
   <img src="https://github.com/hampussandberg/Serial-Monitor-Project/raw/master/Documentation/images/hardware/uart1-iso-pwr.png" alt="UART1 Isolated Power"/>
 <br/>
@@ -112,7 +112,7 @@ The [CME series](http://www.murata-ps.com/data/power/ncl/kdc_cme.pdf) DC/DC conv
 
 ### RS-232
 **Isolation:**  
-As the signals coming from the MCU going to the RS-232 transceiver are basically the same as those for the UART channels the isolation is identical as can be seen in the image below.
+As the signals coming from the MCU going to the RS-232 transceiver are basically the same as those for the UART channels the isolation is identical.
 <p align="center">
   <img src="https://github.com/hampussandberg/Serial-Monitor-Project/raw/master/Documentation/images/hardware/rs-232-isolation.png" alt="RS-232 Isolation"/>
 <br/>
@@ -139,7 +139,7 @@ The same design is used as for the [UART channels](#uart) so take a look there f
 
 ### I2C
 **Isolation:**  
-To isolate I2C an [ADUM1250](http://www.analog.com/en/interface-isolation/digital-isolators/adum1250/products/product.html) is used which is designed for specifically I2C isolation and it support up to 1000 kHz operation. One thing to remember is that pull-ups are needed on both sides of the isolator as I2C is an open-drain type of bus. For power isolation a CME0505SC is used like all the other channels. The image below show the isolator in the schematic.
+To isolate I2C an [ADUM1250](http://www.analog.com/en/interface-isolation/digital-isolators/adum1250/products/product.html) is used which is designed specifically for I2C isolation, and it supports up to 1000 kHz operation. One thing to remember is that pull-ups are needed on both sides of the isolator as I2C is an open-drain type of bus. For power isolation a CME0505SC is used like all the other channels. The image below show the isolator for the I2C channel.
 <p align="center">
   <img src="https://github.com/hampussandberg/Serial-Monitor-Project/raw/master/Documentation/images/hardware/i2c-isolation.png" alt="I2C Isolation"/>
 <br/>
@@ -147,7 +147,7 @@ To isolate I2C an [ADUM1250](http://www.analog.com/en/interface-isolation/digita
 </p>
 
 **Pull-ups:**  
-On the isolated side of the I2C-interface it might be useful for the user to be able to select if pull-ups should be used or not. If the Serial Monitor is connected to an I2C-bus which already has pull-ups it's probably preferable to not used it here. Therefore are the pull-ups switchable with a relay as can be seen in the image below. As default they are not switched in.
+On the isolated side of the I2C-interface it might be useful for the user to be able to select if pull-ups should be used or not. If the Serial Monitor is connected to an I2C-bus which already has pull-ups it's probably preferable to not used it in the Serial Monitor. The pull-ups are therefore switchable with a relay and are note switched in as default.
 <p align="center">
   <img src="https://github.com/hampussandberg/Serial-Monitor-Project/raw/master/Documentation/images/hardware/i2c-pull-ups.png" alt="I2C Pull-ups"/>
 <br/>
@@ -174,11 +174,11 @@ The same design is used as for the [UART channels](#uart) so take a look there f
 
 ### Power
 **Raw Power:**  
-To be able to power the device from as many different kinds of sources as possible there is what is called a Raw Power input. It's basically a pluggable terminal block that is feeding a wide input DC/DC converter. Because terminal blocks have zero "reverse insertion protection" there is a diode in series before the converter in case someone decide to connect it the opposite way. A fuse protects the device in case something bad would happen.  
-As with many other aspect of the overall design a converter was chosen which was as standard as possible so that it could be replaced if more power is needed or if that particular model is out of stock. More specifically it's a [Murata NCS6S1205C](http://www.murata-ps.com/data/power/ncl/kdc_ncs6.pdf) packaged in a common 24-DIP metal can. It's a 6 Watt module with an input voltage range of 9-36 VDC and a 5 VDC output. As an example it can be replaced by a [Murata NCS12S1205C](http://www.murata-ps.com/data/power/ncl/kdc_ncs12.pdf) if 12 Watt is needed. These DC/DC converters are also isolated.
+To be able to power the device from as many different kinds of sources as possible there is what is called a Raw Power input. It's basically a pluggable terminal block that is feeding a wide input DC/DC converter. Because terminal blocks have zero "reverse insertion protection" there is a diode in series before the converter in case someone decide to connect it the opposite way. There is also a fuse protecting the device in case something bad would happen.  
+As with many other aspect of the overall design a converter was chosen which was as standard as possible so that it could be replaced if more power is needed, or if that particular model is out of stock. More specifically it's a [Murata NCS6S1205C](http://www.murata-ps.com/data/power/ncl/kdc_ncs6.pdf) packaged in a common 24-DIP metal can. It's a 6 Watt module with an input voltage range of 9-36 VDC and a 5 VDC output. As an example it can be replaced by a [Murata NCS12S1205C](http://www.murata-ps.com/data/power/ncl/kdc_ncs12.pdf) if 12 Watt is needed. These DC/DC converters are also isolated.
 
 **USB Power:**  
-The USB Power input is not meant to be plugged in to a computer to get power from there as the device will draw quite a lot of power. It is instead meant for a portable USB battery pack as for example on of the [Limefuel](http://www.limefuel.com/) products. The idea is to be able to have a somewhat portable device this way, as a battery pack is usually quite small and light. One important thing to note is that the USB Power is not isolated from the rest of the device, and it doesn't make much sense to do so if an external (floating) battery pack is used. A fuse is used here too in case something bad happens.
+The USB Power input is not meant to be plugged in to a computer to get power from there, as the device will draw quite a lot of power. It is instead meant for a portable USB battery pack as for example one of the [Limefuel](http://www.limefuel.com/) products. The idea is to be able to have a somewhat portable device this way, as a battery pack is usually quite small and light. One important thing to note is that the USB Power is not isolated from the rest of the device, and it doesn't make much sense to do so if an external (floating) battery pack is used. A fuse is used here too in case something bad happens.
 
 **Limitations:**  
 With this design of the power circuitry it is very important that the raw power and USB power **ARE NOT** connected at the same time.
@@ -193,7 +193,7 @@ With this design of the power circuitry it is very important that the raw power 
 ***
 
 ### ADC
-The ADC channel is an optional part of the device mainly implemented because it might be fun to try to do some kind of oscilloscope or digital multimeter. It should be able to handle +-50 V, that is it should be possible to connect the inputs the opposite way and get a negative voltage (like a multimeter). This requires some care because most AD converters can't handle such high input voltage.  
+The ADC channel is an optional part of the device mainly implemented because it might be fun to try to do some kind of oscilloscope or digital multimeter. It should be able to handle somewhere around +-50 V, i.e. it should be possible to connect the inputs in opposite way and get a negative voltage (like a multimeter). This requires some care because most AD converters can't handle such high input voltage.  
 
 **Voltage Divider:**  
 The first stage after the input connector is a voltage divider for both the (+)-channel and (-)-channel. With the values shown below we will get a division by two so for example -24 V in will give -12 V on the output of the divider.
@@ -211,7 +211,7 @@ It might look a bit strange if one is used to Single-Ended signals where the (-)
 </p>
 
 **AD Converter:**  
-One crucial specification for the AD converter is that the inputs should be able to handle a differential signal. Luckily there's a bunch of converters that do. The other important parameter has do to with the wide input scale the ADC-channels should be able to handle (+-50 V) as it would be bad to use the whole scale if for example only a 5 V signal is measured. By amplifying the signal it is possible to get a better resolution for low voltage signals. This can be done with a [Programmable-gain amplifier](http://en.wikipedia.org/wiki/Programmable-gain_amplifier) (PGA) which can be a separate chip or even better included in the AD converter. [MAX1301](http://www.maximintegrated.com/en/products/analog/data-converters/analog-to-digital-converters/MAX1301.html) is a 16-bit converter of that type and it also has differential inputs, perfect! As can be seen in the datasheet (figure 8 on page 19) there are three possible input voltage ranges (gain levels) when using it in differential mode:
+One crucial specification for the AD converter is that the inputs should be able to handle a differential signal. Luckily there's a bunch of converters that do. The other important parameter has do to with the wide input scale the ADC-channels should be able to handle (+-50 V), as it would be bad to use the whole scale if for example only a 5 V signal is measured. By amplifying the signal it is possible to get a better resolution for low voltage signals. This can be done with a [Programmable-gain amplifier](http://en.wikipedia.org/wiki/Programmable-gain_amplifier) (PGA) which can be a separate chip or even better included in the AD converter. [MAX1301](http://www.maximintegrated.com/en/products/analog/data-converters/analog-to-digital-converters/MAX1301.html) is a 16-bit converter of that type and it also has differential inputs, perfect! As can be seen in the datasheet (figure 8 on page 19) there are three possible input voltage ranges (gain levels) when using it in differential mode:
 * +- 6.144 V
 * +- 12.288 V
 * +- 24.576 V
@@ -222,7 +222,7 @@ This means we can change the range according to the input signal to get the best
 * +- 49.152 V (1.5 mV/bit)
 
 **Voltage Reference:**  
-The MAX1301 has an internal 4.096 V voltage reference with an accuracy of 40 mV and temperature coefficient of +- 30 ppm/°C. It's not that important with absolute accuracy as it's possible to calibrate the device in software by applying a known signal and reading the output of the AD converter but the relative accuracy, i.e. the temperature coefficient is important. If the temperature were to increase or decrease (which it will) the voltage reference will change. In [this application note](http://cds.linear.com/docs/en/application-note/an82f.pdf) from Linear Technology they have a very handy translator between different units on the first page. Because the MAX1301 is a 16-bit converter it will translate to roughly 15 ppm/bit so a 30 ppm change will likely be noticeable in the conversion process. Therefore an external reference called [MAX6126A41+](http://www.maximintegrated.com/en/products/analog/voltage-references/MAX6126.html) was chosen which has an accuracy of +-0.06 % and a temperature coefficient 3 ppm/°C maximum. The whole circuit with the AD converter and voltage reference can be seen below. A [reference design](http://www.maximintegrated.com/en/app-notes/index.mvp/id/5561) is available for this combination which is partly why it was chosen.
+The MAX1301 has an internal 4.096 V voltage reference with an accuracy of 40 mV and temperature coefficient of +- 30 ppm/°C. It's not that important with absolute accuracy as it's possible to calibrate the device in software by applying a known signal and reading the output of the AD converter but the relative accuracy, i.e. the temperature coefficient is important. If the temperature were to increase or decrease (which it will) the reference voltage will change. In [this application note](http://cds.linear.com/docs/en/application-note/an82f.pdf) from Linear Technology they have a very handy translator between different units on the first page. Because the MAX1301 is a 16-bit converter it will translate to roughly 15 ppm/bit so a 30 ppm change will likely be noticeable in the conversion process. Therefore an external reference called [MAX6126A41+](http://www.maximintegrated.com/en/products/analog/voltage-references/MAX6126.html) was chosen which has an accuracy of +-0.06 % and a temperature coefficient 3 ppm/°C maximum. The whole circuit with the AD converter and voltage reference can be seen below. A [reference design](http://www.maximintegrated.com/en/app-notes/index.mvp/id/5561) is available for this combination which is partly why it was chosen.
 <p align="center">
   <img src="https://github.com/hampussandberg/Serial-Monitor-Project/raw/master/Documentation/images/hardware/adc-circuit.png" alt="AD converter with voltage reference"/>
 <br/>
@@ -246,7 +246,7 @@ To isolate the ADC channel an [ADUM1401](http://www.analog.com/en/interface-isol
 **USB:**  
 
 **Spark Core:**  
-Wireless connectivity is an optional part of the device and to make it really simple the [Spark Core](https://www.spark.io/) was chosen. It's basically an Arduino Compatible, Wi-Fi enabled development platform with great [documentation](http://docs.spark.io/) and it's open source too so there's not much else to ask for. The alternative would have been to use a CC3000 module (which the Spark Core uses) or some other wireless module and start writing code to interface with it but it didn't make any sense when it's an optional part of the device. With the Spark Core it's basically plug and play and the software that has to be written for it is probably way less and it also off-loads the connectivity from the main microcontroller. Another good thing with using this development platform is that the header used to mount it can be used for a custom module if someone has other needs. The headers have 5 V power and a UART interface talking to the main MCU which means you could make a PCB for [nRF24L01+](https://www.nordicsemi.com/eng/Products/2.4GHz-RF/nRF24L01P), a [Xbee](http://www.digi.com/xbee/) or some other module. As long as the pin header has the same spacing as the Spark Core you could plug in anything you want.
+Wireless connectivity is an optional part of the device and to make it really simple the [Spark Core](https://www.spark.io/) was chosen. It's basically an Arduino Compatible, Wi-Fi enabled development platform with great [documentation](http://docs.spark.io/) and it's open source too so there's not much else to ask for. The alternative would have been to use a CC3000 module (which the Spark Core uses) or some other wireless module and start writing code to interface with it but it didn't make any sense when it's an optional part of the device. With the Spark Core it's basically plug and play and the software that has to be written for it is probably way less, and it also off-loads the connectivity from the main microcontroller. Another good thing with using this development platform is that the header used to mount it can be used for a custom module if someone has other needs. The headers have 5 V power and a UART interface talking to the main MCU which means you could make a PCB for [nRF24L01+](https://www.nordicsemi.com/eng/Products/2.4GHz-RF/nRF24L01P), a [Xbee](http://www.digi.com/xbee/) or some other module. As long as the pin header has the same spacing as the Spark Core you could plug in anything you want.
 <p align="center">
   <img src="https://github.com/hampussandberg/Serial-Monitor-Project/raw/master/Documentation/images/hardware/spark-core.png" alt="Spark Core"/>
 <br/>
@@ -259,7 +259,7 @@ Wireless connectivity is an optional part of the device and to make it really si
 
 ### Storage
 **External FLASH:**  
-To store settings data or other data relevant to the operation of the device an external FLASH memory is used. The [SST25VF016B](http://www.microchip.com/wwwproducts/Devices.aspx?product=SST25VF016B) was chosen as it provides 16 Mbit (2 Mbyte) of memory at a low cost. It's pin compatible with [SST25VF032B](http://www.microchip.com/wwwproducts/Devices.aspx?product=SST25VF032B) if one wants more storage but for that it's probably better to use the SD Card. To interface with the memory SPI is used as can be seen in the schematic below.
+To store settings data or other data relevant to the operation of the device an external FLASH memory is used. The [SST25VF016B](http://www.microchip.com/wwwproducts/Devices.aspx?product=SST25VF016B) was chosen as it provides 16 Mbit (2 Mbyte) of memory at a low cost. It's pin compatible with [SST25VF032B](http://www.microchip.com/wwwproducts/Devices.aspx?product=SST25VF032B) if one wants more storage, but in that case it's probably better to use the SD Card. To interface with the memory SPI is used as can be seen in the schematic below.
 <p align="center">
   <img src="https://github.com/hampussandberg/Serial-Monitor-Project/raw/master/Documentation/images/hardware/external-flash.png" alt="External FLASH"/>
 <br/>
