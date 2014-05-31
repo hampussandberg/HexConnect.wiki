@@ -24,7 +24,7 @@ Here are some images of the display I received:
 To get the fastest frame update as possible the parallell 16-bit 8080 interface was chosen. There are a couple of jumpers on the LCD board which has to be set or removed in order to select the interface but all the information is available in the [datasheet](http://www.buydisplay.com/download/manual/ER-TFTM070-5_Datasheet.pdf). The [STM32F407VG](http://www.st.com/web/catalog/mmc/FM141/SC1169/SS1577/LN11/PF252140) microcontroller used has a FSMC interface which can be setup to interface to 16-bit 8080 as detailed in the [AN2790 application note](http://www.st.com/st-web-ui/static/active/en/resource/technical/document/application_note/CD00201397.pdf). The app note is for the STM32F1 series but the connections is the same for the F4-series.  
 
 ### FSMC Timings
-The following table can be found in the reference manual rev 6 on page 1527 which describe the parameters you can set for the FSMC interface.  
+The following table can be found in the [reference manual](http://www.st.com/web/en/resource/technical/document/reference_manual/DM00031020.pdf) rev 7 on page 1528 which describe the parameters you can set for the FSMC interface.  
 
 Parameter | Function | Unit | Min. | Max.
 ----------|----------|------|------|-----
