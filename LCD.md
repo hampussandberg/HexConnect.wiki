@@ -84,7 +84,7 @@ Equation 3: DATAST ≥ ((20 + 9.95 + 0)/5.95 - 4 - 4 ≈ -2.97 -> Should be OK!
 Our parameters are: **DATAST = 3** and **ADDSET = 4**. Note that in AN2784 they don't mention ADDHOLD so I assume we can set it to whatever valid value we want.
 
 ### Understanding FSMC addressing
-Now that FSMC is setup the principle should be that by writing to a certain address on the MCU we are actually writing to the external memory (in this case the LCD). On page 1523 in the reference manual rev 7 figure 433 shows the address to where we should write/read. They call that address **HADDR** and it consists of these parts:
+Now that FSMC is setup the principle should be that by writing to a certain address on the MCU we are actually writing to the external memory (in this case the LCD). On page 1523 in figure 433 in the reference manual it shows the address to where we should write/read. They call that address **HADDR** and it consists of these parts:
 <p align="center">
   <img src="https://github.com/hampussandberg/Serial-Monitor-Project/raw/master/Documentation/images/software/fsmc-haddr.png" alt="FSMC HADDR bit explanation"/>
 <br/>
@@ -92,8 +92,8 @@ Now that FSMC is setup the principle should be that by writing to a certain addr
 </p>
 The important parts here are:
 * Blue bits which is for the NOR/PSRAM memory bank which we are using
-* Yellow bits which specify the NOR/PSRAM 1. The reason it's 1 is because the pin NE1 is connected to the LCD's chip select (CS) pin.
-* Green bit which specify if we want to read/write commands or data to the lcd. This is associated with A18 that is connected to the RS pin on the LCD.
+* Yellow bits which specify the NOR/PSRAM Subbank 1. The reason it's 1 is because the pin NE1 is connected to the LCD's chip select (CS) pin. If we had used the 144-pin package of the MCU and connected the NE3 pin to the LCD's CS-pin it would have been NOR/PSRAM Subbank 3, as can be seen in table 209 in the reference manual.
+* Green bit which specify if we want to read/write commands or data to the lcd. This is associated with A18 that is connected to the RS pin on the LCD. Again we could've used another pin for the signal like A20 and it would change accordingly.
 
 This gives us two addresses we can use to communicate with the LCD:
 * **0x60080000** - For commands
