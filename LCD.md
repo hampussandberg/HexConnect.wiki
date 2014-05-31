@@ -81,7 +81,7 @@ Equation 2: DATAST = t_WP/t_HCLK = 20/5.95 = 3.36 ≈ 3
 Equation 1: ADDSET ≥ max(t_WC)/t_HCLK - ((ADDSET + 1) - 1 = 50/5.95 - (3+1) - 1 ≈ 3.40 -> ADDSET = 4  
 Equation 3: DATAST ≥ ((20 + 9.95 + 0)/5.95 - 4 - 4 ≈ -2.97 -> Should be OK!
 
-Our parameters are: **DATAST = 3** and **ADDSET = 4**. Note that in AN2784 they don't mention ADDHOLD.
+Our parameters are: **DATAST = 3** and **ADDSET = 4**. Note that in AN2784 they don't mention ADDHOLD so I assume we can set it to whatever valid value we want.
 
 ## RA8875 TFT LCD Controller
 Datasheet for the controller can be found [here](http://www.buydisplay.com/download/ic/RA8875.pdf)
