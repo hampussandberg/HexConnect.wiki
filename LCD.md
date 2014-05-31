@@ -22,8 +22,6 @@ Here are some images of the display I received:
 
 ## Data Interface
 To get the fastest frame update as possible the parallell 16-bit 8080 interface was chosen. There are a couple of jumpers on the LCD board which has to be set or removed in order to select the interface but all the information is available in the [datasheet](http://www.buydisplay.com/download/manual/ER-TFTM070-5_Datasheet.pdf). The [STM32F407VG](http://www.st.com/web/catalog/mmc/FM141/SC1169/SS1577/LN11/PF252140) microcontroller used has a FSMC interface which can be setup to interface to 16-bit 8080 as detailed in the [AN2790 application note](http://www.st.com/st-web-ui/static/active/en/resource/technical/document/application_note/CD00201397.pdf). The app note is for the STM32F1 series but the connections is the same for the F4-series.  
-**TODO:** insert image of schematic  
-**TODO:** Calculations for FSMC interface
 
 ### FSMC Timings
 The following table can be found in the reference manual rev 6 on page 1527 which describe the parameters you can set for the FSMC interface.  
@@ -59,7 +57,7 @@ t_ACC | Data access time | 20 ns maximum
 <em>Table 2. LCD Characteristics</em>
 </p>
 
-The application note says: _"Usually, ModeB is used for LCD interfacing (so the extended mode is not used) and the same timings are used for read and write operations."_ We therefore only need to calculate three of the parameters in Table 1: **ADDSET**, **DATAST** and **ADDHOLD** (the abbrevations should hopefully be logical). These parameters are calculated according to the LCD characteristics and as a function of the STM32F407 AHB clock (HCLK), f_HCLK = 168 MHz. The equations in the AN2790 app note looks a bit strange but luckily they look better in [AN2784 App Note](http://www.st.com/st-web-ui/static/active/en/resource/technical/document/application_note/CD00200423.pdf) which is also referenced from [here](http://www.chibios.org/dokuwiki/doku.php?id=chibios:community:plans:external_ram). The equations are:
+The application note says: _"Usually, ModeB is used for LCD interfacing (so the extended mode is not used) and the same timings are used for read and write operations."_ We therefore only need to calculate three of the parameters in Table 1: **ADDSET**, **DATAST** and **ADDHOLD** (the abbrevations should hopefully be logical). These parameters are calculated according to the LCD characteristics and as a function of the STM32F407 AHB clock (HCLK), f_HCLK = 168 MHz. The equations in the AN2790 app note looks a bit strange but luckily they look better in the [AN2784 App Note](http://www.st.com/st-web-ui/static/active/en/resource/technical/document/application_note/CD00200423.pdf) which is also referenced from [here](http://www.chibios.org/dokuwiki/doku.php?id=chibios:community:plans:external_ram). The equations are:
 
 1. ((ADDSET + 1) + (DATAST + 1)) * t_HCLK ≥ max(t_WC)
 2. DATAST * t_HCLK = t_WP
