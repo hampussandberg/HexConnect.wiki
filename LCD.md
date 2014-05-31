@@ -25,7 +25,7 @@ To get the fastest frame update as possible the parallell 16-bit 8080 interface 
 **TODO:** insert image of schematic  
 **TODO:** Calculations for FSMC interface
 
-### FSMC Parameters
+### FSMC Timings
 The following table can be found in the reference manual rev 6 on page 1527 which describe the parameters you can set for the FSMC interface.  
 
 Parameter | Function | Unit | Min. | Max.
@@ -36,8 +36,11 @@ Data setup | Duration of the data setup phase | AHB clock cycle (HCLK) | 1 | 256
 Bust turn | Duration of the bus turnaround phase | AHB clock cycle (HCLK) | 0 | 15
 Clock divide ratio | Number of AHB clock cycles (HCLK) to build one memory clock cycle (CLK) | AHB clock cycle (HCLK) | 2 | 16
 Data latency | Number of clock cycles to issue to the memory before the first data of the burst | Memory clock cycle (CLK) | 2 | 17
+<p align="center">
+<em>Table 1. FSMC Parameters</em>
+</p>
 
-To calculate these values you need, according to the [AN2790 application note](http://www.st.com/st-web-ui/static/active/en/resource/technical/document/application_note/CD00201397.pdf), these values found on page 58 in the [datasheet](http://www.buydisplay.com/download/ic/RA8875.pdf) for the RA8875 controller.  
+To calculate these values you need, according to the [AN2790 application note](http://www.st.com/st-web-ui/static/active/en/resource/technical/document/application_note/CD00201397.pdf), the following values found on page 58 in the [datasheet](http://www.buydisplay.com/download/ic/RA8875.pdf) for the RA8875 controller:  
 
 Symbol | Parameter | Value
 -------|-----------|------
@@ -52,6 +55,29 @@ t_WRHR | High pulse width for read | 20 ns (Strobe Pulse width)
 t_DS | Data setup time | 20 ns
 t_DH | Data hold time | 20 ns
 t_ACC | Data access time | 20 ns maximum
+<p align="center">
+<em>Table 2. LCD Characteristics</em>
+</p>
+
+The application note says: _"Usually, ModeB is used for LCD interfacing (so the extended mode is not used) and the same timings are used for read and write operations."_ We therefore only need to calculate three of the parameters in Table 1: **ADDSET**, **DATAST** and **ADDHOLD** (the abbrevation should hopefully be logical). These parameters are calculated according to the LCD characteristics and as a function of the STM32F407 AHB clock (HCLK), f_HCLK = 168 MHz.  
+We have the following equations taken from the application note page 14:
+* Write/Read access = ((ADDSET + 1) + (DATAST + 1)) × HCLK = t_CYC
+* Write Enable signal low to high = DATAST × HCLK
+* ((ADDSET + 1) + (DATAST + 1)) × HCLK = max(t_CYC, t_CYC(READ))
+* DATAST × HCLK = t_WRLW
+* DATAST = (((t_ACC + t_AS ) + (t_su(Data_NE)+ t_v(A_NE)))/HCLK) – ADDSET – 4
+
+As the application note is for STM32F10xxx the values for t_su(Data_NE) and t_v(A_NE) need to found for STM32F407 but it seems like they are mixing the parameter and the symbol for t_su(Data_NE). Here's what the app note says:  
+* t_su(Data_NE): FSMC_NEx low to data valid
+* t_v(A_NE): FSMC_NEx low to FSMC_A valid
+* (t_su(Data_NE)+ t_v(A_NE)) = 36 ns
+
+But in the [datasheet for STM32F10xxx High-Density](http://www.st.com/st-web-ui/static/active/en/resource/technical/document/datasheet/CD00191185.pdf) we have this connection:
+* t_su(Data_NE): Data to FSMC_NEx high setup time =  2*t_HCLK + 25 [ns] = 2 * 1/(72 MHz) + 25 [ns] ≈ 53 [ns]
+* t_v(Data_NE): FSMC_NEx low to data valid =  t_HCLK + 7 = 1/(72 MHz) + 7 [ns] ≈ 21 [ns]
+* tv(A_NE) = 7 [ns]
+
+The equations doesn't add up at all so something is obviously wrong here but it sounds like it should be 
 
 ## RA8875 TFT LCD Controller
 Datasheet for the controller can be found [here](http://www.buydisplay.com/download/ic/RA8875.pdf)
