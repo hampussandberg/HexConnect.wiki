@@ -77,7 +77,7 @@ But in the [datasheet for STM32F10xxx High-Density](http://www.st.com/st-web-ui/
 * t_v(Data_NE): FSMC_NEx low to data valid =  t_HCLK + 7 = 1/(72 MHz) + 7 [ns] ≈ 21 [ns]
 * tv(A_NE) = 7 [ns]
 
-The equations doesn't add up at all so something is obviously wrong here but it sounds like it should be 
+The equations don't add up so something is obviously wrong here but it sounds like it should be 
 
 ## RA8875 TFT LCD Controller
 Datasheet for the controller can be found [here](http://www.buydisplay.com/download/ic/RA8875.pdf)
