@@ -25,6 +25,18 @@ To get the fastest frame update as possible the parallell 16-bit 8080 interface 
 **TODO:** insert image of schematic  
 **TODO:** Calculations for FSMC interface
 
+### FSMC Parameters
+The following table can be found in the reference manual rev 6 on page 1527.  
+
+Parameter | Function | Unit | Min. | Max.
+----------|----------|------|------|-----
+Address setup | Duration of the address setup phase | AHB clock cycle (HCLK) | 0 | 15
+Address hold | Duration of the address hold phase | AHB clock cycle (HCLK) | 1 | 15
+Data setup | Duration of the data setup phase | AHB clock cycle (HCLK) | 1 | 256
+Bust turn | Duration of the bus turnaround phase | AHB clock cycle (HCLK) | 0 | 15
+Clock divide ratio | Number of AHB clock cycles (HCLK) to build one memory clock cycle (CLK) | AHB clock cycle (HCLK) | 2 | 16
+Data latency | Number of clock cycles to issue to the memory before the first data of the burst | Memory clock cycle (CLK) | 2 | 17
+
 ## RA8875 TFT LCD Controller
 Datasheet for the controller can be found [here](http://www.buydisplay.com/download/ic/RA8875.pdf)
 ### Image
