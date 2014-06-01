@@ -1,1 +1,7 @@
-To test the LCD a separate project was created to keep things simple
+## Introduction
+To test the LCD a separate project was created to keep things simple. The code is available [here](https://github.com/hampussandberg/Serial-Monitor-Project/tree/master/Software/freertos-serial-monitor-lcd-test).
+
+## FSMC Problem
+In the new [STM32CubeF4](http://www.st.com/web/en/catalog/tools/PF259243) V1.1.0 library I discovered a problem with using the FSMC interface. From the code used in with the AN2790 application note, available [here](http://www.st.com/web/en/catalog/tools/FM147/CL1794/SC961/SS1743/PF257852), they use a function called _FSMC_NORSRAMCmd_. This was part of the old STM32F4 library V1.3.0 but I can't find it in the new version. What it does is setting the **MBKEN** bit in the SRAM/NOR-Flash chip-select control registers 1..4 (FSMC_BCR1..4) that is needed to enable that particular memory bank. More info can be found in the [reference manual](http://www.st.com/st-web-ui/static/active/en/resource/technical/document/reference_manual/DM00031020.pdf) section 36.5.6 (page 1556 in rev 7).  
+
+What I did was to copy the function from the old library to the new one as can be seen in [this commit](https://github.com/hampussandberg/Serial-Monitor-Project/commit/a163177385bf11857ac56052380733c719f1e595). I'm not sure if this is a bug or if you're supposed to enable the FSMC in some other way but this seems to work.
