@@ -19,6 +19,11 @@ Here are some images of the display I received:
 <br/>
 <em>Date code of display</em>
 </p>
+<p align="center">
+  <img src="https://github.com/hampussandberg/Serial-Monitor-Project/raw/master/Documentation/images/hardware/lcd/lcd-green.png" alt="It's alive!"/>
+<br/>
+<em>It's alive!</em>
+</p>
 
 ## Data Interface
 To get the fastest frame update as possible the parallell 16-bit 8080 interface was chosen. There are a couple of jumpers on the LCD board which has to be set or removed in order to select the interface but all the information is available in the [datasheet](http://www.buydisplay.com/download/manual/ER-TFTM070-5_Datasheet.pdf). The [STM32F407VG](http://www.st.com/web/catalog/mmc/FM141/SC1169/SS1577/LN11/PF252140) microcontroller used has a FSMC interface which can be setup to interface to 16-bit 8080 as detailed in the [AN2790 application note](http://www.st.com/st-web-ui/static/active/en/resource/technical/document/application_note/CD00201397.pdf). The app note is for the STM32F1 series but the connections is the same for the F4-series.  
