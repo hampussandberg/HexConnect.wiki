@@ -4,9 +4,9 @@ Documentation for the project will we located here as it is written. [Updates](h
 
 ## Current Status
 <p align="center">
-  <img src="https://github.com/hampussandberg/Serial-Monitor-Project/raw/master/Documentation/images/hardware/lcd/lcd-green.png" alt="It's alive!"/>
+  <img src="https://github.com/hampussandberg/Serial-Monitor-Project/raw/master/Documentation/images/hardware/lcd/lcd-gui-mockup.png" alt="GUI Mockup on the LCD"/>
 <br/>
-<em>It's alive!</em>
+<em>GUI Mockup on the LCD</em>
 </p>
 
 ## Introduction
