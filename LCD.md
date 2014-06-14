@@ -115,6 +115,14 @@ Datasheet for the controller can be found [here](http://www.buydisplay.com/downl
 <em>RA8875 Controller on the LCD</em>
 </p>
 
+### Block Transfer Engine (BTE)
+The RA8875 controller have a block transfer engine which is used for sending blocks of data to be displayed. In the image below 800*480 = 384 000 16-bit values are sent over the parallell port using the BTE.
+<p align="center">
+  <img src="https://github.com/hampussandberg/Serial-Monitor-Project/raw/master/Documentation/images/hardware/lcd/lcd-bte-golden-gate.png" alt="Displaying an image using the BTE on RA8875"/>
+<br/>
+<em>Displaying an image using the BTE on RA8875</em>
+</p>
+
 
 ## Capacitive Touch
 The LCD module is using the FT5206 IC ([datasheet](http://www.buydisplay.com/download/ic/FT5206.pdf)) for the capacitive touch panel.
