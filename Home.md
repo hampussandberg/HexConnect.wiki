@@ -4,9 +4,9 @@ Documentation for the project will we located here as it is written. [Updates](h
 
 ## Current Status
 <p align="center">
-  <img src="https://github.com/hampussandberg/Serial-Monitor-Project/raw/master/Documentation/images/hardware/lcd/lcd-gui-mockup.png" alt="GUI Mockup on the LCD"/>
+  <img src="https://github.com/hampussandberg/Serial-Monitor-Project/raw/master/Documentation/images/hardware/lcd/lcd-gui-numbers.png" alt="LCD with the GUI showing some numbers and buttons"/>
 <br/>
-<em><a href="https://github.com/hampussandberg/Serial-Monitor-Project/wiki/GUI">GUI Mockup</a> on the LCD</em>
+<em>LCD with the GUI showing some numbers and buttons</em>
 </p>
 
 ## Introduction
