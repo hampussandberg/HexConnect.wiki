@@ -19,7 +19,7 @@ Inspiration was also taken from the oscilloscope I have, a [Rigol DS1052E](http:
 * 2 x [UART](http://en.wikipedia.org/wiki/Uart) at TTL-levels
 * 1 x [RS232](http://en.wikipedia.org/wiki/Rs232)
 * 2 x [CAN](http://en.wikipedia.org/wiki/Controller_area_network)
-* 1 x [I2C](http://en.wikipedia.org/wiki/I2C)
+* 2 x GPIO
 
 **General things:**
 * All channels should be properly isolated with both power and communication isolation. 
@@ -47,14 +47,12 @@ Inspiration was also taken from the oscilloscope I have, a [Rigol DS1052E](http:
 * A termination resistor should be able to be switched in if wanted by the user.
 * The termination resistor should be located after the disconnect relay so that it can be terminated without the channel being on.
 
-**I2C:**
-* Pull-ups should be able to be switched on or off.
-* The power should be switchable between the internal isolated 5 V or external power supplied by the I2C connector.
-* The device should be able to scan the I2C bus for other devices.
+**GPIO:**
+* 5V tolerant.
+* Selectable between input and output.
 
 **Extra features which are not as important:**
 * 2 x ADC channels with auto-ranging capability and 0-50 V input
-* **TODO** N x GPIO channels for outputting PWM, relay?, input?
 * A real-time clock should display the time on the display.
 * A user should be able to set the clock via the touch interface.
 * A temperature sensor should be available to display the temperature on the screen.
