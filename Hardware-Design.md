@@ -4,7 +4,7 @@
 - [CAN](#can)
 - [UART](#uart)
 - [RS-232](#rs-232)
-- [I2C](#i2c)
+- [GPIO](#gpio)
 - [Power](#power)
 - [ADC](#adc)
 - [Communication](#communication)
@@ -31,7 +31,8 @@ A [STM32F407VG](http://www.st.com/web/catalog/mmc/FM141/SC1169/SS1577/LN11/PF252
 * Flexible static memory controller (FSMC) for interfacing with the [LCD](https://github.com/hampussandberg/Serial-Monitor-Project/wiki/LCD)
 * 2 x CAN interfaces
 * 4 x UARTs
-* 2 x I2C, one for external channel and one used internally
+* 1 x I2C
+* USB Bootloader built in
 * SDIO interface for SD card
 * Real-time Clock (RTC)
 * Available as part of the [STM32F4DISCOVERY](http://www.st.com/web/catalog/tools/FM116/SC959/SS1532/PF252419) evaluation tool -> This makes it possible to test the system before sending the PCB off for manufacturing.
@@ -137,38 +138,8 @@ The same design is used as for the [UART channels](#uart) so take a look there f
 
 ***
 
-### I2C
+### GPIO
 **Isolation:**  
-To isolate I2C an [ADUM1250](http://www.analog.com/en/interface-isolation/digital-isolators/adum1250/products/product.html) is used which is designed specifically for I2C isolation, and it supports up to 1000 kHz operation. One thing to remember is that pull-ups are needed on both sides of the isolator as I2C is an open-drain type of bus. For power isolation a CME0505SC is used like all the other channels. The image below show the isolator for the I2C channel.
-<p align="center">
-  <img src="https://github.com/hampussandberg/Serial-Monitor-Project/raw/master/Documentation/images/hardware/i2c-isolation.png" alt="I2C Isolation"/>
-<br/>
-<em>I2C Isolation</em>
-</p>
-
-**Pull-ups:**  
-On the isolated side of the I2C-interface it might be useful for the user to be able to select if pull-ups should be used or not. If the Serial Monitor is connected to an I2C-bus which already has pull-ups it's probably preferable to not used it in the Serial Monitor. The pull-ups are therefore switchable with a relay and are note switched in as default.
-<p align="center">
-  <img src="https://github.com/hampussandberg/Serial-Monitor-Project/raw/master/Documentation/images/hardware/i2c-pull-ups.png" alt="I2C Pull-ups"/>
-<br/>
-<em>I2C Pull-ups</em>
-</p>
-
-**Switching Relay:**  
-The same design is used as for the [UART channels](#uart) so take a look there for more details.
-<p align="center">
-  <img src="https://github.com/hampussandberg/Serial-Monitor-Project/raw/master/Documentation/images/hardware/i2c-switch.png" alt="I2C Switch"/>
-<br/>
-<em>I2C Switch</em>
-</p>
-
-**Voltage Selection Relay:**  
-The same design is used as for the [UART channels](#uart) so take a look there for more details.
-<p align="center">
-  <img src="https://github.com/hampussandberg/Serial-Monitor-Project/raw/master/Documentation/images/hardware/i2c-voltage-relay.png" alt="I2C Voltage Relay"/>
-<br/>
-<em>I2C Voltage Relay</em>
-</p>
 
 ***
 
@@ -289,7 +260,7 @@ For hobby projects there's usually not that much thought that goes into protecti
 
 **RS232:**  
 
-**I2C:**  
+**GPIO:**  
 
 **ADC:**  
 
