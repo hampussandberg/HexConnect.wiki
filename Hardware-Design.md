@@ -43,7 +43,7 @@ One good thing about the STM32 series of microcontroller (and many other ARM bas
 
 ### CAN
 **Isolation:**  
-The signals coming from the MCU (CAN1_RX and CAN1_TX) are isolated using an [ADUM1201](http://www.analog.com/en/interface-isolation/digital-isolators/adum1201/products/product.html) dual channel digital isolator. This will isolate the communication signals but the power has to isolated as well so that everything on the right side of the ADUM1201 is physically disconnected from the left side. This is done using a [CME0505SC](http://www.murata-ps.com/en/cme0505sc.html) isolated DC/DC converter as can be seen in the image below.  
+The signals coming from the MCU (CAN1_RX and CAN1_TX) are isolated using a [FOD8012](http://www.fairchildsemi.com/pf/FO/FOD8012.html) dual channel optical isolator. One alternative to FOD8012 is [ADUM1201](http://www.analog.com/en/interface-isolation/digital-isolators/adum1201/products/product.html) which is a bit cheaper but uses a kind of transformer type of construction instead of the optical in the FOD8012. This will isolate the communication signals but the power has to isolated as well so that everything on the right side of the FOD8012 is physically disconnected from the left side. This is done using a [CME0505SC](http://www.murata-ps.com/en/cme0505sc.html) isolated DC/DC converter as can be seen in the image below.  
 <p align="center">
   <img src="https://github.com/hampussandberg/Serial-Monitor-Project/raw/master/Documentation/images/hardware/can1-iso-pwr.png" alt="CAN1 Power Isolation"/>
 <br/>
@@ -78,7 +78,7 @@ On a CAN bus there has to be a termination resistor in each end of the bus with 
 
 ### UART
 **Isolation:**  
-For simplicity and also to keep the number of different components to a minimum the ADUM1201 is used to isolate the UART channels as well, as can be seen in the image below.
+For simplicity and also to keep the number of different components to a minimum the FOD8012 is used to isolate the UART channels as well, as can be seen in the image below.
 <p align="center">
   <img src="https://github.com/hampussandberg/Serial-Monitor-Project/raw/master/Documentation/images/hardware/uart1-isolation.png" alt="UART1 Isolation"/>
 <br/>
@@ -204,7 +204,7 @@ The MAX1301 has an internal 4.096 V voltage reference with an accuracy of 40 mV 
 The sample rate for the MAX1301 is specified as 115 ksps maximum. A good explanation on how this relates to the highest frequency possible to measure can be found [here](http://www.ni.com/white-paper/2709/en/). Basically it is limited by the so-called [Nyquist Theorem](http://en.wikipedia.org/wiki/Nyquist%E2%80%93Shannon_sampling_theorem) which states that the sample rate has to be at least twice the highest frequency component in the signal we want to measure. That means the highest frequency this circuit will be able to measure is below 115/2 = **60 kHz**.  
 
 **Isolation:**  
-To isolate the ADC channel an [ADUM1401](http://www.analog.com/en/interface-isolation/digital-isolators/adum1401/products/product.html) digital isolator is used as it fits well with the four-wire SPI bus used. The circuit is shown below.
+To isolate the ADC channel three optocouplers are used. There's a dual channel bi-directional FOD8012 for the MISO and MOSI signals and for the clock (SCK) and chip select (CS) signal a regular optocoupler named [FODM8071](http://www.fairchildsemi.com/ds/FO/FODM8071.pdf) is used. One alternative to using these three ICs would be an [ADUM1401](http://www.analog.com/en/interface-isolation/digital-isolators/adum1401/products/product.html) digital isolator, but I've tried keeping the isolators as optocouplers to minimize any noise. The circuit is shown below.
 <p align="center">
   <img src="https://github.com/hampussandberg/Serial-Monitor-Project/raw/master/Documentation/images/hardware/adc-isolation.png" alt="ADC Isolation"/>
 <br/>
