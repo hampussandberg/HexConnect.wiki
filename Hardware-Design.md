@@ -248,7 +248,12 @@ The Micro SD Card slot is located on the back of the LCD as can be seen in the i
 ***
 
 ### Temperature Sensor
-
+There's a simple digital temperature sensor on the board with a decent accuracy depending on what range you want to measure. Considering it shouldn't get to hot it will be correct by ±0.25°C which should be enough for the purpose it serves. The device is a [MCP9808](http://www.microchip.com/wwwproducts/Devices.aspx?dDocName=en556182) communicating with the MCU on the I2C-bus.
+<p align="center">
+  <img src="https://github.com/hampussandberg/Serial-Monitor-Project/raw/master/Documentation/images/hardware/temp-sensor.png" alt="Temperature sensor"/>
+<br/>
+<em>Temperature sensor</em>
+</p>
 ***
 
 ### Input Protection
@@ -307,4 +312,5 @@ For ESD protection of the USB interface an [IP4234CZ6](http://www.nxp.com/produc
 ***
 
 ## PCB Design
-The design of the PCB will be described here.
+Even thought there's a lot of signals going to and from the MCU to various interfaces a 2 layer board was enough because of the space that was available. For simplicity the PCB is the same size as the LCD-board which makes it easy to mount them together. The routing of the board was made easier because the system was designed as a couple of blocks with signals connecting them to the MCU. By starting to place the different blocks in their own area of the board and routing them separately the complexity was reduced a lot.
+Some renderings from the manufacturer I use ([OSH Park](https://oshpark.com/)) can be seen below.
