@@ -254,15 +254,55 @@ The Micro SD Card slot is located on the back of the LCD as can be seen in the i
 ### Input Protection
 For hobby projects there's usually not that much thought that goes into protection of the device designed and the biggest reason is probably cost. There might be a fuse somewhere to protect against a short circuit and those are quite cheap but ESD protection is a bit more expensive for something your device will work without. That's probably one of the main differences between a hobby device and a more commercial device and it makes sense to pay more attention to protection on a device you don't know where and how it's going to be used. For this project there's ESD protection on all input channels which can be left off if cost is a problem. NXP has an [application guide](http://www.nxp.com/documents/brochure/75017480.pdf) on this kind of protection with some examples of protection devices for various interfaces. Most of the protection used here is following those examples.
 
+On all inputs there is a 1 nF capacitor connected to ground. This will help in an ESD event as the energy will first go into charging this capacitor before entering the rest of the circuit. Some more explanation is given [here](http://www.resistor.in/?q=ESD).
+
 **CAN:**  
+For the CAN channels a [PESD1CAN](http://www.nxp.com/products/automotive/discretes/esd_protection/PESD1CAN.html) TVS diode is used which supposedly is designed for CAN.
+<p align="center">
+  <img src="https://github.com/hampussandberg/Serial-Monitor-Project/raw/master/Documentation/images/hardware/esd-can.png" alt="ESD Protection CAN"/>
+<br/>
+<em>ESD Protection CAN</em>
+</p>
 
 **UART:**  
+The UARTs can be considered as "normal" outputs in the sense that they don't deal with any high voltages so a regular 5V TVS diode is used, [PESD5V0L2BT](http://www.nxp.com/products/automotive/discretes/esd_protection/PESD5V0L2BT.html)
+<p align="center">
+  <img src="https://github.com/hampussandberg/Serial-Monitor-Project/raw/master/Documentation/images/hardware/esd-uart.png" alt="ESD Protection UART"/>
+<br/>
+<em>ESD Protection UART</em>
+</p>
 
 **RS232:**  
+For the RS-232 the TVS has to handle higher voltages so a [PESD12VL2BT](http://www.nxp.com/products/automotive/discretes/esd_protection/PESD12VL2BT.html) was chosen.
+<p align="center">
+  <img src="https://github.com/hampussandberg/Serial-Monitor-Project/raw/master/Documentation/images/hardware/esd-rs-232.png" alt="ESD Protection RS-232"/>
+<br/>
+<em>ESD Protection RS-232</em>
+</p>
 
 **GPIO:**  
+The GPIOs have the same kind of protection as the UARTs.
+<p align="center">
+  <img src="https://github.com/hampussandberg/Serial-Monitor-Project/raw/master/Documentation/images/hardware/esd-rs-232.png" alt="ESD Protection GPIO"/>
+<br/>
+<em>ESD Protection GPIO</em>
+</p>
 
 **ADC:**  
+As the ADC should be able to handle quite high voltages it requires a TVS diode with a higher reverse standoff voltage. Here a [PESD24VL2BT](http://www.nxp.com/products/automotive/discretes/esd_protection/PESD24VL2BT.html) is used.
+<p align="center">
+  <img src="https://github.com/hampussandberg/Serial-Monitor-Project/raw/master/Documentation/images/hardware/esd-adc.png" alt="ESD Protection ADC"/>
+<br/>
+<em>ESD Protection ADC</em>
+</p>
+
+**USB:**  
+For ESD protection of the USB interface an [IP4234CZ6](http://www.nxp.com/products/esd_emi_and_signal_conditioning/general_esd_protection_devices/ultra_low_capacitance_esd_protection_devices_lt_2_pf/IP4234CZ6.html) was chosen that is designed for USB 2.0.
+<p align="center">
+  <img src="https://github.com/hampussandberg/Serial-Monitor-Project/raw/master/Documentation/images/hardware/esd-usb.png" alt="ESD Protection USB"/>
+<br/>
+<em>ESD Protection USB</em>
+</p>
 
 ***
 
