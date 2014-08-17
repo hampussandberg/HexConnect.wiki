@@ -10,7 +10,7 @@
 - [Communication](#communication)
 - [Storage](#storage)
 - [Temperature Sensor](#temperature-sensor)
-- [Thermocouple Sensor](#Thermocouple-sensor)
+- [Thermocouple Sensor](#thermocouple-sensor)
 - [Input Protection](#input-protection)
 
 **[PCB Design](#pcb-design)**
