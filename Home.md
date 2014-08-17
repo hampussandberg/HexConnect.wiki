@@ -68,6 +68,7 @@ Inspiration was also taken from the oscilloscope I have, a [Rigol DS1052E](http:
 * [LCD](https://github.com/hampussandberg/Serial-Monitor-Project/wiki/LCD)
 * [Hardware Design](https://github.com/hampussandberg/Serial-Monitor-Project/wiki/Hardware-Design)
 * [Pinout and Dimensions](https://github.com/hampussandberg/Serial-Monitor-Project/wiki/Pinout-and-Dimensions)
+* [Schematic](https://github.com/hampussandberg/Serial-Monitor-Project/raw/master/Documentation/Serial%20Monitor%20Project%20Schematics.PDF)
 
 ## Software
 The software can be found [here](https://github.com/hampussandberg/Serial-Monitor-Project/tree/master/Software)
@@ -75,4 +76,5 @@ The software can be found [here](https://github.com/hampussandberg/Serial-Monito
 * [freertos-serial-monitor-lcd-test](https://github.com/hampussandberg/Serial-Monitor-Project/wiki/freertos-serial-monitor-lcd-test)
 
 ## Updates
+**2014-08-17:** The PCB is now done and ordered from [OSH Park](https://oshpark.com/). It should arrive in the beginning of september.
 **2014-06-01:** The LCD is now working using a [STM32F4DISCOVERY](http://www.st.com/web/catalog/tools/FM116/SC959/SS1532/PF252419) board. More test are to be done but now we know the pin connections are correct.
