@@ -258,6 +258,19 @@ There's a simple digital temperature sensor on the board with a decent accuracy 
 ***
 
 ### Thermocouple Sensor
+As an extra feature there is an input for a thermocouple sensor so that external temperature measurements can be done. The main component for this channel is a [MAX31855K](http://www.maximintegrated.com/en/products/analog/sensors-and-sensor-interface/MAX31855.html) K-type Thermocouple-to-Digital Converter seen below.
+<p align="center">
+  <img src="https://github.com/hampussandberg/Serial-Monitor-Project/raw/master/Documentation/images/hardware/MAX31855K.png" alt="MAX31855K"/>
+<br/>
+<em>MAX31855K</em>
+</p>
+
+This is connected to the same SPI bus as the ADC converter but with it's own separate isolation so that hopefully the rest of the system will be protected. To be able to switch between this and the ADC an inverter is connected to the chip-select signal before it goes to the MAX31855K so that it will be deselected when the ADC is selected and vice versa.
+<p align="center">
+  <img src="https://github.com/hampussandberg/Serial-Monitor-Project/raw/master/Documentation/images/hardware/spi-cs-inverter.png" alt="Inverter for the CS signal"/>
+<br/>
+<em>Inverter for the CS signal</em>
+</p>
 
 ***
 
