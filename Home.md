@@ -54,7 +54,8 @@ Inspiration was also taken from the oscilloscope I have, a [Rigol DS1052E](http:
 * 2 x ADC channels with auto-ranging capability and 0-50 V input
 * A real-time clock should display the time on the display.
 * A user should be able to set the clock via the touch interface.
-* A temperature sensor should be available to display the temperature on the screen.
+* An internal temperature sensor should be available to display the temperature on the screen.
+* An input for an external thermocouple temperature sensor
 
 **Storage:**
 * SD-card should be removable by the user in order to save/load data.
