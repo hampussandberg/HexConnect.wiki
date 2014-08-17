@@ -328,6 +328,14 @@ For ESD protection of the USB interface an [IP4234CZ6](http://www.nxp.com/produc
 <em>ESD Protection USB</em>
 </p>
 
+**Power:**
+To protect the power input a [SMAJ36CA](http://www.littelfuse.com/products/tvs-diodes/surface-mount/smaj/smaj36ca.aspx) TVS diode is used that is rated for 36 V so that one can use the whole input range of the DC/DC converter. Because the TVS is placed before the reverse protection diode one have to assume that the polarity can (will) be reversed so a bidirectional TVS diode has to be used, otherwise it would start conducting and basically shorting the source supplying the power.
+<p align="center">
+  <img src="https://github.com/hampussandberg/Serial-Monitor-Project/raw/master/Documentation/images/hardware/esd-power.png" alt="ESD Protection Power"/>
+<br/>
+<em>ESD Protection Power</em>
+</p>
+
 ***
 
 ## PCB Design
