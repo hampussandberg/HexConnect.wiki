@@ -140,7 +140,19 @@ The same design is used as for the [UART channels](#uart) so take a look there f
 ***
 
 ### GPIO
+**Input/Output switching:**  
+The two GPIO channels can as the name implies be used as either inputs or outputs and can be chosen from software. From the MCU there are two signals to each channel, one that sets the direction and one where the actual signal is. To be able to switch between the two modes a couple of single-pole double-throw (SPDT) analog switches are used, namely [SN74LVC1G3157](http://www.ti.com/product/sn74lvc1g3157). They have a fairly low On-State resistance of around 8Ω @Vcc=3V which should be good enough as the GPIO channels are NOT meant to drive any big loads. If anyone wants to do that they can add some circuitry which takes the GPIO channel as an input signal. As for the speed the datasheet claims 300 MHz @Vcc=3V which is way beyond the limit of the MCU.
+<p align="center">
+  <img src="https://github.com/hampussandberg/Serial-Monitor-Project/raw/master/Documentation/images/hardware/gpio-circuit.png" alt="GPIO Channel 0 circuit"/>
+<br/>
+<em>GPIO Channel 0 circuit</em>
+</p>
+
 **Isolation:**  
+As can be seen in the image above a FOD8012 is used here to get the input and output functionality. There's also a FODM8071 to isolate the direction signal which is used for the SN74LVC1G3157 directly connected to the connector.
+
+**Voltage Levels:**  
+The GPIO channels are driven by two separate 3.3V isolated DC/DC converter which means that if the channel is configured as an output a HIGH signal will be 3.3V. This should work with 5V system as the threshold for a HIGH signal is usually below 3.3V so it will register as HIGH. If on the other hand the channel is configured as an input and a 5V signal is applied there could be a problem. According to the datasheet for SN74LVC1G3157 the maximum I/O voltage range is Vcc+0.5V = 3.8V. **TODO:** I will perform some test to see if this is true or if it's ok to input a 5V signal.
 
 ***
 
