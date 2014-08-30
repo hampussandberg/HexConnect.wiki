@@ -228,6 +228,15 @@ To isolate the ADC channel three optocouplers are used. There's a dual channel b
 
 ### Communication
 **USB:**  
+A micro USB connector is connected to the Full-Speed USB interface of the MCU which makes it possible to have a high speed connection to a computer. The first usage though is for the built in bootloader of the MCU so that one can load new firmware into the device easily.
+
+**Bootloader:**  
+On the MCU there's an embedded bootloader that is programmed by ST from factory (so you can't change it which is a good thing). To enter the bootloader a switch shown below has to be set to the boot position and the power has to be cycled. Once this is done and a micro USB is connected to the device a DFU (device firmware upgrade) can be performed using some software running on the computer.
+<p align="center">
+  <img src="https://github.com/hampussandberg/Serial-Monitor-Project/raw/master/Documentation/images/hardware/bootloader.png" alt="Bootloader switch"/>
+<br/>
+<em>Bootloader switch</em>
+</p>
 
 **Spark Core:**  
 Wireless connectivity is an optional part of the device and to make it really simple the [Spark Core](https://www.spark.io/) was chosen. It's basically an Arduino Compatible, Wi-Fi enabled development platform with great [documentation](http://docs.spark.io/) and it's open source too so there's not much else to ask for. The alternative would have been to use a CC3000 module (which the Spark Core uses) or some other wireless module and start writing code to interface with it but it didn't make any sense when it's an optional part of the device. With the Spark Core it's basically plug and play and the software that has to be written for it is probably way less, and it also off-loads the connectivity from the main microcontroller. Another good thing with using this development platform is that the header used to mount it can be used for a custom module if someone has other needs. The headers have 5 V power and a UART interface talking to the main MCU which means you could make a PCB for [nRF24L01+](https://www.nordicsemi.com/eng/Products/2.4GHz-RF/nRF24L01P), a [Xbee](http://www.digi.com/xbee/) or some other module. As long as the pin header has the same spacing as the Spark Core you could plug in anything you want.
@@ -236,8 +245,6 @@ Wireless connectivity is an optional part of the device and to make it really si
 <br/>
 <em>Spark Core</em>
 </p>
-
-**Switching Relay:**  
 
 ***
 
