@@ -1,6 +1,6 @@
 # Welcome to the Serial Monitor Project wiki!
 
-Documentation for the project will we located here as it is written. [Updates](https://github.com/hampussandberg/Serial-Monitor-Project/wiki#updates) are available on the bottom of this page.
+Documentation for the project will we located here as it is written. [Updates](https://github.com/hampussandberg/Serial-Monitor-Project/wiki#updates) are available at the bottom of this page.
 
 ## Current Status
 <p align="center">
