@@ -79,7 +79,7 @@ Inspiration was also taken from the oscilloscope I have, a [Rigol DS1052E](http:
 
 ## Software
 The software can be found [here](https://github.com/hampussandberg/Serial-Monitor-Project/tree/master/Software)
-* **TODO:** freertos-serial-monitor
+* [freertos-serial-monitor](https://github.com/hampussandberg/Serial-Monitor-Project/wiki/freertos-serial-monitor)
 * [freertos-serial-monitor-lcd-test](https://github.com/hampussandberg/Serial-Monitor-Project/wiki/freertos-serial-monitor-lcd-test)
 
 ## Updates
