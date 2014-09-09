@@ -79,8 +79,8 @@ Inspiration was also taken from the oscilloscope I have, a [Rigol DS1052E](http:
 
 ## Software
 The software can be found [here](https://github.com/hampussandberg/Serial-Monitor-Project/tree/master/Software)
-* [freertos-serial-monitor](https://github.com/hampussandberg/Serial-Monitor-Project/wiki/freertos-serial-monitor)
-* [freertos-serial-monitor-lcd-test](https://github.com/hampussandberg/Serial-Monitor-Project/wiki/freertos-serial-monitor-lcd-test)
+* [freertos-serial-monitor](https://github.com/hampussandberg/Serial-Monitor-Project/wiki/freertos-serial-monitor) (Main software)
+* [freertos-serial-monitor-lcd-test](https://github.com/hampussandberg/Serial-Monitor-Project/wiki/freertos-serial-monitor-lcd-test) (Test software, not used anymore)
 
 ## Updates
 **2014-09-09:** I received the PCBs on september 5th and assembled one immediately. For some reason it wouldn't work when I tried to program it and when I followed to code execution during a debug session there was an indication that something was wrong with the external oscillator. One look at the schematic and the problem was obvious, the two oscillators are connected to the opposite pins! It was therefore trying to run the MCU on 32.768 kHz instead of 8 MHz. Unfortunately the fix required me to cut some traces on the board and solder some jumper wires but now it works at least.  
