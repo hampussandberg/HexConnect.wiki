@@ -83,5 +83,6 @@ The software can be found [here](https://github.com/hampussandberg/Serial-Monito
 * [freertos-serial-monitor-lcd-test](https://github.com/hampussandberg/Serial-Monitor-Project/wiki/freertos-serial-monitor-lcd-test)
 
 ## Updates
+**2014-09-09:** I received the PCBs on september 5th and assembled one immediately. For some reason it wouldn't work when I tried to program it and when I followed to code execution during a debug session there was an indication that something was wrong with the external oscillator. One look at the schematic and the problem was obvious, the two oscillators are connected to the opposite pins! It was therefore trying to run the MCU on 32.768 kHz instead of 8 MHz. Unfortunately the fix required me to cut some traces on the board and solder some jumper wires but now it works at least.  
 **2014-08-17:** The PCB is now done and ordered from [OSH Park](https://oshpark.com/). It should arrive in the beginning of september.  
 **2014-06-01:** The LCD is now working using a [STM32F4DISCOVERY](http://www.st.com/web/catalog/tools/FM116/SC959/SS1532/PF252419) board. More test are to be done but now we know the pin connections are correct.
