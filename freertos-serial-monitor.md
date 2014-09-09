@@ -27,25 +27,51 @@ Each channel has it's own task that is responsible to manage that channel and th
 
 
 ### background_task
+**FILES:** [Source](https://github.com/hampussandberg/Serial-Monitor-Project/blob/master/Software/freertos-serial-monitor/src/application/background_task.c), [Header](https://github.com/hampussandberg/Serial-Monitor-Project/blob/master/Software/freertos-serial-monitor/include/application/background_task.h)  
 In this task we take care of things that aren't that important but still needs to be done. These are:
 - Blinking LED_0 to indicate that the program is actually running
-- Getting the temperature from the onboard sensor and display it on the LCD
+- Getting the temperature from the internal sensor and display it on the LCD
 - **TODO:** Read the time and display it on the LCD
 
+#### LED Blink
+
+#### Internal Temperature Sensor
+
+#### Time
 
 
 ### lcd_task
+**FILES:** [Source](https://github.com/hampussandberg/Serial-Monitor-Project/blob/master/Software/freertos-serial-monitor/src/application/lcd_task.c), [Header](https://github.com/hampussandberg/Serial-Monitor-Project/blob/master/Software/freertos-serial-monitor/include/application/lcd_task.h)  
+The lcd_task is responsible to talking to the LCD and it should be the only task that does this. If some other task wants to display something on the LCD they have send a message to this task which in turn will take care of each message one after the other. By doing so we avoid multiple tasks trying to access the LCD data interface at the same time and we get a central point the program where all data to the display is going through.  
+
+Messages that can be sent to the lcd_task are described [here](https://github.com/hampussandberg/Serial-Monitor-Project/wiki/LCD-Task-Messages).  
+
+**TODO:** Figure of the communication between lcd_task and other tasks.
+
 
 ### can1_task
+**FILES:** [Source](https://github.com/hampussandberg/Serial-Monitor-Project/blob/master/Software/freertos-serial-monitor/src/application/can1_task.c), [Header](https://github.com/hampussandberg/Serial-Monitor-Project/blob/master/Software/freertos-serial-monitor/include/application/can1_task.h)  
+
 
 ### can2_task
+**FILES:** [Source](https://github.com/hampussandberg/Serial-Monitor-Project/blob/master/Software/freertos-serial-monitor/src/application/can2_task.c), [Header](https://github.com/hampussandberg/Serial-Monitor-Project/blob/master/Software/freertos-serial-monitor/include/application/can2_task.h)  
+
 
 ### uart1_task
+**FILES:** [Source](https://github.com/hampussandberg/Serial-Monitor-Project/blob/master/Software/freertos-serial-monitor/src/application/uart1_task.c), [Header](https://github.com/hampussandberg/Serial-Monitor-Project/blob/master/Software/freertos-serial-monitor/include/application/uart1_task.h)  
+
 
 ### uart2_task
+**FILES:** [Source](https://github.com/hampussandberg/Serial-Monitor-Project/blob/master/Software/freertos-serial-monitor/src/application/uart2_task.c), [Header](https://github.com/hampussandberg/Serial-Monitor-Project/blob/master/Software/freertos-serial-monitor/include/application/uart2_task.h)  
+
 
 ### rs232_task
+**FILES:** [Source](https://github.com/hampussandberg/Serial-Monitor-Project/blob/master/Software/freertos-serial-monitor/src/application/rs232_task.c), [Header](https://github.com/hampussandberg/Serial-Monitor-Project/blob/master/Software/freertos-serial-monitor/include/application/rs232_task.h)  
+
 
 ### gpio0_task
+**FILES:** [Source](https://github.com/hampussandberg/Serial-Monitor-Project/blob/master/Software/freertos-serial-monitor/src/application/gpio0_task.c), [Header](https://github.com/hampussandberg/Serial-Monitor-Project/blob/master/Software/freertos-serial-monitor/include/application/gpio0_task.h)  
+
 
 ### gpio1_task
+**FILES:** [Source](https://github.com/hampussandberg/Serial-Monitor-Project/blob/master/Software/freertos-serial-monitor/src/application/gpio1_task.c), [Header](https://github.com/hampussandberg/Serial-Monitor-Project/blob/master/Software/freertos-serial-monitor/include/application/gpio1_task.h)  
