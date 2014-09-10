@@ -1,12 +1,12 @@
-# Introduction
+## Introduction
 As the Serial Monitor will have a lot of graphical elements displayed on the screen I created a GUI library to manage all these elements.
 
-# Elements
+## Elements
 
-## Object (GUIObject)
+### Object (GUIObject)
 
-## Text box (GUITextBox)
+### Text box (GUITextBox)
 
-## Button (GUIButton)
+### Button (GUIButton)
 
-## Container (GUIContainer)
+### Container (GUIContainer)
