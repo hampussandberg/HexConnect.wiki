@@ -4,6 +4,11 @@ As the Serial Monitor will have a lot of graphical elements displayed on the scr
 ## Elements
 
 ### Object (GUIObject)
+<p align="center">
+  <img src="https://raw.githubusercontent.com/hampussandberg/Serial-Monitor-Project/master/Documentation/images/software/GUIObject.png" alt="GUIObject"/>
+<br/>
+<em>GUIObject</em>
+</p>
 The **GUIObject** is declared as a struct seen below. This is the basic building block of Simple GUI which all other elements have an instance of. It's here the ID is located as well as basic position and size of the object. There's also a layer parameter which is not used yet **TODO**.  
 
 	typedef struct
@@ -29,7 +34,11 @@ The **GUIObject** is declared as a struct seen below. This is the basic building
 	} GUIObject;
 
 ### Button (GUIButton)
-
+<p align="center">
+  <img src="https://raw.githubusercontent.com/hampussandberg/Serial-Monitor-Project/master/Documentation/images/software/GUIButton.png" alt="GUIButton"/>
+<br/>
+<em>GUIButton</em>
+</p>
 
 	typedef struct
 	{
@@ -59,7 +68,11 @@ The **GUIObject** is declared as a struct seen below. This is the basic building
 	} GUIButton;
 
 ### Text box (GUITextBox)
-
+<p align="center">
+  <img src="https://raw.githubusercontent.com/hampussandberg/Serial-Monitor-Project/master/Documentation/images/software/GUITextBox.png" alt="GUITextBox"/>
+<br/>
+<em>GUITextBox</em>
+</p>
 
 	typedef struct
 	{
@@ -85,6 +98,11 @@ The **GUIObject** is declared as a struct seen below. This is the basic building
 
 
 ### Container (GUIContainer)
+<p align="center">
+  <img src="https://raw.githubusercontent.com/hampussandberg/Serial-Monitor-Project/master/Documentation/images/software/GUIContainer.png" alt="GUITextBox"/>
+<br/>
+<em>GUITextBox</em>
+</p>
 
 	typedef struct
 	{
