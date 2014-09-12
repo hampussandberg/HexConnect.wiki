@@ -67,15 +67,16 @@ Messages that can be sent to the lcd_task are described [here](https://github.co
 **FILES RS232:** [Source](https://github.com/hampussandberg/Serial-Monitor-Project/blob/master/Software/freertos-serial-monitor/src/application/rs232_task.c), [Header](https://github.com/hampussandberg/Serial-Monitor-Project/blob/master/Software/freertos-serial-monitor/include/application/rs232_task.h)  
 These three tasks have basically the same functionality.
 
+**Initialization:**  
+The first thing that happens in these tasks is that they create all FreeRTOS elements that are used and then they initialize the relays and setup the GPIOs for the UART. As mentioned in the [UART library](https://github.com/hampussandberg/Serial-Monitor-Project/blob/master/Software/freertos-serial-monitor/system/src/stm32f4-hal/stm32f4xx_hal_uart.c#L28) the pins should be set as alternate function with pull-ups. The UART peripheral is not initialized here but instead whenever the user decides to connect the channel and when they disconnect the peripheral is deinitialized.  
+**IMPORTANT NOTE:** When setting up the UART make sure you are using the **UART** library not the **USART** library as I first did without noticing. They are two completely different modes you can run the UART in.
+
 **Input buffer:**  
 When one byte of data is received from the outside world this is saved into one of two buffers. The reason for having two buffers is that when one is used for writing the other can be used for reading and by reading I mean reading and saving to SPI FLASH. Once the data is there it can be read by other task whenever they feel like it.
 <p align="center">
   <img src="https://github.com/hampussandberg/Serial-Monitor-Project/raw/master/Documentation/images/software/uart-input-buffer.png" alt="UART Input Buffer"/>
 <br/>
 <em>UART Input Buffer</em>
-
-**TODO:** Remember UART != USART!
-
 
 ***
 
