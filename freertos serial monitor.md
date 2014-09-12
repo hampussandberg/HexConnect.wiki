@@ -78,8 +78,8 @@ When one byte of data is received from the outside world this is saved into one 
 <br/>
 <em>UART Input Buffer</em>
 
-**Output buffer:** 
-The transmit function is protected with a semaphore to make sure only one task can transmit at the same time. This is important as it would otherwise try to transmit different data and it would become a giant mess. When the semaphore is free and the task is allowed to transmit the data is first copied to an internal buffer of the uart channel task to make sure the data sent is what it should be. After that the library basically takes care of it all when you have called the _HAL_UART_Transmit_IT_ function.
+**Output buffer:**  
+The transmit function is protected with a semaphore to make sure only one task can transmit at the same time. This is important as it would otherwise try to transmit different data and it would become a giant mess. When the semaphore is free and the task is allowed to transmit the data is first copied to an internal output buffer of the UART channel task to make sure the data sent is what it should be. After that the library basically takes care of it all when you have called the _HAL_UART_Transmit_IT_ function.
 
 ***
 
