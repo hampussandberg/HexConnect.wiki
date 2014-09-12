@@ -59,7 +59,7 @@ Messages that can be sent to the lcd_task are described [here](https://github.co
 
 ### uart1_task
 **FILES:** [Source](https://github.com/hampussandberg/Serial-Monitor-Project/blob/master/Software/freertos-serial-monitor/src/application/uart1_task.c), [Header](https://github.com/hampussandberg/Serial-Monitor-Project/blob/master/Software/freertos-serial-monitor/include/application/uart1_task.h)  
-
+**TODO:** Remember UART != USART!
 
 ### uart2_task
 **FILES:** [Source](https://github.com/hampussandberg/Serial-Monitor-Project/blob/master/Software/freertos-serial-monitor/src/application/uart2_task.c), [Header](https://github.com/hampussandberg/Serial-Monitor-Project/blob/master/Software/freertos-serial-monitor/include/application/uart2_task.h)  
