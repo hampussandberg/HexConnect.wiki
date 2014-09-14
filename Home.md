@@ -4,9 +4,9 @@ Documentation for the project will we located here as it is written. [Updates](h
 
 ## Current Status
 <p align="center">
-  <img src="https://github.com/hampussandberg/Serial-Monitor-Project/raw/master/Documentation/images/hardware/lcd/lcd-gui-with-touch.jpg" alt="GUI with working touch"/>
+  <img src="https://github.com/hampussandberg/Serial-Monitor-Project/raw/master/Documentation/images/hardware/lcd/lcd-gui-scroll.jpg" alt="GUI with scroll"/>
 <br/>
-<em>GUI with working touch</em>
+<em>GUI with scroll</em>
 
 ## Introduction
 This project is aiming to create a serial monitor for displaying data from various serial ports. The idea came from my recent purchase of a [Rigol DG1032Z](http://www.rigolna.com/products/waveform-generators/dg1000z/dg1032z/), which is an Arbitrary Waveform Function Generator. I started thinking what other types of equipment I could need in my electronics lab to help me with my projects. One thing that came to mind was this serial monitor, which you can connect to for example the TX and RX pins of an Arduino and display the data coming out there. The alternative would be to open up the Arduino Enviroment and the serial monitor there and therefore require a computer.  
@@ -84,6 +84,8 @@ The software can be found [here](https://github.com/hampussandberg/Serial-Monito
 * [freertos-serial-monitor-lcd-test](https://github.com/hampussandberg/Serial-Monitor-Project/wiki/freertos-serial-monitor-lcd-test) (Test software, not used anymore)
 
 ## Updates
+**2014-09-14:** A lot of work has been done on the UART channels and the GUI so that scroll now is functional and data can be written and read from the SPI FLASH. Next thing to do are the CAN channels.
+
 **2014-09-12:** BIG FAT NOTE regarding the STM32CubeF4! If you want to have a UART remember to use the UART library files **NOT** the USART library files. I learned this the hard way!  
 
 **2014-09-09:** I received the PCBs on september 5th and assembled one immediately. For some reason it wouldn't work when I tried to program it and when I followed to code execution during a debug session there was an indication that something was wrong with the external oscillator. One look at the schematic and the problem was obvious, the two oscillators are connected to the opposite pins! It was therefore trying to run the MCU on 32.768 kHz instead of 8 MHz. Unfortunately the fix required me to cut some traces on the board and solder some jumper wires but now it works at least.  
