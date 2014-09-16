@@ -84,7 +84,7 @@ The software can be found [here](https://github.com/hampussandberg/Serial-Monito
 * [freertos-serial-monitor-lcd-test](https://github.com/hampussandberg/Serial-Monitor-Project/wiki/freertos-serial-monitor-lcd-test) (Test software, not used anymore)
 
 **Drivers:**
-* [FT5206](https://github.com/hampussandberg/Serial-Monitor-Project/wiki/Driver-FT5206
+* [FT5206](https://github.com/hampussandberg/Serial-Monitor-Project/wiki/Driver-FT5206)
 
 ## Updates
 **2014-09-14:** A lot of work has been done on the UART channels and the GUI so that scroll now is functional and data can be written and read from the SPI FLASH. Next thing to do are the CAN channels.
