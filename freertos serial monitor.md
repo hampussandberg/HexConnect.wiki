@@ -51,13 +51,14 @@ Messages that can be sent to the lcd_task are described [here](https://github.co
 
 ***
 
-### can1_task
-**FILES:** [Source](https://github.com/hampussandberg/Serial-Monitor-Project/blob/master/Software/freertos-serial-monitor/src/application/can1_task.c), [Header](https://github.com/hampussandberg/Serial-Monitor-Project/blob/master/Software/freertos-serial-monitor/include/application/can1_task.h)  
+### can1_task, can2_task
+**FILES CAN1:** [Source](https://github.com/hampussandberg/Serial-Monitor-Project/blob/master/Software/freertos-serial-monitor/src/application/can1_task.c), [Header](https://github.com/hampussandberg/Serial-Monitor-Project/blob/master/Software/freertos-serial-monitor/include/application/can1_task.h)  
+**FILES CAN2:** [Source](https://github.com/hampussandberg/Serial-Monitor-Project/blob/master/Software/freertos-serial-monitor/src/application/can2_task.c), [Header](https://github.com/hampussandberg/Serial-Monitor-Project/blob/master/Software/freertos-serial-monitor/include/application/can2_task.h)  
 
-***
+**Bit rate calculation:**
+From [this site](http://www.bittiming.can-wiki.info/) you can find information and suggestions on how to setup the bit rate for the can peripheral. They also reference a document from Bosch found [here](http://www.bosch-semiconductors.de/media/pdf_1/canliteratur/cia99paper.pdf) with an in depth look at the timing.
 
-### can2_task
-**FILES:** [Source](https://github.com/hampussandberg/Serial-Monitor-Project/blob/master/Software/freertos-serial-monitor/src/application/can2_task.c), [Header](https://github.com/hampussandberg/Serial-Monitor-Project/blob/master/Software/freertos-serial-monitor/include/application/can2_task.h)  
+**TODO:** Draw a figure and explain can bit rate calculation
 
 ***
 
