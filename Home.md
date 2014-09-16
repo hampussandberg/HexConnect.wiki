@@ -88,6 +88,8 @@ The software can be found [here](https://github.com/hampussandberg/Serial-Monito
 * [MCP9808](https://github.com/hampussandberg/Serial-Monitor-Project/wiki/Driver-MCP9808)
 
 ## Updates
+**2014-09-16:** More hardware bugs found, but fortunately this one was an easy fix. On the CAN transceiver I chose (TJA1050T/3) there's a pin called V_IO that I didn't connect because on other transceivers like the SN65HVD1050 that I looked on first, this pin is called Vref which is an output voltage reference that is Vcc/2. But the V_IO pin on the TJA1051T/3 is an input that determines the voltage of the IO pins so it should be connected to Vcc.
+
 **2014-09-14:** A lot of work has been done on the UART channels and the GUI so that scroll now is functional and data can be written and read from the SPI FLASH. Next thing to do are the CAN channels.
 
 **2014-09-12:** BIG FAT NOTE regarding the STM32CubeF4! If you want to have a UART remember to use the UART library files **NOT** the USART library files. I learned this the hard way!  
