@@ -3,3 +3,5 @@
 * Replace relays with mux/DPST analog switch ?
 * Look for CME0505 replacement -> they have bad spec for low load!
 * Remove the extra mounting holes?
+* Supply voltage for CAN isolators on non-isolated side should be 3.3V
+* V_IO on TJA1051 should be connected to respective isolated voltage as this pin sets the IO voltage. Was disconnected on rev 1
