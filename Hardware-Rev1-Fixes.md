@@ -5,4 +5,4 @@
 * Remove the extra mounting holes?
 * Supply voltage for CAN isolators on non-isolated side should be 3.3V
 * V_IO on TJA1051T/3 should be connected to respective isolated voltage as this pin sets the IO voltage. Was disconnected on rev 1. Change to a different CAN transceiver or fix this!
-* Switch to SSD1963 screen + STM32F429/STM32F427. [Video1](https://www.youtube.com/watch?v=TJWeVvicvZk), [Video2](https://www.youtube.com/watch?v=QcKX_Pc6ldU)
+* Switch to SSD1963 screen + STM32F429/STM32F427. [Video1](https://www.youtube.com/watch?v=TJWeVvicvZk), [Video2](https://www.youtube.com/watch?v=QcKX_Pc6ldU), [Video3](https://www.youtube.com/watch?v=73ygBq9Wq_M)
