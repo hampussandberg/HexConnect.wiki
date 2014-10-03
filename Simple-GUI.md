@@ -25,12 +25,16 @@ The **GUIObject** is declared as a struct seen below. This is the basic building
 		/* Layer where the object is */
 		GUILayer layer;
 
+		/* The display state of the object */
 		GUIDisplayState displayState;
 
 		/* Border */
 		GUIBorder border;
 		uint32_t borderThickness;
 		uint16_t borderColor;
+
+		/* Which page in the container the object should be on */
+		GUIContainerPage containerPage;
 	} GUIObject;
 
 ### Button (GUIButton)
@@ -57,10 +61,11 @@ Each button can have up to two rows of text. No control is done to make sure the
 		uint16_t pressedTextColor;
 		uint16_t pressedBackgroundColor;
 
+		/* The state which the button is in */
 		GUIButtonState state;
 
 		/* Pointer to a callback function called when a touch event has happened */
-		void (*touchCallback)(GUITouchEvent);
+		void (*touchCallback)(GUITouchEvent, uint32_t);
 
 		/* Text - Two rows of text can be displayed and it must have at least one row */
 		uint8_t* text[2];
@@ -100,6 +105,9 @@ Both the color of the text and the background can be set. There is no transparen
 		/* Position where the next character will be written. Referenced from the objects origin (xPos, yPos) */
 		uint16_t xWritePos;
 		uint16_t yWritePos;
+
+		/* Pointer to a callback function called when a touch event has happened */
+		void (*touchCallback)(GUITouchEvent, uint16_t, uint16_t);
 	} GUITextBox;
 
 
