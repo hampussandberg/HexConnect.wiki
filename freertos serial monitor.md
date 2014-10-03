@@ -41,17 +41,17 @@ In this task we take care of things that aren't that important but still needs t
 **LED Blink:**  
 To make it easier under development to see if the software is stuck somewhere the background task blinks the LED_0 every 500ms. Note though that if it stops blinking it only means that the background task is prohibited from running for some reason, but I've found it still useful to have.
 
-**Internal Temperature Sensor:** 
+**Internal Temperature Sensor:**  
 The onboard MCP9808 temperature sensor is read in the background task and then the value is sent to the LCD task by a _LCDEvent_TemperatureData_ message.
 
-**Time:** 
+**Time:**  
 The background task should also take care of reading the real time clock (RTC) on the MCU. This is not implemented right now as I screwed up the PCB by placing the two crystal oscillators in the wrong place. A fix for this will be done in the next hardware revision so for now there's no clock.
 
 ***
 
 ### lcd_task
 **FILES:** [Source](https://github.com/hampussandberg/Serial-Monitor-Project/blob/master/Software/freertos-serial-monitor/src/application/lcd_task.c), [Header](https://github.com/hampussandberg/Serial-Monitor-Project/blob/master/Software/freertos-serial-monitor/include/application/lcd_task.h)  
-The lcd_task is responsible to talking to the LCD and it should be the only task that does this. If some other task wants to display something on the LCD they have send a message to this task which in turn will take care of each message one after the other. By doing so we avoid multiple tasks trying to access the LCD data interface at the same time and we get a central point the program where all data to the display is going through.  
+The lcd_task is responsible of talking to the LCD and it should be the only task that does this. If some other task wants to display something on the LCD they have send a message to this task which in turn will take care of each message one after the other. By doing so we avoid multiple tasks trying to access the LCD data interface at the same time and we get a central point the program where all data to the display is going through.  
 
 Messages that can be sent to the lcd_task are described [here](https://github.com/hampussandberg/Serial-Monitor-Project/wiki/LCD-Task-Messages).  
 
@@ -92,10 +92,15 @@ The transmit function is protected with a semaphore to make sure only one task c
 
 ***
 
-### gpio0_task
-**FILES:** [Source](https://github.com/hampussandberg/Serial-Monitor-Project/blob/master/Software/freertos-serial-monitor/src/application/gpio0_task.c), [Header](https://github.com/hampussandberg/Serial-Monitor-Project/blob/master/Software/freertos-serial-monitor/include/application/gpio0_task.h)  
+### gpio0_task, gpio1_task
+**FILES GPIO0:** [Source](https://github.com/hampussandberg/Serial-Monitor-Project/blob/master/Software/freertos-serial-monitor/src/application/gpio0_task.c), [Header](https://github.com/hampussandberg/Serial-Monitor-Project/blob/master/Software/freertos-serial-monitor/include/application/gpio0_task.h)  
+**FILES GPIO1:** [Source](https://github.com/hampussandberg/Serial-Monitor-Project/blob/master/Software/freertos-serial-monitor/src/application/gpio1_task.c), [Header](https://github.com/hampussandberg/Serial-Monitor-Project/blob/master/Software/freertos-serial-monitor/include/application/gpio1_task.h)  
 
-***
+The two GPIO channels are identical in their behavior. There are three different modes the GPIO channel can be in:
+**Output**  
+When set to output mode the user can select if the channel should be HIGH (3.3V) or LOW (~0V).
+**Input**  
+In input mode the task will read the current logic level on the pin.
+**PWM**  
+In PWM mode a [pulse width modulated](http://en.wikipedia.org/wiki/Pulse-width_modulation) (Wikipedia) is output on the channel. At the moment the user can only change the duty cycle from 0% to 100% but the frequency will be adjustable soon as well.
 
-### gpio1_task
-**FILES:** [Source](https://github.com/hampussandberg/Serial-Monitor-Project/blob/master/Software/freertos-serial-monitor/src/application/gpio1_task.c), [Header](https://github.com/hampussandberg/Serial-Monitor-Project/blob/master/Software/freertos-serial-monitor/include/application/gpio1_task.h)  
