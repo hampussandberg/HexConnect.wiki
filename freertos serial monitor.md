@@ -24,7 +24,12 @@ To keep the program easy to use and modify a Real-time operating system ([RTOS](
 Each channel has it's own task that is responsible to manage that channel and they are describe separately below.
 
 ### Priorities
+The priorities for the different tasks can be seen in the [main file](https://github.com/hampussandberg/Serial-Monitor-Project/blob/master/Software/freertos-serial-monitor/src/main.c). For now they are set as follows from low to high priority:
+- Background task
+- LCD task
+- All channel tasks
 
+As it's more important to collect data from the channels then to display it their priority should be larger then the LCD task's.
 
 ### background_task
 **FILES:** [Source](https://github.com/hampussandberg/Serial-Monitor-Project/blob/master/Software/freertos-serial-monitor/src/application/background_task.c), [Header](https://github.com/hampussandberg/Serial-Monitor-Project/blob/master/Software/freertos-serial-monitor/include/application/background_task.h)  
@@ -34,10 +39,13 @@ In this task we take care of things that aren't that important but still needs t
 - **TODO:** Read the time and display it on the LCD
 
 **LED Blink:**  
+To make it easier under development to see if the software is stuck somewhere the background task blinks the LED_0 every 500ms. Note though that if it stops blinking it only means that the background task is prohibited from running for some reason, but I've found it still useful to have.
 
 **Internal Temperature Sensor:** 
+The onboard MCP9808 temperature sensor is read in the background task and then the value is sent to the LCD task by a _LCDEvent_TemperatureData_ message.
 
 **Time:** 
+The background task should also take care of reading the real time clock (RTC) on the MCU. This is not implemented right now as I screwed up the PCB by placing the two crystal oscillators in the wrong place. A fix for this will be done in the next hardware revision so for now there's no clock.
 
 ***
 
