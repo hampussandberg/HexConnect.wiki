@@ -38,6 +38,10 @@ The **GUIObject** is declared as a struct seen below. This is the basic building
   <img src="https://raw.githubusercontent.com/hampussandberg/Serial-Monitor-Project/master/Documentation/images/software/GUIButton.png" alt="GUIButton"/>
 </p>
 
+A **GUIButton** is a button that can be pressed by the user and result in an action. Each button can have a callback function that will be called whenever a touch event on that button has happened.  
+In order for the user to see if the button is pressed or not one can set the different colors for enabled, disabled and pressed. The difference between enabled and disabled is basically that you can have two different colors depending on the GUIButtonState the button is in. This is useful if for example you want the button to have different colors if something is on or off.  
+Each button can have up to two rows of text. No control is done to make sure the text rows will fit inside the button so care must be taken so that this does not happen.
+
 	typedef struct
 	{
 		/* Basic information about the object */
