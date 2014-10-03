@@ -10,8 +10,8 @@
 - [uart1_task](#uart1_task-uart2_task-rs232_task)
 - [uart2_task](#uart1_task-uart2_task-rs232_task)
 - [rs232_task](#uart1_task-uart2_task-rs232_task)
-- [gpio0_task](#gpio0_task)
-- [gpio1_task](#gpio1_task)
+- [gpio0_task](#gpio0_task-gpio1_task)
+- [gpio1_task](#gpio0_task-gpio1_task)
 
 ***
 
@@ -100,4 +100,3 @@ The two GPIO channels are identical in their behavior. There are three different
 **Output:** When set to output mode the user can select if the channel should be HIGH (3.3V) or LOW (~0V).  
 **Input:** In input mode the task will read the current logic level on the pin.  
 **PWM:** In PWM mode a [pulse width modulated](http://en.wikipedia.org/wiki/Pulse-width_modulation) (Wikipedia) signal is output on the channel. At the moment the user can only change the duty cycle from 0% to 100% but the frequency will be adjustable soon as well.  
-
