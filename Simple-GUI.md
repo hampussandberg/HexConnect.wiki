@@ -76,6 +76,10 @@ Each button can have up to two rows of text. No control is done to make sure the
   <img src="https://raw.githubusercontent.com/hampussandberg/Serial-Monitor-Project/master/Documentation/images/software/GUITextBox.png" alt="GUITextBox"/>
 </p>
 
+A **GUITextBox** is a box where a lot of or just a bit of text can be displayed. It can either be set as a static text box by setting the _staticText_ variable during initialization or as a dynamic box by not setting that variable.  
+
+Both the color of the text and the background can be set. There is no transparent background so if a text box should be displayed on top of some other gui element (like a container with blue background) the background color has to be set to the same color.  
+
 	typedef struct
 	{
 		/* Basic information about the object */
@@ -104,14 +108,29 @@ Each button can have up to two rows of text. No control is done to make sure the
   <img src="https://raw.githubusercontent.com/hampussandberg/Serial-Monitor-Project/master/Documentation/images/software/GUIContainer.png" alt="GUIContainer"/>
 </p>
 
-	typedef struct
+A **GUIContainer** is a container that can hold other GUI elements, including other containers. This is to make it easier to display or hide many element with a single function call.  
+
+A container can have different pages where each page can have different or the same elements on it. This can be used to create a multipage sidebar for example in order to display more items in small part of the screen. To change between different pages in the container one can add two buttons to the interface which will call the _ GUI_ChangePageOfContainer_ function with appropriate arguments.  
+
+	typedef struct GUIContainer GUIContainer;	/* We need to typedef here because a GUIContainer can contain other GUIContainers */
+	struct GUIContainer
 	{
 		/* Basic information about the object */
 		GUIObject object;
 
 		GUIHideState contentHideState;
 
+		/* Colors */
+		uint16_t backgroundColor;
+
 		/* Store a pointer to all the object on the page for easy access and small footprint */
 		GUIButton* buttons[guiConfigNUMBER_OF_BUTTONS];
 		GUITextBox* textBoxes[guiConfigNUMBER_OF_TEXT_BOXES];
-	} GUIContainer;
+		GUIContainer* containers[guiConfigNUMBER_OF_CONTAINERS];
+
+		/* The active page of the container, starts at GUIContainerPage_None */
+		GUIContainerPage activePage;
+
+		/* Pointer to a callback function called when a touch event has happened */
+		void (*touchCallback)(GUITouchEvent, uint16_t, uint16_t);
+	};
