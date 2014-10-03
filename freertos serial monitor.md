@@ -99,5 +99,5 @@ The transmit function is protected with a semaphore to make sure only one task c
 The two GPIO channels are identical in their behavior. There are three different modes the GPIO channel can be in:  
 **Output:** When set to output mode the user can select if the channel should be HIGH (3.3V) or LOW (~0V).  
 **Input:** In input mode the task will read the current logic level on the pin.  
-**PWM:** In PWM mode a [pulse width modulated](http://en.wikipedia.org/wiki/Pulse-width_modulation) (Wikipedia) is output on the channel. At the moment the user can only change the duty cycle from 0% to 100% but the frequency will be adjustable soon as well.  
+**PWM:** In PWM mode a [pulse width modulated](http://en.wikipedia.org/wiki/Pulse-width_modulation) (Wikipedia) signal is output on the channel. At the moment the user can only change the duty cycle from 0% to 100% but the frequency will be adjustable soon as well.  
 
