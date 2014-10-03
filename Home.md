@@ -86,6 +86,7 @@ The software can be found [here](https://github.com/hampussandberg/Serial-Monito
 **Drivers:**
 * [FT5206](https://github.com/hampussandberg/Serial-Monitor-Project/wiki/Driver-FT5206)
 * [MCP9808](https://github.com/hampussandberg/Serial-Monitor-Project/wiki/Driver-MCP9808)
+* [Simple GUI](https://github.com/hampussandberg/Serial-Monitor-Project/wiki/Simple-GUI)
 
 ## Updates
 **2014-09-16:** More hardware bugs found, but fortunately this one was an easy fix. On the CAN transceiver I chose (TJA1050T/3) there's a pin called V_IO that I didn't connect because on other transceivers like the SN65HVD1050 that I looked on first, this pin is called Vref which is an output voltage reference that is Vcc/2. But the V_IO pin on the TJA1051T/3 is an input that determines the voltage of the IO pins so it should be connected to Vcc.
