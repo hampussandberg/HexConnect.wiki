@@ -35,7 +35,7 @@ Inspiration was also taken from the oscilloscope I have, a [Rigol DS1052E](http:
 * All channels should supply the isolated power and ground in the connector with the power limitations of the isolated DC/DC converter specified
 
 **UART:**
-* The UART channels should be able to switch between 3.3 V and 5 V
+* _The UART channels should be able to switch between 3.3 V and 5 V_ **(removed)**
 * The baud rate should be selectable
 * Choose between different display modes (ASCII, Hex, Decimal, etc.)
 
@@ -50,8 +50,8 @@ Inspiration was also taken from the oscilloscope I have, a [Rigol DS1052E](http:
 * Sorting of messages
 
 **GPIO:**
-* 5V tolerant
-* Selectable between input and output
+* 5V tolerant **(not tested yet)**
+* Selectable between input, output and PWM
 * Trigger for the different channels, e.g. start capturing CAN1 data when GPIO0 goes HIGH
 * (Use the GPIO channels to listen to other serial interfaces, e.g. I2C. This will be done in software)
 
