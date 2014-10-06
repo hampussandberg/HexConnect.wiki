@@ -4,9 +4,9 @@ Documentation for the project will we located here as it is written. [Updates](h
 
 ## Current Status
 <p align="center">
-  <img src="https://github.com/hampussandberg/Serial-Monitor-Project/raw/master/Documentation/images/hardware/lcd/lcd-gui-scroll.jpg" alt="GUI with scroll"/>
+  <img src="https://github.com/hampussandberg/Serial-Monitor-Project/raw/master/Documentation/images/hardware/serial-monitor-case.jpg" alt="The serial monitor in it's case"/>
 <br/>
-<em>GUI with scroll</em>
+<em>The serial monitor in it's case</em>
 
 ## Introduction
 This project is aiming to create a serial monitor for displaying data from various serial ports. The idea came from my recent purchase of a [Rigol DG1032Z](http://www.rigolna.com/products/waveform-generators/dg1000z/dg1032z/), which is an Arbitrary Waveform Function Generator. I started thinking what other types of equipment I could need in my electronics lab to help me with my projects. One thing that came to mind was this serial monitor, which you can connect to for example the TX and RX pins of an Arduino and display the data coming out there. The alternative would be to open up the Arduino Enviroment and the serial monitor there and therefore require a computer.  
@@ -89,6 +89,8 @@ The software can be found [here](https://github.com/hampussandberg/Serial-Monito
 * [Simple GUI](https://github.com/hampussandberg/Serial-Monitor-Project/wiki/Simple-GUI)
 
 ## Updates
+**2014-10-06:** I have now printed a first version of the case that actually fits and works. Some small adjustments can be done but this will work for now. An image of the case can be seen [here](https://github.com/hampussandberg/Serial-Monitor-Project/blob/master/Documentation/images/hardware/serial-monitor-case.jpg)  
+
 **2014-09-16:** More hardware bugs found, but fortunately this one was an easy fix. On the CAN transceiver I chose (TJA1050T/3) there's a pin called V_IO that I didn't connect because on other transceivers like the SN65HVD1050 that I looked on first, this pin is called Vref which is an output voltage reference that is Vcc/2. But the V_IO pin on the TJA1051T/3 is an input that determines the voltage of the IO pins so it should be connected to Vcc.
 
 **2014-09-14:** A lot of work has been done on the UART channels and the GUI so that scroll now is functional and data can be written and read from the SPI FLASH. Next thing to do are the CAN channels.
