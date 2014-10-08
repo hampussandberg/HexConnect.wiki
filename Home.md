@@ -89,6 +89,8 @@ The software can be found [here](https://github.com/hampussandberg/Serial-Monito
 * [Simple GUI](https://github.com/hampussandberg/Serial-Monitor-Project/wiki/Simple-GUI)
 
 ## Updates
+**2014-10-08:** After finally getting the hang of the advanced timers I have now implemented frequency control of the PWM on the GPIO channel. I also added the buzzer for when a button is pressed but this can be turned off under the settings tab.  
+
 **2014-10-07:** Note on using STM32F4 TIM1 and TIM8 which are so called "advanced timers". I had connected the GPIO1 pin to TIM8_CH3N but for some reason I couldn't get it to work. The problem was the "N" in the name which implies it's the complementary output so I needed to set that one up which used another function call in the HAL library. The changes can be seen in commit [cbd79ce521e3833b397fce8db4825419cc053058](https://github.com/hampussandberg/Serial-Monitor-Project/commit/cbd79ce521e3833b397fce8db4825419cc053058)  
 
 **2014-10-06:** I have now printed a first version of the case that actually fits and works. Some small adjustments can be done but this will work for now. An image of the case can be seen [here](https://github.com/hampussandberg/Serial-Monitor-Project/blob/master/Documentation/images/hardware/serial-monitor-case.jpg)  
