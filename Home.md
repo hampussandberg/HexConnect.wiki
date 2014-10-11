@@ -89,6 +89,8 @@ The software can be found [here](https://github.com/hampussandberg/Serial-Monito
 * [Simple GUI](https://github.com/hampussandberg/Serial-Monitor-Project/wiki/Simple-GUI)
 
 ## Updates
+**2014-10-11:** Decided a few days ago to start reworking how data is read from memory and displayed in a GUITextBox. Took a few versions before I settled on the one in commit [31f5d5e](https://github.com/hampussandberg/Serial-Monitor-Project/commit/31f5d5e0689c9ff0663213af0946a01dedfce6b7). Now each GUITextBox is basically responsible of reading data from SPI flash and keeping track of the start and end address of the displayed data. Hopefully this will make it easier to continue with the development. I've already notice a speed improvement in the scroll as it's using the DMA better now!  
+
 **2014-10-08:** After finally getting the hang of the advanced timers I have now implemented frequency control of the PWM on the GPIO channel. I also added the buzzer for when a button is pressed but this can be turned off under the settings tab.  
 
 **2014-10-07:** Note on using STM32F4 TIM1 and TIM8 which are so called "advanced timers". I had connected the GPIO1 pin to TIM8_CH3N but for some reason I couldn't get it to work. The problem was the "N" in the name which implies it's the complementary output so I needed to set that one up which used another function call in the HAL library. The changes can be seen in commit [cbd79ce521e3833b397fce8db4825419cc053058](https://github.com/hampussandberg/Serial-Monitor-Project/commit/cbd79ce521e3833b397fce8db4825419cc053058)  
