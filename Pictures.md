@@ -9,14 +9,14 @@
 <em>Circuit Board</em>
 
 <p align="center">
-  <img src="https://github.com/hampussandberg/Serial-Monitor-Project/raw/master/Documentation/images/hardware/lcd/lcd-gui-with-touch.jpg" alt="GUI With working touch"/>
-<br/>
-<em>GUI With working touch</em>
-
-<p align="center">
   <img src="https://github.com/hampussandberg/Serial-Monitor-Project/raw/master/Documentation/images/hardware/lcd/lcd-gui-scroll.jpg" alt="GUI With Scroll"/>
 <br/>
 <em>GUI With Scroll</em>
+
+<p align="center">
+  <img src="https://github.com/hampussandberg/Serial-Monitor-Project/raw/master/Documentation/images/hardware/lcd/lcd-gui-with-touch.jpg" alt="GUI With working touch"/>
+<br/>
+<em>GUI With working touch</em>
 
 <p align="center">
   <img src="https://github.com/hampussandberg/Serial-Monitor-Project/raw/master/Documentation/images/hardware/serial-monitor-hello-world.jpg" alt="GUI Showing Hello World!"/>
