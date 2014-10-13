@@ -14,11 +14,11 @@
 <em>GUI With Scroll</em>
 
 <p align="center">
-  <img src="https://github.com/hampussandberg/Serial-Monitor-Project/raw/master/Documentation/images/hardware/lcd/lcd-gui-numbers.jpg" alt="GUI Displaying Numbers"/>
+  <img src="https://github.com/hampussandberg/Serial-Monitor-Project/raw/master/Documentation/images/hardware/lcd/lcd-gui-numbers.png" alt="GUI Displaying Numbers"/>
 <br/>
 <em>GUI Displaying Numbers</em>
 
 <p align="center">
-  <img src="https://github.com/hampussandberg/Serial-Monitor-Project/raw/master/Documentation/images/hardware/lcd/lcd-gui-mockup.jpg" alt="GUI Mockup"/>
+  <img src="https://github.com/hampussandberg/Serial-Monitor-Project/raw/master/Documentation/images/hardware/lcd/lcd-gui-mockup.png" alt="GUI Mockup"/>
 <br/>
 <em>GUI Mockup</em>
