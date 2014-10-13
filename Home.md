@@ -78,7 +78,7 @@ Inspiration was also taken from the oscilloscope I have, a [Rigol DS1052E](http:
 * [Hardware Design](https://github.com/hampussandberg/Serial-Monitor-Project/wiki/Hardware-Design)
 * [To fix in next hardware revision](https://github.com/hampussandberg/Serial-Monitor-Project/wiki/Hardware-Rev1-Fixes)
 * [Pinout and Dimensions](https://github.com/hampussandberg/Serial-Monitor-Project/wiki/Pinout-and-Dimensions)
-* [Schematic](https://github.com/hampussandberg/Serial-Monitor-Project/blob/master/Documentation/Serial%20Monitor%20Project%20Schematics.PDF)
+* [Schematic](https://github.com/hampussandberg/Serial-Monitor-Project/blob/master/Hardware/Serial%20Monitor%20Project%20Schematics.PDF)
 
 ## Software
 The software can be found [here](https://github.com/hampussandberg/Serial-Monitor-Project/tree/master/Software)
