@@ -52,7 +52,6 @@ Inspiration was also taken from the oscilloscope I have, a [Rigol DS1052E](http:
 * Sorting of messages
 
 **GPIO:**
-* 5V tolerant **(not tested yet)**
 * Selectable between input, output and PWM
 * Trigger for the different channels, e.g. start capturing CAN1 data when GPIO0 goes HIGH
 * (Use the GPIO channels to listen to other serial interfaces, e.g. I2C. This will be done in software)
