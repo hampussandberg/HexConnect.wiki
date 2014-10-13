@@ -1,0 +1,24 @@
+<p align="center">
+  <img src="https://github.com/hampussandberg/Serial-Monitor-Project/raw/master/Documentation/images/hardware/serial-monitor-case.jpg" alt="The serial monitor in it's case"/>
+<br/>
+<em>The serial monitor in it's case</em>
+
+<p align="center">
+  <img src="https://github.com/hampussandberg/Serial-Monitor-Project/raw/master/Documentation/images/hardware/lcd/lcd-gui-with-touch.jpg" alt="GUI With working touch"/>
+<br/>
+<em>GUI With working touch</em>
+
+<p align="center">
+  <img src="https://github.com/hampussandberg/Serial-Monitor-Project/raw/master/Documentation/images/hardware/lcd/lcd-gui-scroll.jpg" alt="GUI With Scroll"/>
+<br/>
+<em>GUI With Scroll</em>
+
+<p align="center">
+  <img src="https://github.com/hampussandberg/Serial-Monitor-Project/raw/master/Documentation/images/hardware/lcd/lcd-gui-numbers.jpg" alt="GUI Displaying Numbers"/>
+<br/>
+<em>GUI Displaying Numbers</em>
+
+<p align="center">
+  <img src="https://github.com/hampussandberg/Serial-Monitor-Project/raw/master/Documentation/images/hardware/lcd/lcd-gui-mockup.jpg" alt="GUI Mockup"/>
+<br/>
+<em>GUI Mockup</em>
