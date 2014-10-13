@@ -22,3 +22,13 @@
   <img src="https://github.com/hampussandberg/Serial-Monitor-Project/raw/master/Documentation/images/hardware/lcd/lcd-gui-mockup.png" alt="GUI Mockup"/>
 <br/>
 <em>GUI Mockup</em>
+
+<p align="center">
+  <img src="https://github.com/hampussandberg/Serial-Monitor-Project/raw/master/Documentation/images/hardware/lcd/lcd-bte-golden-gate.png" alt="LCD Showing Picture of Golden Gate Bridge"/>
+<br/>
+<em>LCD Showing Picture of Golden Gate Bridge</em>
+
+<p align="center">
+  <img src="https://github.com/hampussandberg/Serial-Monitor-Project/raw/master/Documentation/images/hardware/lcd/lcd-green.png" alt="LCD Showing Solid Green Color"/>
+<br/>
+<em>LCD Showing Solid Green Color</em>
