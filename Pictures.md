@@ -19,11 +19,6 @@
 <em>GUI With Scroll</em>
 
 <p align="center">
-  <img src="https://github.com/hampussandberg/Serial-Monitor-Project/raw/master/Documentation/images/hardware/lcd/lcd-gui-numbers.png" alt="GUI Displaying Numbers"/>
-<br/>
-<em>GUI Displaying Numbers</em>
-
-<p align="center">
   <img src="https://github.com/hampussandberg/Serial-Monitor-Project/raw/master/Documentation/images/hardware/serial-monitor-hello-world.jpg" alt="GUI Showing Hello World!"/>
 <br/>
 <em>GUI Showing Hello World!</em>
@@ -32,6 +27,11 @@
   <img src="https://github.com/hampussandberg/Serial-Monitor-Project/raw/master/Documentation/images/hardware/serial-monitor-side-view.jpg" alt="Side View"/>
 <br/>
 <em>Side View</em>
+
+<p align="center">
+  <img src="https://github.com/hampussandberg/Serial-Monitor-Project/raw/master/Documentation/images/hardware/lcd/lcd-gui-numbers.png" alt="GUI Displaying Numbers"/>
+<br/>
+<em>GUI Displaying Numbers</em>
 
 <p align="center">
   <img src="https://github.com/hampussandberg/Serial-Monitor-Project/raw/master/Documentation/images/hardware/lcd/lcd-gui-mockup.png" alt="GUI Mockup"/>
