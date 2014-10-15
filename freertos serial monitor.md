@@ -55,8 +55,6 @@ The lcd_task is responsible of talking to the LCD and it should be the only task
 
 Messages that can be sent to the lcd_task are described [here](https://github.com/hampussandberg/Serial-Monitor-Project/wiki/LCD-Task-Messages).  
 
-**TODO:** Figure of the communication between lcd_task and other tasks.
-
 ***
 
 ### can1_task, can2_task
