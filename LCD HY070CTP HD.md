@@ -4,6 +4,9 @@ After a while I found the HY070CTP-HD from [Haoyu Electronics](http://www.hotmcu
 
 The idea is to interface this LCD to a STM32F429 that has an built-in LCD controller. I'm going to buy a [STM32F429 Discovery](http://www.st.com/web/catalog/tools/FM116/SC959/SS1532/PF259090) to try out the interfacing with the LCD.
 
+### Shipping time
+Ordered on 2014-09-27, received on 2014-10-15 -> 18 days
+
 ## Images
 <p align="center">
   <img src="https://github.com/hampussandberg/Serial-Monitor-Project/raw/master/Documentation/images/hardware/lcd/HY070CTP-HD-front.jpg" alt="HY070CTP-HD Front"/>
