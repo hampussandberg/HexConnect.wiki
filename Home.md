@@ -90,6 +90,8 @@ The software can be found [here](https://github.com/hampussandberg/Serial-Monito
 * [Simple GUI](https://github.com/hampussandberg/Serial-Monitor-Project/wiki/Simple-GUI)
 
 ## Updates
+**2014-10-15:** Today I received a new LCD I ordered from [Haoyu Electronics](http://www.haoyuelectronics.com/). More info can be found on the new [LCD HY070CTP-HD page](https://github.com/hampussandberg/Serial-Monitor-Project/wiki/LCD-HY070CTP-HD).  
+
 **2014-10-11:** Decided a few days ago to start reworking how data is read from memory and displayed in a GUITextBox. Took a few versions before I settled on the one in commit [31f5d5e](https://github.com/hampussandberg/Serial-Monitor-Project/commit/31f5d5e0689c9ff0663213af0946a01dedfce6b7). Now each GUITextBox is basically responsible of reading data from SPI flash and keeping track of the start and end address of the displayed data. Hopefully this will make it easier to continue with the development. I've already notice a speed improvement in the scroll as it's using the DMA better now!  
 
 **2014-10-08:** After finally getting the hang of the advanced timers I have now implemented frequency control of the PWM on the GPIO channel. I also added the buzzer for when a button is pressed but this can be turned off under the settings tab.  
