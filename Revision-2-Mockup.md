@@ -15,7 +15,7 @@ I've started working on some mockups for the next revision of the Serial Monitor
 - Can add as many features to the the “LCD controller” as I want to, i.e multiple layers, transparency etc
 - More fun to develop because of FPGA!
 - Should be faster than Revision 1 as we now have full control over the data interface between the LCD and MCU
-- Can basically use any display I want
+- Can basically use any display I want, LVDS, HDMI?
 
 **Neutral**
 - FPGA not as “developer friendly” as MCU only solution
