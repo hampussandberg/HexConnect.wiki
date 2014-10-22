@@ -8,8 +8,35 @@ I've started working on some mockups for the next revision of the Serial Monitor
 <br/>
 <em>FPGA Solution</em>
 
+**Positive**
+- Any resolution on the display can be controlled, only have to change FPGA config
+- The FPGA and lcd can be a separate board -> LCD controller board
+- Can use cheaper MCU
+- Can add as many features to the the “LCD controller” as I want to, i.e multiple layers, transparency etc
+- More fun to develop because of FPGA!
+
+**Neutral**
+- FPGA not as “developer friendly” as MCU only solution
+
+**Negative**
+- A lot of work to get the FPGA working with LCD? -> Bought FPGA development board to find out!
+- More components -> Cheaper MCU won’t matter
+- Interface between FPGA and MCU hard?
+- Difficult to handle multiple layers?
+
 ## MCU Only Solution
 <p align="center">
   <img src="https://github.com/hampussandberg/Serial-Monitor-Project/raw/master/Documentation/images/hardware/mockup-mcu-solution.jpg" alt="MCU Only Solution"/>
 <br/>
 <em>MCU Only Solution</em>
+
+**Positive**
+- Fewer components -> Cheaper?
+- Easy solution, code available for the STM32F429 discovery board
+
+**Neutral**
+- Only two layer support in STM32F429
+
+**Negative**
+- Stuck with STM32F429 max resolution 1024x768
+- Hard to share RAM for data and LCD? -> Use two RAMs?
