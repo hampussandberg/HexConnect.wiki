@@ -25,6 +25,7 @@ I've started working on some mockups for the next revision of the Serial Monitor
 - More components -> Cheaper MCU won’t matter
 - Interface between FPGA and MCU hard?
 - Difficult to handle multiple layers?
+- Use two board?? One GUI board and one data processing board
 
 ## FPGA Solution 2
 <p align="center">
