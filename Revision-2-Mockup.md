@@ -2,7 +2,7 @@ I've started working on some mockups for the next revision of the Serial Monitor
 - Slow to update data on display
 - Use RAM to store data instead of FLASH
 
-## FPGA Solution
+## FPGA Solution 1
 <p align="center">
   <img src="https://github.com/hampussandberg/Serial-Monitor-Project/raw/master/Documentation/images/hardware/mockup-fpga-solution.jpg" alt="FPGA Solution"/>
 <br/>
