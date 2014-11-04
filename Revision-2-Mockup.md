@@ -4,9 +4,9 @@ I've started working on some mockups for the next revision of the Serial Monitor
 
 ## FPGA Solution 1
 <p align="center">
-  <img src="https://github.com/hampussandberg/Serial-Monitor-Project/raw/master/Documentation/images/hardware/mockup-fpga-solution-1.jpg" alt="FPGA Solution"/>
+  <img src="https://github.com/hampussandberg/Serial-Monitor-Project/raw/master/Documentation/images/hardware/mockup-fpga-solution-1.jpg" alt="FPGA Solution 1"/>
 <br/>
-<em>FPGA Solution</em>
+<em>FPGA Solution 1</em>
 
 **Positive**
 - Any resolution on the display can be controlled, only have to change FPGA config
@@ -28,9 +28,9 @@ I've started working on some mockups for the next revision of the Serial Monitor
 
 ## FPGA Solution 2
 <p align="center">
-  <img src="https://github.com/hampussandberg/Serial-Monitor-Project/raw/master/Documentation/images/hardware/mockup-fpga-solution-2.jpg" alt="FPGA Solution"/>
+  <img src="https://github.com/hampussandberg/Serial-Monitor-Project/raw/master/Documentation/images/hardware/mockup-fpga-solution-2.jpg" alt="FPGA Solution 2"/>
 <br/>
-<em>FPGA Solution</em>
+<em>FPGA Solution 2</em>
 
 **Positive**
 - Easier to implement the GUI on a MCU
