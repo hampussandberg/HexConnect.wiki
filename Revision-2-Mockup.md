@@ -4,7 +4,7 @@ I've started working on some mockups for the next revision of the Serial Monitor
 
 ## FPGA Solution 1
 <p align="center">
-  <img src="https://github.com/hampussandberg/Serial-Monitor-Project/raw/master/Documentation/images/hardware/mockup-fpga-solution.jpg" alt="FPGA Solution"/>
+  <img src="https://github.com/hampussandberg/Serial-Monitor-Project/raw/master/Documentation/images/hardware/mockup-fpga-solution-1.jpg" alt="FPGA Solution"/>
 <br/>
 <em>FPGA Solution</em>
 
@@ -26,6 +26,25 @@ I've started working on some mockups for the next revision of the Serial Monitor
 - Interface between FPGA and MCU hard?
 - Difficult to handle multiple layers?
 
+## FPGA Solution 2
+<p align="center">
+  <img src="https://github.com/hampussandberg/Serial-Monitor-Project/raw/master/Documentation/images/hardware/mockup-fpga-solution-2.jpg" alt="FPGA Solution"/>
+<br/>
+<em>FPGA Solution</em>
+
+**Positive**
+- Easier to implement the GUI on a MCU
+- More fun to develop because of FPGA!
+- True parallell handling of the serial channels, FPGA is better at that than MCU
+- The interface between the MCU and FPGA only need to transfer the currently displayed data
+
+**Neutral**
+- FPGA not as “developer friendly” as MCU only solution
+
+**Negative**
+- Interface between FPGA and MCU hard?
+- Stuck with STM32F429 max resolution 1024x768 and it's functionality
+
 ## MCU Only Solution
 <p align="center">
   <img src="https://github.com/hampussandberg/Serial-Monitor-Project/raw/master/Documentation/images/hardware/mockup-mcu-solution.jpg" alt="MCU Only Solution"/>
@@ -40,5 +59,5 @@ I've started working on some mockups for the next revision of the Serial Monitor
 - Only two layer support in STM32F429
 
 **Negative**
-- Stuck with STM32F429 max resolution 1024x768
+- Stuck with STM32F429 max resolution 1024x768 and it's functionality
 - Hard to share RAM for data and LCD? -> Use two RAMs?
