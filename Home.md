@@ -90,6 +90,8 @@ The software can be found [here](https://github.com/hampussandberg/Serial-Monito
 * [Simple GUI](https://github.com/hampussandberg/Serial-Monitor-Project/wiki/Simple-GUI)
 
 ## Updates
+**2014-11-07:** Finally found a big bug in the code that caused the whole program to hang because something was corrupting the RAM and registers. It turned out to be bad coding on my side as I didn't do any sanity check on a subtraction which led to overflow and then everything turned bad fast. More info can be found in commit [3932ef6](https://github.com/hampussandberg/Serial-Monitor-Project/commit/3932ef67ffbb82029ed4c94748c2873d0b38507a).  
+
 **2014-10-22:** Started work on what needs to be done for the next revision of the Serial Monitor. More information can be found on the [Revision-2-Mockup page](https://github.com/hampussandberg/Serial-Monitor-Project/wiki/Revision-2-Mockup).  
 
 **2014-10-15:** Today I received a new LCD I ordered from [Haoyu Electronics](http://www.hotmcu.com/7-inch-1024x600-tft-lcd-display-with-capacitive-touch-panel-p-70.html?cPath=6_16). More info can be found on the new [LCD HY070CTP-HD page](https://github.com/hampussandberg/Serial-Monitor-Project/wiki/LCD-HY070CTP-HD).  
