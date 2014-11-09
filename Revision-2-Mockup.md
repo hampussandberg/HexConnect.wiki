@@ -39,6 +39,8 @@ I've started working on some mockups for the next revision of the Serial Monitor
 - True parallell handling of the serial channels, FPGA is better at that than MCU
 - The interface between the MCU and FPGA only need to transfer the currently displayed data
 - Special data processing, like auto baud rate
+- Basically "infinite" number of channels as the FPGA is very flexible
+- Can divide the system in to two parts, Data capture (FPGA) and GUI (MCU) -> Two separate boards
 
 **Neutral**
 - FPGA not as “developer friendly” as MCU only solution
