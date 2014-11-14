@@ -1,9 +1,9 @@
-## General:  
+## General  
 [Homepage](https://github.com/hampussandberg/Serial-Monitor-Project/wiki)  
 [Pictures](https://github.com/hampussandberg/Serial-Monitor-Project/wiki/Pictures)  
 [GUI Mockup](https://github.com/hampussandberg/Serial-Monitor-Project/wiki/GUI-Mockup)   
 
-## Software:  
+## Software  
 [Link to files](https://github.com/hampussandberg/Serial-Monitor-Project/tree/master/Software)  
 [freertos serial monitor](https://github.com/hampussandberg/Serial-Monitor-Project/wiki/freertos-serial-monitor)  
 [freertos serial monitor lcd test](https://github.com/hampussandberg/Serial-Monitor-Project/wiki/freertos-serial-monitor-lcd-test)  
@@ -16,7 +16,7 @@
 [FT5206](https://github.com/hampussandberg/Serial-Monitor-Project/wiki/Driver-FT5206)  
 [MCP9808](https://github.com/hampussandberg/Serial-Monitor-Project/wiki/Driver-MCP9808)  
 
-## Hardware:  
+## Hardware  
 [Link to files](https://github.com/hampussandberg/Serial-Monitor-Project/tree/master/Hardware)  
 
 **LCDs:**  
