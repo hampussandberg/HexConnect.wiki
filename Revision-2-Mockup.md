@@ -9,6 +9,7 @@ This is the final solution I've come up with for the second revision of the Seri
 
 **TODO:** image of the final solution and explanation
 
+## Solutions left for reference
 ### FPGA Solution 1
 <p align="center">
   <img src="https://github.com/hampussandberg/Serial-Monitor-Project/raw/master/Documentation/images/hardware/mockup-fpga-solution-1.jpg" alt="FPGA Solution 1"/>
