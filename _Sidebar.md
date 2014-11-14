@@ -17,6 +17,8 @@
 [MCP9808](https://github.com/hampussandberg/Serial-Monitor-Project/wiki/Driver-MCP9808)  
 
 ## Hardware:  
+[Link to files](https://github.com/hampussandberg/Serial-Monitor-Project/tree/master/Hardware)  
+
 **LCDs:**  
 [LCD ER_TFTM070_5](https://github.com/hampussandberg/Serial-Monitor-Project/wiki/LCD-ER_TFTM070_5)  
 [LCD HY070CTP HD](https://github.com/hampussandberg/Serial-Monitor-Project/wiki/LCD-HY070CTP-HD)  
