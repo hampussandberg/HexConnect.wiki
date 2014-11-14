@@ -1,7 +1,7 @@
 I've started working on some mockups for the next revision of the Serial Monitor. The main issues that I feel are needed to be addressed are:
 - Slow to update data on display
 - Use RAM to store data instead of FLASH
-- Have a more general channel where the user can choose to have 2 inputs, 2 outputs or 1 of each
+- Have a more general channel where the user can choose to have two inputs, two outputs or one of each
 - Modular design with three major building blocks, **Connector Block**, **Input processing Block**, **UI Block**
 
 ## FPGA Solution 1
