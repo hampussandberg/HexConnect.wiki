@@ -1,7 +1,7 @@
 ## General:  
 [Homepage](https://github.com/hampussandberg/Serial-Monitor-Project/wiki)  
 [Pictures](https://github.com/hampussandberg/Serial-Monitor-Project/wiki/Pictures)  
-[GUI Mockup](https://github.com/hampussandberg/Serial-Monitor-Project/wiki/GUI)   
+[GUI Mockup](https://github.com/hampussandberg/Serial-Monitor-Project/wiki/GUI-Mockup)   
 
 ## Software:  
 [Link to files](https://github.com/hampussandberg/Serial-Monitor-Project/tree/master/Software)  
