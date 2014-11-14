@@ -1,0 +1,27 @@
+**General:**  
+[Homepage](https://github.com/hampussandberg/Serial-Monitor-Project/wiki)  
+[Pictures](https://github.com/hampussandberg/Serial-Monitor-Project/wiki/Pictures)  
+[Simple GUI](https://github.com/hampussandberg/Serial-Monitor-Project/wiki/Simple-GUI) 
+[GUI Mockup](https://github.com/hampussandberg/Serial-Monitor-Project/wiki/GUI)   
+
+**Software**:  
+[freertos serial monitor](https://github.com/hampussandberg/Serial-Monitor-Project/wiki/freertos-serial-monitor)  
+[freertos serial monitor lcd test](https://github.com/hampussandberg/Serial-Monitor-Project/wiki/freertos-serial-monitor-lcd-test)  
+
+**Tasks:**  
+[LCD Task Message](https://github.com/hampussandberg/Serial-Monitor-Project/wiki/LCD-Task-Message)
+
+**Drivers:**  
+[FT5206](https://github.com/hampussandberg/Serial-Monitor-Project/wiki/Driver-FT5206)  
+[MCP9808](https://github.com/hampussandberg/Serial-Monitor-Project/wiki/Driver-MCP9808)  
+
+**LCDs:**  
+[LCD ER_TFTM070_5](https://github.com/hampussandberg/Serial-Monitor-Project/wiki/LCD-ER_TFTM070_5)  
+[LCD HY070CTP HD](https://github.com/hampussandberg/Serial-Monitor-Project/wiki/LCD-HY070CTP-HD)  
+
+**Revision 2:**  
+[Revision 2 Mockup](https://github.com/hampussandberg/Serial-Monitor-Project/wiki/Revision-2-Mockup)  
+
+**Revision 1:**  
+[Hardware Design](https://github.com/hampussandberg/Serial-Monitor-Project/wiki/Hardware-Design)  
+[Hardware Rev 1 Fixes](https://github.com/hampussandberg/Serial-Monitor-Project/wiki/Hardware-Rev1-Fixes)  
