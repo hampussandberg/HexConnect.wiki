@@ -4,6 +4,11 @@ I've started working on some mockups for the next revision of the Serial Monitor
 - Have a more general channel where the user can choose to have two inputs, two outputs or one of each
 - Modular design with three major building blocks, **Connector Block**, **Input processing Block**, **UI Block**
 
+## Final Solution
+This is the final solution I've come up with for the second revision of the Serial Monitor. The other solutions below are left for reference purpose.
+
+**TODO:** image of the final solution and explanation
+
 ## FPGA Solution 1
 <p align="center">
   <img src="https://github.com/hampussandberg/Serial-Monitor-Project/raw/master/Documentation/images/hardware/mockup-fpga-solution-1.jpg" alt="FPGA Solution 1"/>
