@@ -1,1 +1,0 @@
-Information regarding the pinout of the connectors and the physical dimensions of the device
