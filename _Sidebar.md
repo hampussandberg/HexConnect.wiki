@@ -27,5 +27,6 @@
 [Revision 2 Mockup](https://github.com/hampussandberg/Serial-Monitor-Project/wiki/Revision-2-Mockup)  
 
 **Revision 1:**  
+[Requirement Specification](https://github.com/hampussandberg/Serial-Monitor-Project/wiki/Rev-1-Requirement-Specification)  
 [Hardware Design](https://github.com/hampussandberg/Serial-Monitor-Project/wiki/Hardware-Design)  
 [Hardware Rev 1 Fixes](https://github.com/hampussandberg/Serial-Monitor-Project/wiki/Hardware-Rev1-Fixes)  
