@@ -20,8 +20,8 @@
 [Link to files](https://github.com/hampussandberg/Serial-Monitor-Project/tree/master/Hardware)  
 
 **LCDs:**  
-[LCD ER_TFTM070_5](https://github.com/hampussandberg/Serial-Monitor-Project/wiki/LCD-ER_TFTM070_5)  
-[LCD HY070CTP HD](https://github.com/hampussandberg/Serial-Monitor-Project/wiki/LCD-HY070CTP-HD)  
+[LCD ER-TFTM070-5](https://github.com/hampussandberg/Serial-Monitor-Project/wiki/LCD-ER_TFTM070_5)  
+[LCD HY070CTP-HD](https://github.com/hampussandberg/Serial-Monitor-Project/wiki/LCD-HY070CTP-HD)  
 
 **Revision 2:**  
 [Revision 2 Mockup](https://github.com/hampussandberg/Serial-Monitor-Project/wiki/Revision-2-Mockup)  
