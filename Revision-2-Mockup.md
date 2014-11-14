@@ -9,7 +9,7 @@ This is the final solution I've come up with for the second revision of the Seri
 
 **TODO:** image of the final solution and explanation
 
-## FPGA Solution 1
+### FPGA Solution 1
 <p align="center">
   <img src="https://github.com/hampussandberg/Serial-Monitor-Project/raw/master/Documentation/images/hardware/mockup-fpga-solution-1.jpg" alt="FPGA Solution 1"/>
 <br/>
@@ -34,7 +34,7 @@ This is the final solution I've come up with for the second revision of the Seri
 - Difficult to handle multiple layers?
 - Use two board?? One GUI board and one data processing board
 
-## FPGA Solution 2
+### FPGA Solution 2
 <p align="center">
   <img src="https://github.com/hampussandberg/Serial-Monitor-Project/raw/master/Documentation/images/hardware/mockup-fpga-solution-2.jpg" alt="FPGA Solution 2"/>
 <br/>
@@ -56,7 +56,7 @@ This is the final solution I've come up with for the second revision of the Seri
 - Interface between FPGA and MCU hard?
 - Stuck with STM32F429 max resolution 1024x768 and it's functionality
 
-## MCU Only Solution
+### MCU Only Solution
 <p align="center">
   <img src="https://github.com/hampussandberg/Serial-Monitor-Project/raw/master/Documentation/images/hardware/mockup-mcu-solution.jpg" alt="MCU Only Solution"/>
 <br/>
