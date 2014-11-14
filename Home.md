@@ -3,6 +3,7 @@
 Documentation for the project will we located here as it is written. [Updates](https://github.com/hampussandberg/Serial-Monitor-Project/wiki#updates) are available at the bottom of this page.
 
 ## Current Status
+The first revision of the Serial Monitor is done and working. It has been a great way of finding out what things to improve for the next revisions and what things are already working good.  
 <p align="center">
   <img src="https://github.com/hampussandberg/Serial-Monitor-Project/raw/master/Documentation/images/hardware/serial-monitor-case.jpg" alt="The serial monitor in it's case"/>
 <br/>
