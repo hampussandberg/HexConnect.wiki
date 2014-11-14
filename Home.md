@@ -16,7 +16,7 @@ This project is aiming to create a serial monitor for displaying data from vario
 
 Inspiration was also taken from the oscilloscope I have, a [Rigol DS1052E](http://www.rigolna.com/products/digital-oscilloscopes/ds1000e/ds1052e/). It might seem like I'm trying to advertise for Rigol here but it's more like I'm on a student budget, though they are both great equipments I'm really happy with. Anyway, I wanted the GUI of the Serial Monitor to resemble that of an oscilloscope with different colors for the channels and a big section for the data you want to see. The mockup I've come up with is available on the [GUI Mockup page](https://github.com/hampussandberg/Serial-Monitor-Project/wiki/GUI-Mockup) of the wiki.
 
-The first revision of the Serial Monitor has been a success and clearly demonstrated both positive and negative parts of the design that will addressed in revision 2 which is currently worked on.
+The first revision of the Serial Monitor has been a success and clearly demonstrated both positive and negative parts of the design that will be addressed in revision 2 which is currently worked on.
 
 ## Updates
 **2014-11-14:** Made some changes to the wiki to make it easier to get around and also to prepare for the revision 2 content that is coming.  
