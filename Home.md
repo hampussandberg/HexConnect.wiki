@@ -72,24 +72,6 @@ Inspiration was also taken from the oscilloscope I have, a [Rigol DS1052E](http:
 **Wireless communication:**
 * [Spark Core](https://www.spark.io/) socket, optional part
 
-## Hardware
-* [LCD](https://github.com/hampussandberg/Serial-Monitor-Project/wiki/LCD)
-* [Hardware Design](https://github.com/hampussandberg/Serial-Monitor-Project/wiki/Hardware-Design)
-* [To fix in next hardware revision](https://github.com/hampussandberg/Serial-Monitor-Project/wiki/Hardware-Rev1-Fixes)
-* [Pinout and Dimensions](https://github.com/hampussandberg/Serial-Monitor-Project/wiki/Pinout-and-Dimensions)
-* [Schematic](https://github.com/hampussandberg/Serial-Monitor-Project/blob/master/Hardware/Serial%20Monitor%20Project%20Schematics.PDF)
-* [Revision 2 Mockup](https://github.com/hampussandberg/Serial-Monitor-Project/wiki/Revision-2-Mockup)  
-
-## Software
-The software can be found [here](https://github.com/hampussandberg/Serial-Monitor-Project/tree/master/Software)
-* [freertos-serial-monitor](https://github.com/hampussandberg/Serial-Monitor-Project/wiki/freertos-serial-monitor) (Main software)
-* [freertos-serial-monitor-lcd-test](https://github.com/hampussandberg/Serial-Monitor-Project/wiki/freertos-serial-monitor-lcd-test) (Test software, not used anymore)
-
-**Drivers:**
-* [FT5206](https://github.com/hampussandberg/Serial-Monitor-Project/wiki/Driver-FT5206)
-* [MCP9808](https://github.com/hampussandberg/Serial-Monitor-Project/wiki/Driver-MCP9808)
-* [Simple GUI](https://github.com/hampussandberg/Serial-Monitor-Project/wiki/Simple-GUI)
-
 ## Updates
 **2014-11-07:** Finally found a big bug in the code that caused the whole program to hang because something was corrupting the RAM and registers. It turned out to be bad coding on my side as I didn't do any sanity check on a subtraction which led to overflow and then everything turned bad fast. More info can be found in commit [3932ef6](https://github.com/hampussandberg/Serial-Monitor-Project/commit/3932ef67ffbb82029ed4c94748c2873d0b38507a).  
 
