@@ -4,7 +4,7 @@
 [GUI Mockup](https://github.com/hampussandberg/Serial-Monitor-Project/wiki/GUI-Mockup)   
 
 ## Software  
-[Link to files](https://github.com/hampussandberg/Serial-Monitor-Project/tree/master/Software)  
+[--Link to files--](https://github.com/hampussandberg/Serial-Monitor-Project/tree/master/Software)  
 [freertos-serial-monitor](https://github.com/hampussandberg/Serial-Monitor-Project/wiki/freertos-serial-monitor)  
 [freertos-serial-monitor lcd test](https://github.com/hampussandberg/Serial-Monitor-Project/wiki/freertos-serial-monitor-lcd-test)  
 [Simple GUI](https://github.com/hampussandberg/Serial-Monitor-Project/wiki/Simple-GUI)  
@@ -17,7 +17,7 @@
 [MCP9808](https://github.com/hampussandberg/Serial-Monitor-Project/wiki/Driver-MCP9808)  
 
 ## Hardware  
-[Link to files](https://github.com/hampussandberg/Serial-Monitor-Project/tree/master/Hardware)  
+[--Link to files--](https://github.com/hampussandberg/Serial-Monitor-Project/tree/master/Hardware)  
 
 **LCDs:**  
 [LCD ER-TFTM070-5](https://github.com/hampussandberg/Serial-Monitor-Project/wiki/LCD-ER_TFTM070_5)  
