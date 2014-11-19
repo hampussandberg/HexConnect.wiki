@@ -16,7 +16,7 @@ This is the final solution I've come up with for the second revision of the Seri
 ## Solutions left for reference
 ### FPGA Solution 1
 <p align="center">
-  <img src="https://github.com/hampussandberg/Serial-Monitor-Project/raw/master/Documentation/revison-2/images/mockup-fpga-solution-1.jpg" alt="FPGA Solution 1"/>
+  <img src="https://raw.githubusercontent.com/hampussandberg/Serial-Monitor-Project/master/Documentation/revision-2/images/mockup-fpga-solution-1.jpg" alt="FPGA Solution 1"/>
 <br/>
 <em>FPGA Solution 1</em>
 
@@ -41,7 +41,7 @@ This is the final solution I've come up with for the second revision of the Seri
 
 ### FPGA Solution 2
 <p align="center">
-  <img src="https://github.com/hampussandberg/Serial-Monitor-Project/raw/master/Documentation/revison-2/images/mockup-fpga-solution-2.jpg" alt="FPGA Solution 2"/>
+  <img src="https://raw.githubusercontent.com/hampussandberg/Serial-Monitor-Project/master/Documentation/revision-2/images/mockup-fpga-solution-2.jpg" alt="FPGA Solution 2"/>
 <br/>
 <em>FPGA Solution 2</em>
 
@@ -63,7 +63,7 @@ This is the final solution I've come up with for the second revision of the Seri
 
 ### MCU Only Solution
 <p align="center">
-  <img src="https://github.com/hampussandberg/Serial-Monitor-Project/raw/master/Documentation/revison-2/images/mockup-mcu-solution.jpg" alt="MCU Only Solution"/>
+  <img src="https://raw.githubusercontent.com/hampussandberg/Serial-Monitor-Project/master/Documentation/revision-2/images/mockup-mcu-solution.jpg" alt="MCU Only Solution"/>
 <br/>
 <em>MCU Only Solution</em>
 
