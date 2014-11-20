@@ -9,7 +9,7 @@ This is the final solution I've come up with for the second revision of the Seri
 
 **TODO:** image of the final solution and explanation
 <p align="center">
-  <img src="https://raw.githubusercontent.com/hampussandberg/Serial-Monitor-Project/master/Documentation/revision-2/images/mockup-final-solution.jpg" alt="Final solution"/>
+  <img src="https://raw.githubusercontent.com/hampussandberg/Serial-Monitor-Project/master/Documentation/revision-2/images/mockup-final-solution.png" alt="Final solution"/>
 <br/>
 <em>Final solution</em>
 
