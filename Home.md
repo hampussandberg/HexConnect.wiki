@@ -4,7 +4,7 @@ Documentation for the project will we located here as it is written. [Updates](h
 
 ## Current Status
 The first revision of the Serial Monitor is done and working. It has been a great way of finding out what things to improve for the next revisions and what's already working as it should.  
-For revision 2 the system level design is basically done as can be seen on the [mockup page](https://github.com/hampussandberg/Serial-Monitor-Project/wiki/Revision-2-Mockup) and I'm currently in the process of finding suitable components and started on the PCB designs.  
+For revision 2 the system level design is basically done as can be seen on the [mockup page](https://github.com/hampussandberg/Serial-Monitor-Project/wiki/Revision-2-Mockup) and I'm currently in the process of finding suitable components while working on the new PCBs.  
 
 ### Revision 1:
 <p align="center">
