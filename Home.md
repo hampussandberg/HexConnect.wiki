@@ -29,6 +29,8 @@ Inspiration was also taken from the oscilloscope I have, a [Rigol DS1052E](http:
 The first revision of the Serial Monitor has been a success and clearly demonstrated both positive and negative parts of the design that will be addressed in [revision 2](https://github.com/hampussandberg/Serial-Monitor-Project/wiki/Revision-2-Mockup) which is currently worked on.
 
 ## Updates
+**2014-11-28:** One of the biggest reasons I started this project was because I had entered in a competition held by [Prevas](http://prevas.se/) called Prevas Student Embedded Awards. After many hours of designing and coding I presented my project to them and after a couple of days I got the great news that I had won! This means a lot to have the support and appreciation from a company like Prevas and to know they believe in my idea. For this I'm very thankful and it will help a lot now that I'm moving forward with the next revision of the project. A press release in Swedish can be found [here](http://prevas.se/vinnare_prevas_student_embedded_award_2014.html)  
+
 **2014-11-14:** Made some changes to the wiki to make it easier to get around and also to prepare for the revision 2 content that is coming.  
 
 **2014-11-07:** Finally found a big bug in the code that caused the whole program to hang because something was corrupting the RAM and registers. It turned out to be bad coding on my side as I didn't do any sanity check on a subtraction which led to overflow and then everything turned bad fast. More info can be found in commit [3932ef6](https://github.com/hampussandberg/Serial-Monitor-Project/commit/3932ef67ffbb82029ed4c94748c2873d0b38507a).  
