@@ -13,7 +13,7 @@ For revision 2 the system level design is basically done as can be seen on the [
 <em>The serial monitor in it's case</em>
 
 ### Revision 2:
-More info on the mockup below can be found at the [mockup page](https://github.com/hampussandberg/Serial-Monitor-Project/wiki/Revision-2-Mockup).
+More info on the mockup below can be found on the [mockup page](https://github.com/hampussandberg/Serial-Monitor-Project/wiki/Revision-2-Mockup).
 <p align="center">
   <img src="https://raw.githubusercontent.com/hampussandberg/Serial-Monitor-Project/master/Documentation/revision-2/images/mockup-final-solution.png" alt="Mockup of revision 2"/>
 <br/>
