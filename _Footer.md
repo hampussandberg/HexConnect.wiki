@@ -1,1 +1,1 @@
-Contact information in case of questions: serial.monitor.project@gmail.com
+In case of question, please feel free to contact me through: serial.monitor.project@gmail.com
