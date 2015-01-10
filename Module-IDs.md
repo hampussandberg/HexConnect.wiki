@@ -7,7 +7,7 @@ The different modules have an ID pin that is used to identify what type of modul
 <em>Image from Wikipedia</em>
 </p>
 
-In order to make sure more modules can be added in the future there are in total 32 different voltage levels.
+In order to make sure more modules can be added in the future there are in total 32 different voltage levels. When reading the result from the A/D-converter it should be enough to check the 5 MSB bytes which should detect the 32 different ID values.
 
 ID | Middle | 3.3V Middle | 5V Middle | R1 | R2 | Error
 --- | --- | --- | --- | --- | --- | --- |
