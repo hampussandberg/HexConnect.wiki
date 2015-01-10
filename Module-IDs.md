@@ -3,7 +3,7 @@ The different modules have an ID pin that is used to identify what type of modul
 In order to make sure more modules can be added in the future there are in total 16 different voltage levels.
 
 | ID | Low limit | 3.3V Low | 5V Low | Middle | 3.3V Middle | 5V Middle | High limit | 3.3V High | 5V High |
-| -- | --------- | -------- | ------ | ------ | ----------- | --------- | ---------- | --------- | ------- |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 0 | 0 % | 0 V | 0 V | 3,125 % | 0,103 V | 0,156 V | 6,25 % | 0,206 V | 0,313 V |
 | 1 | 6,25 % | 0,206 V | 0,313 V | 9,375 % | 0,309 V | 0,469 V | 12,5 % | 0,413 V | 0,625 V |
 | 2 | 12,5 % | 0,413 V | 0,625 V | 15,625 % | 0,516 V | 0,781 V | 18,75 % | 0,619 V | 0,938 V |
