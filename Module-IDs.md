@@ -44,7 +44,7 @@ ID | Middle | 3.3V Middle | 5V Middle | R1 | R2 | Error
 30 | 95,3125 % | 3,145 V | 4,766 V | 47 kΩ | 953 kΩ | −0,013 %
 31 | 98,4375 % | 3,248 V | 4,922 V | 47 kΩ | 2 940 kΩ | −0,011 %
 <p align="center">
-<em>Table 1. Middle level for ID detection</em>
+<em>Table 1. Values for IDs and suitable values for resistor divider</em>
 </p>
 
 The ID voltages will be different depending on the voltage of V_LOGIC as can be seen in the table above.
@@ -52,8 +52,14 @@ The ID voltages will be different depending on the voltage of V_LOGIC as can be 
 - For **5 V** there is a difference of **0.15625 V** between each ID
 
 ## Assigned IDs
+The following module IDs have been assigned. In the beginning I've chosen to take every second available ID in case for some reason it's hard to detect. This will be checked later when all the hardware is done. **TODO**
+
 ID | Module Name
 --- | ---
 0 | GPIO Module
 2 | CAN Module
 4 | RS-232 Module
+
+<p align="center">
+<em>Table 2. Assigned module IDs</em>
+</p>
