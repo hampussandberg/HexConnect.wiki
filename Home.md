@@ -11,11 +11,13 @@ For revision 2 the system level design is basically done as can be seen on the [
   <img src="https://github.com/hampussandberg/Serial-Monitor-Project/raw/master/Documentation/images/hardware/serial-monitor-case.jpg" alt="The serial monitor in it's case"/>
 <br/>
 <em>The serial monitor in it's case</em>
+</p>
 
 <p align="center">
   <img src="https://raw.githubusercontent.com/hampussandberg/Serial-Monitor-Project/master/Documentation/images/hardware/new-case-design.JPG" alt="Rendering of a new case design made from laser cut acrylic"/>
 <br/>
 <em>Rendering of a new case design made from laser cut acrylic</em>
+</p>
 
 ### Revision 2:
 More info on the mockup below can be found on the [mockup page](https://github.com/hampussandberg/Serial-Monitor-Project/wiki/Revision-2-Mockup).
@@ -23,6 +25,7 @@ More info on the mockup below can be found on the [mockup page](https://github.c
   <img src="https://raw.githubusercontent.com/hampussandberg/Serial-Monitor-Project/master/Documentation/revision-2/images/mockup-final-solution.png" alt="Mockup of revision 2"/>
 <br/>
 <em>Mockup of revision 2</em>
+</p>
 
 ## More pictures can be found [here](https://github.com/hampussandberg/Serial-Monitor-Project/wiki/Pictures)
 
