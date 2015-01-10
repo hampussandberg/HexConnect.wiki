@@ -26,6 +26,7 @@
 
 **Revision 2:**  
 [Revision 2 Mockup](https://github.com/hampussandberg/Serial-Monitor-Project/wiki/Revision-2-Mockup)  
+[Module IDs](https://github.com/hampussandberg/Serial-Monitor-Project/wiki/Module-IDs)  
 
 **Revision 1:**  
 [Requirement Specification](https://github.com/hampussandberg/Serial-Monitor-Project/wiki/Rev-1-Requirement-Specification)  
