@@ -7,7 +7,8 @@ The different modules have an ID pin that is used to identify what type of modul
 <em>Image from Wikipedia</em>
 </p>
 
-In order to make sure more modules can be added in the future there are in total 32 different voltage levels. When reading the result from the A/D-converter it should be enough to check the 5 MSB bytes which should detect the 32 different ID values.
+### Available IDs
+In order to make sure more modules can be added in the future there are in total 32 different voltage levels.
 
 ID | Middle | 3.3V Middle | 5V Middle | R1 | R2 | Error
 --- | --- | --- | --- | --- | --- | --- |
@@ -51,14 +52,19 @@ The ID voltages will be different depending on the voltage of V_LOGIC as can be 
 - For **3.3 V** there is a difference of **0.103125 V** between each ID
 - For **5 V** there is a difference of **0.15625 V** between each ID
 
+### ID measurement
+When reading the result from the A/D-converter it should be enough to check the 5 MSB bytes which should detect the 32 different ID values. It is also important to note that V_LOGIC has to be present on the module for the ID value to be read. Because of this the first ID 0 should not be used as it is closest to 0 V and therefore if no module is connected the data processor might think it is ID 0 instead.  
+**TODO** Check what happens when no module is connected, floating value a problem??  
+On startup the data processor will toggle each modules power on for a while, take a reading of the ID, power the module off and then do the same for all the other modules.
+
 ## Assigned IDs
 The following module IDs have been assigned. In the beginning I've chosen to take every second available ID in case for some reason it's hard to detect. This will be checked later when all the hardware is done. **TODO**
 
 ID | Module Name
 --- | ---
-0 | GPIO Module
-2 | CAN Module
-4 | RS-232 Module
+1 | GPIO Module
+3 | CAN Module
+5 | RS-232 Module
 
 <p align="center">
 <em>Table 2. Assigned module IDs</em>
