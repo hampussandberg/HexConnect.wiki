@@ -1,3 +1,4 @@
+## Description
 The different modules have an ID pin that is used to identify what type of module it is. This is done in an analog way where each module is assigned a voltage range for the ID pin. On each module there is a voltage divider that divides the V_LOGIC supply to whatever voltage that module is assigned to. This is then read by the data processor board with an A/D-converter.
 
 In order to make sure more modules can be added in the future there are in total 32 different voltage levels.
@@ -49,3 +50,10 @@ ID | Middle | 3.3V Middle | 5V Middle | R1 | R2 | Error
 The ID voltages will be different depending on the voltage of V_LOGIC as can be seen in the table above.
 - For **3.3 V** there is a difference of **0.103125 V** between each ID
 - For **5 V** there is a difference of **0.15625 V** between each ID
+
+## Assigned IDs
+ID | Module Name
+--- | ---
+0 | GPIO Module
+2 | CAN Module
+4 | RS-232 Module
