@@ -27,6 +27,11 @@
 **Revision 2:**  
 [Revision 2 Mockup](https://github.com/hampussandberg/Serial-Monitor-Project/wiki/Revision-2-Mockup)  
 [Module IDs](https://github.com/hampussandberg/Serial-Monitor-Project/wiki/Module-IDs)  
+_Modules:_  
+[GPIO Module](https://github.com/hampussandberg/Serial-Monitor-Project/wiki/GPIO-Module)  
+[CAN Module](https://github.com/hampussandberg/Serial-Monitor-Project/wiki/CAN-Module)  
+[RS-232 Module](https://github.com/hampussandberg/Serial-Monitor-Project/wiki/RS-232-Module)  
+
 
 **Revision 1:**  
 [Requirement Specification](https://github.com/hampussandberg/Serial-Monitor-Project/wiki/Rev-1-Requirement-Specification)  
