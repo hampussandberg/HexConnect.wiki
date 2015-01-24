@@ -5,10 +5,10 @@
 * Termination resistor can be connected with a SSR relay
 
 ## Inputs
-* IN_A+: nc
-* IN_A-: nc
-* IN_B: nc
-* IN_C: nc
+* IN_A+: _nc_
+* IN_A-: _nc_
+* IN_B: _nc_
+* IN_C: _nc_
 * IN_D+: **CAN_TX** - Non-isolated TX pin for the CAN transceiver
 * IN_D-: **CAN_RX** - Non-isolated RX pin for the CAN transceiver
 * IN_E+: **SWITCH** - a HIGH signal switches the output relay ON and connects the outputs to the connector
