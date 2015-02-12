@@ -13,6 +13,7 @@ Here the main blocks on the FPGA are explained.
 - [SD Card Controller](#sd-card-controller)
 - [Memory Controller](#memory-controller)
 - [Data Interface Controller](#data-interface-controller)
+- [Soft CPU](#soft-cpu)
 
 ***
 
@@ -58,3 +59,7 @@ Here the main blocks on the FPGA are explained.
 - Use a FIFO to always get a chunk of data from the memory controller even though the MCU only wants a small piece of it???
 - Has a counter for sequential data access that auto-increments
 - For a transfer the MCU first sends information on what data to collect and then it can be read in sequence using DMA or something similar to get better performance
+
+### Soft CPU
+- The reason for having the soft CPU is mainly to make it easier to handle a file system on the SD card
+- Might be used for other parts as well that is easier to manage in software
