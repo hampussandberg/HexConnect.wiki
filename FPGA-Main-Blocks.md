@@ -11,7 +11,7 @@ Here the main blocks on the FPGA are explained.
 - [Data formatting](#data-formatting)
 - [ID Reader Controller](#id-reader-controller)
 - [SD Card Controller](#sd-card-controller)
-- [Save data collected by channel into memory (DATA IN)](#save-data-collected-by-channel-into-memory-data-in)
+- [Memory Controller](#memory-controller)
 - [Data Interface Controller](#data-interface-controller)
 
 ***
@@ -42,7 +42,8 @@ Here the main blocks on the FPGA are explained.
 - Has to be implemented on a soft CPU to make it easier
 - The interfacing with the memory controller has be compliant with the soft CPU
 
-### Save data collected by channel into memory (DATA IN)
+### Memory Controller
+**STORE DATA:**
 - Place into internal FIFO buffer of Channel N Controller
 - Notify the memory controller that there is data available from this channel
 - The memory controller scans through all channels and checks if data is available
