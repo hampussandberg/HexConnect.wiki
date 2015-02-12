@@ -55,3 +55,6 @@ Here the main blocks on the FPGA are explained.
 - Responsible for the communication between the MCU and FPGA
 - Data is transferred on request of the MCU
 - Saving data from the channels should have higher priority than reading it so if the MCU wants data it has to wait if one of the channels has to dump it’s data first
+- Use a FIFO to always get a chunk of data from the memory controller even though the MCU only wants a small piece of it???
+- Has a counter for sequential data access that auto-increments
+- For a transfer the MCU first sends information on what data to collect and then it can be read in sequence using DMA or something similar to get better performance
