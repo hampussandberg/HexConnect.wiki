@@ -12,7 +12,7 @@ Here the main blocks on the FPGA are explained.
 - [ID Reading](#id-reading)
 - [SD Card Controller](#sd-card-controller)
 - [Save data collected by channel into memory (DATA IN)](#save-data-collected-by-channel-into-memory-data-in)
-- [Data transfer FPGA -> MCU](#data-transfer-fpga---mcu)
+- [Data Interface Controller:](#data-transfer-fpga---mcu)
 
 ***
 
@@ -50,6 +50,7 @@ Here the main blocks on the FPGA are explained.
 - The memory controller does not care how the data is formatted, it only cares about moving X number of bytes from FIFOs to memory 
 - The memory controller keeps track of the current write position for each channel and increments it when needed
 
-### Data transfer FPGA -> MCU
+### Data Interface Controller:
+- Responsible for the communication between the MCU and FPGA
 - Data is transferred on request of the MCU
 - Saving data from the channels should have higher priority than reading it
