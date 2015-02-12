@@ -9,7 +9,7 @@ Here the main blocks on the FPGA are explained.
 ## Index
 - [Timestamp](#timestamp)
 - [Data formatting](#data-formatting)
-- [ID Reading](#id-reading)
+- [ID Reader Controller](#id-reader-controller)
 - [SD Card Controller](#sd-card-controller)
 - [Save data collected by channel into memory (DATA IN)](#save-data-collected-by-channel-into-memory-data-in)
 - [Data Interface Controller](#data-interface-controller)
@@ -32,7 +32,7 @@ Here the main blocks on the FPGA are explained.
 - This information should not have to be read every time data is transferred from FPGA to MCU but only when something changes and at startup.
 - The formatting means different amount of data can be saved depending on how a channel is configured. This amount should be available to the user somehow
 
-### ID Reading
+### ID Reader Controller
 - At startup after everything has settled (how long to wait?) the ID’s will be read from the external A/D converter and stored in the ID Register of the ID Reader Controller
 - After this all the channel can read the ID Register and configure it self to the specified channel type
 - If the ID is invalid the ID Reader Controller should retry (how many times?) and if it’s still invalid it should set a flag so that the MCU can read this and notify the user.
