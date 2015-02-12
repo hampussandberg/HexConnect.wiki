@@ -53,4 +53,4 @@ Here the main blocks on the FPGA are explained.
 ### Data Interface Controller
 - Responsible for the communication between the MCU and FPGA
 - Data is transferred on request of the MCU
-- Saving data from the channels should have higher priority than reading it
+- Saving data from the channels should have higher priority than reading it so if the MCU wants data it has to wait if one of the channels has to dump it’s data first
