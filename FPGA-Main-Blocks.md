@@ -12,7 +12,7 @@ Here the main blocks on the FPGA are explained.
 - [ID Reading](#id-reading)
 - [SD Card Controller](#sd-card-controller)
 - [Save data collected by channel into memory (DATA IN)](#save-data-collected-by-channel-into-memory-data-in)
-- [Data Interface Controller:](#data-transfer-fpga---mcu)
+- [Data Interface Controller:](#data-interface-controller)
 
 ***
 
