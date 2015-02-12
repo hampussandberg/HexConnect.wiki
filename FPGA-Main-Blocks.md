@@ -8,11 +8,11 @@ Here the main blocks on the FPGA is explained.
 
 ## Index
 - [Timestamp](#timestamp)
-- [Data formatting](#can)
-- [ID Reading](#uart)
-- [SD Card Controller](#uart)
-- [Save data collected by channel into memory (DATA IN)](#uart)
-- [Data transfer FPGA -> MCU](#uart)
+- [Data formatting](#data-formatting)
+- [ID Reading](#id-reading)
+- [SD Card Controller](#sd-card-controller)
+- [Save data collected by channel into memory (DATA IN)](#save-data-collected-by-channel-into-memory-data-in)
+- [Data transfer FPGA -> MCU](#data-transfer-fpga---mcu)
 
 ***
 
