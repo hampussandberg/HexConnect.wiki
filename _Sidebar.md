@@ -27,6 +27,7 @@
 **Revision 2:**  
 [Revision 2 Mockup](https://github.com/hampussandberg/Serial-Monitor-Project/wiki/Revision-2-Mockup)  
 [Module IDs](https://github.com/hampussandberg/Serial-Monitor-Project/wiki/Module-IDs)  
+[FPGA Main Blocks](https://github.com/hampussandberg/Serial-Monitor-Project/wiki/FPGA-Main-Blocks)  
 _Modules:_  
 [GPIO Module](https://github.com/hampussandberg/Serial-Monitor-Project/wiki/GPIO-Module)  
 [CAN Module](https://github.com/hampussandberg/Serial-Monitor-Project/wiki/CAN-Module)  
