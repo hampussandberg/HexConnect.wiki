@@ -6,6 +6,16 @@ Here the main blocks on the FPGA is explained.
 <em>FPGA Main Blocks</em>
 </p>
 
+## Index
+- [Timestamp](#timestamp)
+- [Data formatting](#can)
+- [ID Reading](#uart)
+- [SD Card Controller](#uart)
+- [Save data collected by channel into memory (DATA IN)](#uart)
+- [Data transfer FPGA -> MCU](#uart)
+
+***
+
 ### Timestamp
 - The timestamp is used if the user wants to save a timestamp together with the data.
 - Each channel has it’s own timestamp counter but all of them will be clocked from the same clock on the FPGA
