@@ -14,4 +14,6 @@ After some thinking I came to the conclusion that it had to be some problem with
 <em>Bad stop bit simulation</em>
 </p>
 
-After some more Googling I found this post on StackExchange (http://electronics.stackexchange.com/questions/137194/uart-receiver-glitches). It didn't really relate to my problem but there was one word in the post that got me thinking, ** asynchronous**. 
+After some more Googling I found this post on StackExchange (http://electronics.stackexchange.com/questions/137194/uart-receiver-glitches). It didn't really relate to my problem but there was one word in the post that got me thinking, **asynchronous**.  
+The _input_ signal in my design is directly connected to the output pin of the FPGA and this means that it's completely asynchronous compared to the rest of the design. I was using this signal at a couple of places in the VHDL code that were synchronous which meant that the signal was not stable at all in relation to the other signals used. The solution was as simple as making an internal copy of the _input_ signal called _synced_input_ this is updated with the value of _input_ on each rising edge of the clock.
+
