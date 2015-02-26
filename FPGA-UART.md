@@ -14,4 +14,4 @@ After some thinking I came to the conclusion that it had to be some problem with
 <em>Bad stop bit simulation</em>
 </p>
 
-
+After some more Googling I found this post on StackExchange (http://electronics.stackexchange.com/questions/137194/uart-receiver-glitches). It didn't really relate to my problem but there was one word in the post that got me thinking, ** asynchronous**. 
