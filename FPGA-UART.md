@@ -2,7 +2,8 @@
 ...
 
 ### Tick generator and baud rates
-As UART has no clock signal we have to take care of timing in some other way. A simple way that always was mentioned when doing a quick search on the web was oversampling. It means that you read the input faster than it is actually changing. For example if we have a UART at 9600 bits/s and use 16x oversampling we will have a sample tick that is 16*9600 = 153600Hz.  
+As UART has no clock signal we have to take care of timing in some other way. A simple way that always was mentioned when doing a quick search on the web was oversampling. It means that you read the input faster than it is actually changing. For example if we have a UART at 9600 bits/s and use 16x oversampling we will have a sample tick that is 16*9600 = 153600Hz.
+
 As can be seen in the simulation image below for each _input_ bit there are 16 _tick_ pulses. Even though it's hard to see in the image the _clk_ signal from which the _tick_ is generated is a lot faster. In this example _clk_ is 100MHz. That means, to get a 153600Hz tick we have to wait 100MHz / 153600Hz 651,04166... ≈ 651 _clk_ cycles. The tick generator is basically a counter that depending on the selected baud rate will count to a specific number (651 for example) and then toggle the _tick_ signal for one _clk_ cycle.
 
 <p align="center">
