@@ -31,6 +31,7 @@ _FPGA:_
 [FPGA Main Blocks](https://github.com/hampussandberg/Serial-Monitor-Project/wiki/FPGA-Main-Blocks)  
 [FPGA UART](https://github.com/hampussandberg/Serial-Monitor-Project/wiki/FPGA-UART)  
 [FPGA GPIO](https://github.com/hampussandberg/Serial-Monitor-Project/wiki/FPGA-GPIO)  
+[FPGA Timebase](https://github.com/hampussandberg/Serial-Monitor-Project/wiki/FPGA-Timebase)  
 [Learning Quartus II](https://github.com/hampussandberg/Serial-Monitor-Project/wiki/Learning-Quartus-II)  
 _Modules:_  
 [GPIO Module](https://github.com/hampussandberg/Serial-Monitor-Project/wiki/GPIO-Module)  
