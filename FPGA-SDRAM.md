@@ -6,5 +6,6 @@ ftp://ftp.altera.com/up/pub/Altera_Material/12.0/Tutorials/VHDL/DE0-Nano/Using_t
 
 
 ### PLL Phase Shift tuning
-http://www.alterawiki.com/wiki/Off-chip_Memory_PLL_Tuning_Example
-http://www.pldworld.com/_altera/html/_excalibur/nios-sdram-tuning/SDRAM_PLL_Tuning.pdf
+- http://www.alterawiki.com/wiki/Off-chip_Memory_PLL_Tuning_Example
+- http://www.pldworld.com/_altera/html/_excalibur/nios-sdram-tuning/SDRAM_PLL_Tuning.pdf
+Test by setting a phase shift and then write data and read data from the SDRAM. If errors during read change phase shift
