@@ -4,3 +4,6 @@ A quick google search gave me these sites:
 http://hamsterworks.co.nz/mediawiki/index.php/Simple_SDRAM_Controller
 ftp://ftp.altera.com/up/pub/Altera_Material/12.0/Tutorials/VHDL/DE0-Nano/Using_the_SDRAM.pdf
 
+
+### PLL Phase Shift tuning
+http://www.alterawiki.com/wiki/Off-chip_Memory_PLL_Tuning_Example
