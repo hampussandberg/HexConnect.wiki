@@ -1,5 +1,7 @@
 ### Overview
-...
+The UART module on the FPGA should be able to send and receive data, i.e. we need a [transmitter](#uart-transmitter) and a [receiver](#uart-receiver). Together they form a UART Transceiver.
+
+As both RS-232 and "regular" 5V/3.3V UART is the exact same protocol (only the voltages are different) and the different modules on the HexMon takes care of the voltage translations, we can use the UART module for both of these.
 
 ### Tick generator and baud rates
 As UART has no clock signal we have to take care of timing in some other way. A simple way that always was mentioned when doing a quick search on the web was oversampling. It means that you read the input faster than it is actually changing. For example if we have a UART at 9600 bits/s and use 16x oversampling we will have a sample tick that is 16*9600 = 153600Hz.
