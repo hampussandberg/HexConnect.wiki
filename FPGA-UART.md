@@ -47,7 +47,7 @@ A simulation of a UART frame can be seen below with the state transitions. Here 
 <em>UART Receiver Simulation</em>
 </p>
 
-As data bits are sampled by the receiver they are set on the _output_ signal and when a valid stop bit is received the _valid_data_ signal is asserted to notify the user of the receiver. As the UART data rate is much slower than the clock rate of the FPGA modules there should be enough time for the user to read the data that has been received before a new data frame is started. If for some reason the user do not take action before a new data frame the _valid_signal_ will go low again and the _output_ will be cleared.
+As data bits are sampled by the receiver they are set on the _output_ signal and when a valid stop bit is received the _valid_data_ signal is set to notify the user of the receiver. As the UART data rate is much slower than the clock rate of the FPGA modules there should be enough time for the user to read the data that has been received before a new data frame is started. If for some reason the user do not take action before a new data frame the _valid_signal_ will go low again and the _output_ will be cleared.
 
 As an example: we have a UART baud rate of 115200 bits/second and an internal frequency on the FPGA of 100MHz. This means that each UART bit is ~8680ns long, which is the same as ~868 clock cycles on the FPGA. But we also has to remember that the receiver is sampling in the middle of the UART bits so we have to cut the time we have in half, i.e. we have ~4340ns to react which is 434 clock cycles @ 100MHz. If this is a problem we could always increase the internal clock frequency.
 
@@ -59,3 +59,10 @@ The transmitter is very similar to the receiver which makes sense as they both d
 - PARITY_BIT_STATE
 - STOP_BITS_STATE
 
+<p align="center">
+<a href="https://raw.githubusercontent.com/hampussandberg/Serial-Monitor-Project/master/Documentation/revision-2/images/fpga/uart_transmitter_simulation.png"><img src="https://raw.githubusercontent.com/hampussandberg/Serial-Monitor-Project/master/Documentation/revision-2/images/fpga/uart_transmitter_simulation.png" alt="UART Transmitter Simulation"/></a>
+<br/>
+<em>UART Transmitter Simulation</em>
+</p>
+
+A transmission is started by setting the _start_tx_ signal and at the same time setting _data_to_send_ to the data which should be transmitted. This enables the FSM and _data_to_send_ is stored temporarily inside the transmitter. At this point _busy_tx_ is set to notify the user that the transmitter is busy and nothing will happen if the user tries to set _start_tx_ now. Only when the transmission is done and _busy_tx_ is reset a new transaction can be started.
