@@ -37,6 +37,7 @@ In the receiver, which is clocked by the main clock, on each rising edge it will
 - DATA_BITS_STATE
 - PARITY_BIT_STATE
 - STOP_BITS_STATE
+
 A simulation of a UART frame can be seen below with the state transitions. Here we receive on the input one start bit, eight data bits (1010 1010), no parity bit and one stop bit.
 <p align="center">
 <a href="https://raw.githubusercontent.com/hampussandberg/Serial-Monitor-Project/master/Documentation/revision-2/images/fpga/uart_receiver.png"><img src="https://raw.githubusercontent.com/hampussandberg/Serial-Monitor-Project/master/Documentation/revision-2/images/fpga/uart_receiver.png" alt="UART Receiver Simulation"/></a>
