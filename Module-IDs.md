@@ -4,8 +4,9 @@ The different modules have an ID pin that is used to identify what type of modul
 <p align="center">
   <img src="https://raw.githubusercontent.com/hampussandberg/Serial-Monitor-Project/master/Documentation/revision-2/images/module-id-resistor-divider.png" alt="Resistor divider for module IDs"/>
 <br/>
-<em>Resistor divider for module IDs, drawn using [Scheme-it](http://www.digikey.com/schemeit)</em>
+<em>Resistor divider for module IDs</em>
 </p>
+Schematic drawn using [Scheme-it](http://www.digikey.com/schemeit)
 
 **TODO:** Update with the added 10M pull-down to solve problem with unconnected modules
 
