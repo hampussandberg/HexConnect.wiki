@@ -7,6 +7,8 @@ The different modules have an ID pin that is used to identify what type of modul
 <em>Image from Wikipedia</em>
 </p>
 
+**TODO:** Update with the added 10M pull-down to solve problem with unconnected modules
+
 ### Available IDs
 In order to make sure more modules can be added in the future there are in total 32 different voltage levels.
 
