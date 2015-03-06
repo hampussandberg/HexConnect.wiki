@@ -29,3 +29,19 @@ The _input_ signal in my design is directly connected to the output pin of the F
 A "quick" synthesize and programming of the FPGA showed that **IT WORKED!!!** Of course doing the same simulation as in the image above will still render the same error of the output. That is because the problem didn't have anything to do with the length of the stop bit which means the simulation is basically useless. When I come to think about it, I have heard/read that you should always synchronize your input signals to avoid problem, but I guess I had to learn it the hard way.
 
 Found some more information about this here: http://www.doulos.com/knowhow/fpga/synchronisation/
+
+### UART Receiver
+In the receiver, which is clocked by the main clock, on each rising edge it will check if the tick signal has a rising edge. That indicates that a tick has occurred and the receiver should take action. To make things organized a finite state machine (FSM) is used with the states seen below. Transition from one state to another can only be done on a tick.
+- IDLE_STATE
+- START_BIT_STATE
+- DATA_BITS_STATE
+- PARITY_BIT_STATE
+- STOP_BITS_STATE
+A simulation of a UART frame can be seen below with the state transitions. Here we receive on the input one start bit, eight data bits (1010 1010), no parity bit and one stop bit.
+<p align="center">
+<a href="https://raw.githubusercontent.com/hampussandberg/Serial-Monitor-Project/master/Documentation/revision-2/images/fpga/uart_receiver.png"><img src="https://raw.githubusercontent.com/hampussandberg/Serial-Monitor-Project/master/Documentation/revision-2/images/fpga/uart_receiver.png" alt="UART Receiver Simulation"/></a>
+<br/>
+<em>UART Receiver Simulation</em>
+</p>
+
+### UART Transmitter
