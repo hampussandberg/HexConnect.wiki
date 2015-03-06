@@ -9,7 +9,7 @@ As UART has no clock signal we have to take care of timing in some other way. A 
 As can be seen in the simulation image below, for each _input_ bit there are 16 _tick_ pulses. Even though it's hard to see in the image the _clk_ signal from which the _tick_ is generated is a lot faster. In this example _clk_ is 100MHz. That means, to get a 153600Hz tick we have to wait 100MHz / 153600Hz 651,04166... ≈ 651 _clk_ cycles. The tick generator is basically a counter that depending on the selected baud rate will count to a specific number (651 for example) and then toggle the _tick_ signal for one _clk_ cycle.
 
 <p align="center">
-<a href="https://raw.githubusercontent.com/hampussandberg/Serial-Monitor-Project/master/Documentation/revision-2/images/fpga/uart-tick.png"><img src="https://raw.githubusercontent.com/hampussandberg/Serial-Monitor-Project/master/Documentation/revision-2/images/fpga/uart-tick.png" alt="UART Tick simulation"/></a>
+<a href="https://raw.githubusercontent.com/hampussandberg/Serial-Monitor-Project/master/Documentation/revision-2/images/fpga/uart-tick_simulation.png"><img src="https://raw.githubusercontent.com/hampussandberg/Serial-Monitor-Project/master/Documentation/revision-2/images/fpga/uart-tick_simulation.png" alt="UART Tick simulation"/></a>
 <br/>
 <em>UART Tick simulation</em>
 </p>
@@ -19,7 +19,7 @@ I learned this the hard way... After first simulating a test receiver for the UA
 
 After some thinking I came to the conclusion that it had to be some problem with the stop bit and that the FT232RL I was using together with CoolTerm was not generating it correctly. I simulated the "error" by making the stop bit smaller than it should be, as can be seen at the cursor in the image below. This seemed to give the same error as I could see on the FPGA board sometimes (the output being "1111 0101"), but if this was the true cause of the error it meant nothing was wrong with my design. Unfortunately I didn't have access to an oscilloscope so I couldn't verify if the stop bit actually was too short or not.
 <p align="center">
-<a href="https://raw.githubusercontent.com/hampussandberg/Serial-Monitor-Project/master/Documentation/revision-2/images/fpga/uart-rx-bad-stop-bit.png"><img src="https://raw.githubusercontent.com/hampussandberg/Serial-Monitor-Project/master/Documentation/revision-2/images/fpga/uart-rx-bad-stop-bit.png" alt="Bad stop bit simulation"/></a>
+<a href="https://raw.githubusercontent.com/hampussandberg/Serial-Monitor-Project/master/Documentation/revision-2/images/fpga/uart-rx-bad-stop-bit_simulation.png"><img src="https://raw.githubusercontent.com/hampussandberg/Serial-Monitor-Project/master/Documentation/revision-2/images/fpga/uart-rx-bad-stop-bit_simulation.png" alt="Bad stop bit simulation"/></a>
 <br/>
 <em>Bad stop bit simulation</em>
 </p>
@@ -42,7 +42,7 @@ In the receiver, which is clocked by the main clock, on each rising edge it will
 
 A simulation of a UART frame can be seen below with the state transitions. Here we receive on the input one start bit, eight data bits (1010 1010), no parity bit and one stop bit.
 <p align="center">
-<a href="https://raw.githubusercontent.com/hampussandberg/Serial-Monitor-Project/master/Documentation/revision-2/images/fpga/uart_receiver.png"><img src="https://raw.githubusercontent.com/hampussandberg/Serial-Monitor-Project/master/Documentation/revision-2/images/fpga/uart_receiver.png" alt="UART Receiver Simulation"/></a>
+<a href="https://raw.githubusercontent.com/hampussandberg/Serial-Monitor-Project/master/Documentation/revision-2/images/fpga/uart_receiver_simulation.png"><img src="https://raw.githubusercontent.com/hampussandberg/Serial-Monitor-Project/master/Documentation/revision-2/images/fpga/uart_receiver_simulation.png" alt="UART Receiver Simulation"/></a>
 <br/>
 <em>UART Receiver Simulation</em>
 </p>
@@ -52,3 +52,10 @@ As data bits are sampled by the receiver they are set on the _output_ signal and
 As an example: we have a UART baud rate of 115200 bits/second and an internal frequency on the FPGA of 100MHz. This means that each UART bit is ~8680ns long, which is the same as ~868 clock cycles on the FPGA. But we also has to remember that the receiver is sampling in the middle of the UART bits so we have to cut the time we have in half, i.e. we have ~4340ns to react which is 434 clock cycles @ 100MHz. If this is a problem we could always increase the internal clock frequency.
 
 ### UART Transmitter
+The transmitter is very similar to the receiver which makes sense as they both deal with UART data frames. The same states are used:
+- IDLE_STATE
+- START_BIT_STATE
+- DATA_BITS_STATE
+- PARITY_BIT_STATE
+- STOP_BITS_STATE
+
