@@ -33,6 +33,7 @@ _FPGA:_
 [FPGA GPIO](https://github.com/hampussandberg/Serial-Monitor-Project/wiki/FPGA-GPIO)  
 [FPGA Timestamp](https://github.com/hampussandberg/Serial-Monitor-Project/wiki/FPGA-Timestamp)  
 [FPGA SDRAM](https://github.com/hampussandberg/Serial-Monitor-Project/wiki/FPGA-SDRAM)  
+[FPGA ID Reader](https://github.com/hampussandberg/Serial-Monitor-Project/wiki/FPGA-ID Reader)  
 [Learning Quartus II](https://github.com/hampussandberg/Serial-Monitor-Project/wiki/Learning-Quartus-II)  
 _Modules:_  
 [GPIO Module](https://github.com/hampussandberg/Serial-Monitor-Project/wiki/GPIO-Module)  
