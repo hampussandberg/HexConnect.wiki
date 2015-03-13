@@ -1,10 +1,10 @@
-To save data from the inputs an SDRAM is used that is connected to the FPGA. Because we may want to store a lot of data it makes sense to us an SDRAM instead of an SRAM as they provide more storage. The negative thing about SDRAM is they need a more complicated controller.
+To save data from the inputs an SDRAM is used that is connected to the FPGA. Because we may want to store a lot of data it makes sense to us an SDRAM instead of an SRAM as they provide more storage per unit of cost. The negative thing about SDRAM is they need a more complicated controller.
 
 A quick google search gave me these sites:
 - http://hamsterworks.co.nz/mediawiki/index.php/Simple_SDRAM_Controller  
 - ftp://ftp.altera.com/up/pub/Altera_Material/12.0/Tutorials/VHDL/DE0-Nano/Using_the_SDRAM.pdf  
 
-An alternative to SDRAM could be FLASH as was used in the first version. With FLASH we could get an enormous amount of storage for a reasonable price but the biggest problem with it is the limited lifetime. Most FLASH chips specify a program/erase cycle of around 100 000 which would limit how many times data could be stored. Data in the serial monitor is stored momentarily so that the user can see what is captured but it should also be possible to quickly erase the latest capture and start a new one. This is where FLASH will be limiting as it both takes time to do an erase but also it's limited number of cycles. Therefore a RAM makes more sense. 
+An alternative to SDRAM could be FLASH as was used in the first version. With FLASH we could get an enormous amount of storage for a reasonable price but the biggest problem with it is the limited lifetime. Most FLASH chips specify a program/erase cycle of around 100 000 which would limit how many times data could be stored. Data in the serial monitor is stored momentarily so that the user can see what is captured but it should also be possible to quickly erase the latest capture and start a new one. This is where FLASH will be limiting as it both takes time to do an erase but also it's limited number of cycles. Therefore a RAM makes more sense.
 
 
 ### PLL Phase Shift tuning
