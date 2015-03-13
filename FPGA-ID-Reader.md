@@ -17,3 +17,14 @@ A simulation of two 16-bit transfers can be seen below:
 <br/>
 <em>Two 16-bit SPI transfers</em>
 </p>
+
+### ADC Controller
+Now that we have a working SPI master controller we need to use to send the appropriate data to use the ADC. 
+**TODO** 
+
+A simulation of the ADC testbench can be seen below:
+<p align="center">
+<a href="https://raw.githubusercontent.com/hampussandberg/Serial-Monitor-Project/master/Documentation/revision-2/images/fpga/adc_tb_simulation.png"><img src="https://raw.githubusercontent.com/hampussandberg/Serial-Monitor-Project/master/Documentation/revision-2/images/fpga/adc_tb_simulation.png" alt="ADC Testbench"/></a>
+<br/>
+<em>ADC Testbench</em>
+</p>
