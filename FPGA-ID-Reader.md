@@ -1,0 +1,1 @@
+To be able to distinguish between what type of module is installed for each channel an ID is assigned to each module, more info about this can be found on the [Module IDs](https://github.com/hampussandberg/Serial-Monitor-Project/wiki/Module-IDs) page.
