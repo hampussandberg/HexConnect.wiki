@@ -19,8 +19,8 @@ A simulation of two 16-bit transfers can be seen below:
 </p>
 
 ### ADC Controller
-Now that we have a working SPI master controller we need to use to send the appropriate data to use the ADC. 
-**TODO** 
+Now that we have a working SPI master controller we need to use to send the appropriate data to use the ADC.  
+For the ADC128S022 we have to send 16 bits each time as described in the [datasheet](http://www.ti.com/lit/ds/snas334e/snas334e.pdf) on page 7. The third, fourth and fifth bit we send sets the channel which will be sampled the next time, i.e. we send a command for a channel N and then the next time we send a command we can read the data for channel N.
 
 A simulation of the ADC testbench can be seen below:
 <p align="center">
