@@ -20,7 +20,9 @@ A simulation of two 16-bit transfers can be seen below:
 
 ### ADC Controller
 Now that we have a working SPI master controller we need to use to send the appropriate data to use the ADC.  
-For the ADC128S022 we have to send 16 bits each time as described in the [datasheet](http://www.ti.com/lit/ds/snas334e/snas334e.pdf) on page 7. The third, fourth and fifth bit we send sets the channel which will be sampled the next time, i.e. we send a command for a channel N and then the next time we send a command we can read the data for channel N.
+For the ADC128S022 we have to send 16 bits each time as described in the [datasheet](http://www.ti.com/lit/ds/snas334e/snas334e.pdf) on page 7. The third, fourth and fifth bit we send sets the channel which will be sampled the next time, i.e. we send a command for a channel N and then the next time we send a command we can read the data for channel N. This can be seen in the simulation below by looking at the _tb_spi_data_out_ signal which is basically counting from 0 to 7 and then repeating this.  
+
+To get a more stable value the ADC controller is using averaging. The number of averages is set by a generic to a certain power of two, i.e. if the generic _NUM_OF_AVERAGES_AS_POWER_OF_TWO_ is set to 4 it means 2^4 = 16 averages will be used. The averaging used is not a moving average but instead it adds N number of samples and then divides this sum by N and outputs it to the _chX_value_ signals. When the outputs are updated the _valid_values_ signal goes high as well to indicate to the user new data is available.  
 
 A simulation of the ADC testbench can be seen below:
 <p align="center">
