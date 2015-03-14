@@ -24,7 +24,7 @@ For the ADC128S022 we have to send 16 bits each time as described in the [datash
 
 To get a more stable value the ADC controller is using averaging. The number of averages is set by a generic to a certain power of two, i.e. if the generic _NUM_OF_AVERAGES_AS_POWER_OF_TWO_ is set to 4 it means 2^4 = 16 averages will be used. The averaging used is not a moving average but instead it adds N number of samples and then divides this sum by N and outputs it to the _chX_value_ signals. When the outputs are updated the _valid_values_ signal goes high as well to indicate to the user new data is available.  
 
-A simulation of the ADC testbench can be seen below:
+A simulation of the ADC testbench can be seen below. In this simulation the averaging is set to 2^1 = 2 which can be seen by counting the number of _valid_data_ pulses between two _valid_values_ pulses. Here it is 16 which is two times the number of channels.
 <p align="center">
 <a href="https://raw.githubusercontent.com/hampussandberg/Serial-Monitor-Project/master/Documentation/revision-2/images/fpga/adc_tb_simulation.png"><img src="https://raw.githubusercontent.com/hampussandberg/Serial-Monitor-Project/master/Documentation/revision-2/images/fpga/adc_tb_simulation.png" alt="ADC Testbench"/></a>
 <br/>
