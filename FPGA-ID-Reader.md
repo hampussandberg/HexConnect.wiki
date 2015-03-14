@@ -30,3 +30,5 @@ A simulation of the ADC testbench can be seen below. In this simulation the aver
 <br/>
 <em>ADC Testbench</em>
 </p>
+
+**TODO** Better to update each channel separately???
