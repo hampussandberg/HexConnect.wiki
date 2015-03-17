@@ -13,7 +13,7 @@ Interfacing with the SPI module is quite straightforward and kept as simple as p
 
 A simulation of two 16-bit transfers can be seen below:
 <p align="center">
-<a href="https://raw.githubusercontent.com/hampussandberg/Serial-Monitor-Project/master/Documentation/revision-2/images/fpga/spi_master_controller_simulation.png"><img src="https://raw.githubusercontent.com/hampussandberg/Serial-Monitor-Project/master/Documentation/revision-2/images/fpga/spi_master_controller_simulation.png" alt="Two 16-bit SPI transfers"/></a>
+<a href="https://raw.githubusercontent.com/hampussandberg/Serial-Monitor-Project/master/Documentation/version-2/images/fpga/spi_master_controller_simulation.png"><img src="https://raw.githubusercontent.com/hampussandberg/Serial-Monitor-Project/master/Documentation/version-2/images/fpga/spi_master_controller_simulation.png" alt="Two 16-bit SPI transfers"/></a>
 <br/>
 <em>Two 16-bit SPI transfers</em>
 </p>
@@ -26,7 +26,7 @@ To get a more stable value the ADC controller is using averaging. The number of 
 
 A simulation of the ADC testbench can be seen below. In this simulation the averaging is set to 2^1 = 2 which can be seen by counting the number of _valid_data_ pulses between two _valid_values_ pulses. Here it is 16 which is two times the number of channels.
 <p align="center">
-<a href="https://raw.githubusercontent.com/hampussandberg/Serial-Monitor-Project/master/Documentation/revision-2/images/fpga/adc_tb_simulation.png"><img src="https://raw.githubusercontent.com/hampussandberg/Serial-Monitor-Project/master/Documentation/revision-2/images/fpga/adc_tb_simulation.png" alt="ADC Testbench"/></a>
+<a href="https://raw.githubusercontent.com/hampussandberg/Serial-Monitor-Project/master/Documentation/version-2/images/fpga/adc_tb_simulation.png"><img src="https://raw.githubusercontent.com/hampussandberg/Serial-Monitor-Project/master/Documentation/version-2/images/fpga/adc_tb_simulation.png" alt="ADC Testbench"/></a>
 <br/>
 <em>ADC Testbench</em>
 </p>
