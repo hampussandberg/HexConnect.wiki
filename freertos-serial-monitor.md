@@ -81,7 +81,7 @@ The first thing that happens in these tasks is that they create all FreeRTOS ele
 **Input buffer:**  
 When one byte of data is received from the outside world this is saved into one of two buffers. The reason for having two buffers is that when one is used for writing the other can be used for reading and by reading I mean reading and saving to SPI FLASH. Once the data is there it can be read by other task whenever they feel like it.
 <p align="center">
-  <img src="https://github.com/hampussandberg/Serial-Monitor-Project/raw/master/Documentation/images/software/uart-input-buffer.png" alt="UART Input Buffer"/>
+  <img src="https://github.com/hampussandberg/Serial-Monitor-Project/raw/master/Documentation/version-1/images/software/uart-input-buffer.png" alt="UART Input Buffer"/>
 <br/>
 <em>UART Input Buffer</em>
 
