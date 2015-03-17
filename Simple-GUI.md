@@ -8,7 +8,7 @@ The basic principle behind **Simple GUI** is that each element has an unique ID 
 
 ### Object (GUIObject)
 <p align="center">
-  <img src="https://raw.githubusercontent.com/hampussandberg/Serial-Monitor-Project/master/Documentation/images/software/GUIObject.png" alt="GUIObject"/>
+  <img src="https://raw.githubusercontent.com/hampussandberg/Serial-Monitor-Project/master/Documentation/version-1/images/software/GUIObject.png" alt="GUIObject"/>
 </p>
 
 The **GUIObject** is declared as a struct seen below. This is the basic building block of Simple GUI which all other elements have an instance of. It's here the ID is located as well as basic position and size of the object. There's also a layer parameter that controls which layer the object is part of.  
@@ -41,7 +41,7 @@ The **GUIObject** is declared as a struct seen below. This is the basic building
 
 ### Button (GUIButton)
 <p align="center">
-  <img src="https://raw.githubusercontent.com/hampussandberg/Serial-Monitor-Project/master/Documentation/images/software/GUIButton.png" alt="GUIButton"/>
+  <img src="https://raw.githubusercontent.com/hampussandberg/Serial-Monitor-Project/master/Documentation/version-1/images/software/GUIButton.png" alt="GUIButton"/>
 </p>
 
 A **GUIButton** is a button that can be pressed by the user and result in an action. Each button can have a callback function that will be called whenever a touch event on that button has happened.  
@@ -80,7 +80,7 @@ Each button can have up to two rows of text. No control is done to make sure the
 
 ### Text box (GUITextBox)
 <p align="center">
-  <img src="https://raw.githubusercontent.com/hampussandberg/Serial-Monitor-Project/master/Documentation/images/software/GUITextBox.png" alt="GUITextBox"/>
+  <img src="https://raw.githubusercontent.com/hampussandberg/Serial-Monitor-Project/master/Documentation/version-1/images/software/GUITextBox.png" alt="GUITextBox"/>
 </p>
 
 A **GUITextBox** is a box where a lot of or just a bit of text can be displayed. It can either be set as a static text box by setting the _staticText_ variable during initialization or as a dynamic box by not setting that variable.  
@@ -115,7 +115,7 @@ Both the color of the text and the background can be set. There is no transparen
 
 ### Container (GUIContainer)
 <p align="center">
-  <img src="https://raw.githubusercontent.com/hampussandberg/Serial-Monitor-Project/master/Documentation/images/software/GUIContainer.png" alt="GUIContainer"/>
+  <img src="https://raw.githubusercontent.com/hampussandberg/Serial-Monitor-Project/master/Documentation/version-1/images/software/GUIContainer.png" alt="GUIContainer"/>
 </p>
 
 A **GUIContainer** is a container that can hold other GUI elements, including other containers. This is to make it easier to display or hide many element with a single function call.  
