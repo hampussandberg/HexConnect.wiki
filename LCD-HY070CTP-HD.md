@@ -9,11 +9,11 @@ Ordered on 2014-09-27, received on 2014-10-15 -> 18 days
 
 ## Images
 <p align="center">
-  <img src="https://github.com/hampussandberg/Serial-Monitor-Project/raw/master/Documentation/images/hardware/lcd/HY070CTP-HD-front.jpg" alt="HY070CTP-HD Front"/>
+  <img src="https://github.com/hampussandberg/Serial-Monitor-Project/raw/master/Documentation/version-1/images/hardware/lcd/HY070CTP-HD-front.jpg" alt="HY070CTP-HD Front"/>
 <br/>
 <em>HY070CTP-HD Front</em>
 
 <p align="center">
-  <img src="https://github.com/hampussandberg/Serial-Monitor-Project/raw/master/Documentation/images/hardware/lcd/HY070CTP-HD-back.jpg" alt="HY070CTP-HD Back"/>
+  <img src="https://github.com/hampussandberg/Serial-Monitor-Project/raw/master/Documentation/version-1/images/hardware/lcd/HY070CTP-HD-back.jpg" alt="HY070CTP-HD Back"/>
 <br/>
 <em>HY070CTP-HD Back</em>
