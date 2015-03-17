@@ -3,6 +3,4 @@
 
 
 ### Version 1
-The GUI Mockup can be found [here](https://github.com/hampussandberg/Serial-Monitor-Project/raw/master/Documentation/GUI%20Mockup.pdf)
-
-![GUI Mockup](https://github.com/hampussandberg/Serial-Monitor-Project/raw/master/Documentation/images/software/gui-mockup.png)
+The GUI Mockup for version 1 can be found [here](https://github.com/hampussandberg/Serial-Monitor-Project/raw/master/Documentation/GUI%20Mockup.pdf)
