@@ -2,7 +2,7 @@
 The different modules have an ID pin that is used to identify what type of module it is. This is done in an analog way where each module is assigned a voltage range for the ID pin. On each module there is a voltage divider that divides the V_LOGIC supply to whatever voltage that module is assigned to. This is then read by the data processor board with an A/D-converter.
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/hampussandberg/Serial-Monitor-Project/master/Documentation/revision-2/images/module-id-resistor-divider.png" alt="Resistor divider for module IDs"/>
+  <img src="https://raw.githubusercontent.com/hampussandberg/Serial-Monitor-Project/master/Documentation/version-2/images/module-id-resistor-divider.png" alt="Resistor divider for module IDs"/>
 <br/>
 <em>Resistor divider for module IDs</em>
 </p>
