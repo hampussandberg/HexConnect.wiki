@@ -24,7 +24,7 @@
 [LCD ER-TFTM070-5](https://github.com/hampussandberg/Serial-Monitor-Project/wiki/LCD-ER_TFTM070_5)  
 [LCD HY070CTP-HD](https://github.com/hampussandberg/Serial-Monitor-Project/wiki/LCD-HY070CTP-HD)  
 
-**Revision 2:**  
+**Version 2:**  
 [Revision 2 Mockup](https://github.com/hampussandberg/Serial-Monitor-Project/wiki/Revision-2-Mockup)  
 [Module IDs](https://github.com/hampussandberg/Serial-Monitor-Project/wiki/Module-IDs)  
 _FPGA:_  
@@ -41,7 +41,7 @@ _Modules:_
 [RS-232 Module](https://github.com/hampussandberg/Serial-Monitor-Project/wiki/RS-232-Module)  
 
 
-**Revision 1:**  
+**Version 1:**  
 [Requirement Specification](https://github.com/hampussandberg/Serial-Monitor-Project/wiki/Rev-1-Requirement-Specification)  
 [Hardware Design](https://github.com/hampussandberg/Serial-Monitor-Project/wiki/Hardware-Design)  
 [Hardware Rev 1 Fixes](https://github.com/hampussandberg/Serial-Monitor-Project/wiki/Hardware-Rev1-Fixes)  
