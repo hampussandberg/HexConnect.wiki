@@ -179,7 +179,7 @@ Each layer has it's own space in the memory and can be written to without affect
   <img src="https://raw.githubusercontent.com/hampussandberg/Serial-Monitor-Project/master/Documentation/version-2/images/simple-gui/simple-gui-layer-management-memory-and-blending.png" alt="Memory and blending"/>
 </p>
 
-A program testing the layer capabilities can be seen below. Here there are 3 active layers shown on the screen. Layer 1 contains the green square at the bottom and a black background. Layer 2 contains the red square and layer 3 has the semi-transparent blue square and the small green square.
+A program testing the layer capabilities can be seen below. Here there are 3 active layers shown on the screen. Layer 1 contains the tall green square and a black background. Layer 2 contains the red square and layer 3 has the semi-transparent blue square and the small green square.
 
 <p align="center">
   <img src="https://raw.githubusercontent.com/hampussandberg/Serial-Monitor-Project/master/Documentation/version-2/images/simple-gui/simple-gui-layer-test.jpg" alt="Test program for layer management"/>
