@@ -1,10 +1,12 @@
 ## Index
-**[Introduction](#introduction)**
+**[Introduction](#introduction)**  
+
 **[Elements](#elements)**
 - [Object (GUIObject)](#object-guiobject)
 - [Button (GUIButton)](#button-guibutton)
 - [Text box (GUITextBox)](#text-box-guitextbox)
-- [Container (GUIContainer)](#container-guicontainer)
+- [Container (GUIContainer)](#container-guicontainer)  
+
 **[Layer management](#layer-management)**
 - [Hardware](#hardware)
 - [Memory and blending](#memory-and-blending)
