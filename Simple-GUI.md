@@ -1,3 +1,9 @@
+## Index
+**[Introduction](#introduction)**
+- [MCU](#mcu)
+
+***
+
 ## Introduction
 As the Serial Monitor will have a lot of graphical elements displayed on the screen I created a GUI library to manage all these elements.  
 **FILES:** [Source](https://github.com/hampussandberg/Serial-Monitor-Project/blob/master/Software/freertos-serial-monitor/src/drivers/simple_gui.c), [Header](https://github.com/hampussandberg/Serial-Monitor-Project/blob/master/Software/freertos-serial-monitor/include/drivers/simple_gui.h), [Config](https://github.com/hampussandberg/Serial-Monitor-Project/blob/master/Software/freertos-serial-monitor/include/simple_gui_config.h)  
