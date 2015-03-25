@@ -96,7 +96,7 @@ Each button can have up to two rows of text. No control is done to make sure the
 
 ### Text box (GUITextBox)
 <p align="center">
-  <img src="https://raw.githubusercontent.com/hampussandberg/Serial-Monitor-Project/master/Documentation/version-2/images/simple-gui/simple-gui-guitextbox.png" alt="GUITextBox"/>
+  <img src="https://raw.githubusercontent.com/hampussandberg/Serial-Monitor-Project/master/Documentation/version-2/images/simple-gui/simple-gui-guitextBox.png" alt="GUITextBox"/>
 </p>
 
 A **GUITextBox** is a box where a lot of or just a bit of text can be displayed. It can either be set as a static text box by setting the _staticText_ variable during initialization or as a dynamic box by not setting that variable.  
