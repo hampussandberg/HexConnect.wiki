@@ -24,7 +24,7 @@ The basic principle behind **Simple GUI** is that each element has an unique ID 
 
 ### Object (GUIObject)
 <p align="center">
-  <img src="https://raw.githubusercontent.com/hampussandberg/Serial-Monitor-Project/master/Documentation/version-1/images/software/GUIObject.png" alt="GUIObject"/>
+  <img src="https://raw.githubusercontent.com/hampussandberg/Serial-Monitor-Project/master/Documentation/version-2/images/simple-gui/simple-gui-guiobject.png" alt="GUIObject"/>
 </p>
 
 The **GUIObject** is declared as a struct seen below. This is the basic building block of Simple GUI which all other elements have an instance of. It's here the ID is located as well as basic position and size of the object. There's also a layer parameter that controls which layer the object is part of.  
@@ -57,7 +57,7 @@ The **GUIObject** is declared as a struct seen below. This is the basic building
 
 ### Button (GUIButton)
 <p align="center">
-  <img src="https://raw.githubusercontent.com/hampussandberg/Serial-Monitor-Project/master/Documentation/version-1/images/software/GUIButton.png" alt="GUIButton"/>
+  <img src="https://raw.githubusercontent.com/hampussandberg/Serial-Monitor-Project/master/Documentation/version-2/images/simple-gui/simple-gui-guibutton.png" alt="GUIButton"/>
 </p>
 
 A **GUIButton** is a button that can be pressed by the user and result in an action. Each button can have a callback function that will be called whenever a touch event on that button has happened.  
@@ -96,7 +96,7 @@ Each button can have up to two rows of text. No control is done to make sure the
 
 ### Text box (GUITextBox)
 <p align="center">
-  <img src="https://raw.githubusercontent.com/hampussandberg/Serial-Monitor-Project/master/Documentation/version-1/images/software/GUITextBox.png" alt="GUITextBox"/>
+  <img src="https://raw.githubusercontent.com/hampussandberg/Serial-Monitor-Project/master/Documentation/version-2/images/simple-gui/simple-gui-guitextbox.png" alt="GUITextBox"/>
 </p>
 
 A **GUITextBox** is a box where a lot of or just a bit of text can be displayed. It can either be set as a static text box by setting the _staticText_ variable during initialization or as a dynamic box by not setting that variable.  
@@ -131,7 +131,7 @@ Both the color of the text and the background can be set. There is no transparen
 
 ### Container (GUIContainer)
 <p align="center">
-  <img src="https://raw.githubusercontent.com/hampussandberg/Serial-Monitor-Project/master/Documentation/version-1/images/software/GUIContainer.png" alt="GUIContainer"/>
+  <img src="https://raw.githubusercontent.com/hampussandberg/Serial-Monitor-Project/master/Documentation/version-2/images/simple-gui/simple-gui-guicontainer.png" alt="GUIContainer"/>
 </p>
 
 A **GUIContainer** is a container that can hold other GUI elements, including other containers. This is to make it easier to display or hide many element with a single function call.  
@@ -166,7 +166,9 @@ A container can have different pages where each page can have different or the s
 ### Hardware
 With the move to the STM32F429 processor I decided to rethink the layer management which was non-existent in the previous version. The LTDC-controller in the STM32F429 has hardware support for two layers that can be switched between however you want but I wanted something more flexible with more layers and blending. Fortunately there is another great hardware in the STM32F429 called Chrom‑ART Accelerator or DMA2D. This is a 2-dimensional DMA unit which can blend pixels together and convert between different color formats and it is really simple to use. ST provides a couple of examples on how to use the DMA2D which can be found when downloading the standard libraries.  
 
-**TODO: image of the SDRAM - MCU - LCD setup**
+<p align="center">
+  <img src="https://raw.githubusercontent.com/hampussandberg/Serial-Monitor-Project/master/Documentation/version-2/images/simple-gui/simple-gui-layer-management-hardware.png" alt="Layer Management Hardware"/>
+</p>
 
 There are some things that are needed to make this layer management work. First is a place to store the data for the different layers. This is preferably done using the SDRAM-controller connected to a SDRAM at a decent size. The [STM32F429 Discovery Board](http://www.st.com/web/catalog/tools/FM116/SC959/SS1532/PF259090) that I'm using has 64 Mbits of SDRAM which is plenty. The memory is also used by the LTDC-controller as a buffer for the screen which means that to display something on the screen all you have to do is write data at the correct place in the SDRAM.  
 
