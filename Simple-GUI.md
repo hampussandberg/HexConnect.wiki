@@ -144,3 +144,8 @@ A container can have different pages where each page can have different or the s
 		/* Pointer to a callback function called when a touch event has happened */
 		void (*touchCallback)(GUITouchEvent, uint16_t, uint16_t);
 	};
+
+## Layer management
+With the move to the STM32F429 processor I decided to rethink the layer management which was non-existent in the previous version. The LTDC-controller in the STM32F429 has hardware support for two layers that can be switched between however you want but I wanted something more flexible with more layers and blending. Fortunately there is another great hardware in the STM32F429 called Chrom‑ART Accelerator or DMA2D. This is a 2-dimensional DMA unit which can blend pixels together and convert between different color formats and it is really simple to use. ST provides a couple of examples on how to use the DMA2D which can be found when downloading the standard libraries.  
+
+There are some things that are needed to make this layer management work. First is a place to store the data for the different layers. This is preferably done using the SDRAM-controller connected to a SDRAM at a decent size. The [STM32F429 Discovery Board](http://www.st.com/web/catalog/tools/FM116/SC959/SS1532/PF259090) that I'm using has 64 Mbits of SDRAM which is plenty. The memory is also used by the LTDC-controller as a buffer for the screen which means that to display something on the screen all you have to do is write data at the correct place in the SDRAM.
