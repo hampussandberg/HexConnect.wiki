@@ -179,6 +179,12 @@ Each layer has it's own space in the memory and can be written to without affect
   <img src="https://raw.githubusercontent.com/hampussandberg/Serial-Monitor-Project/master/Documentation/version-2/images/simple-gui/simple-gui-layer-management-memory-and-blending.png" alt="Memory and blending"/>
 </p>
 
+A program testing the layer capabilities can be seen below. Here there are 3 active layers shown on the screen. Layer 1 contains the green square at the bottom and a black background. Layer 2 contains the red square and layer 3 has the semi-transparent blue square and the small green square.
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/hampussandberg/Serial-Monitor-Project/master/Documentation/version-2/images/simple-gui/simple-gui-layer-test.jpg" alt="Test program for layer management"/>
+</p>
+
 ### Dirty zones
 One problem we have now is that if something is changed on a layer we need to do this copy and blending for the whole screen and with all layers. A better way of dealing with this is what I call "dirty zones". Whenever Simple GUI updates an object, let's say a button is pressed and the color should change, it will check what parts of the screen are contaminated, i.e. dirty. The screen is divided into a coarse grid (size can be adjusted depending on the application) where each square is a zone. When an object is updated a function checks which zones the object is part of and mark them as dirty. At a later point when it's time to refresh the screen we only need to check which zones are dirty and then to the copy and blending for those smaller squared zones. This improved the speed quite a lot even on the 320x240 screen used on the STM32F420 Discovery Board, which implies that on the HexMon serial monitor with it's 800x480 screen there should be a significant improvement as well.
 
