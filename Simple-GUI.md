@@ -202,3 +202,11 @@ Below is a photo showing the dirty zone redrawing in action (this is usually not
 ***
 
 ## Fonts and anti-aliasing
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/hampussandberg/Serial-Monitor-Project/master/Documentation/version-2/images/simple-gui/simple-gui-font-large.jpg" alt="GUI Font Large"/>
+</p>
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/hampussandberg/Serial-Monitor-Project/master/Documentation/version-2/images/simple-gui/simple-gui-font-small.jpg" alt="GUI Font small"/>
+</p>
