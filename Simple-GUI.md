@@ -12,7 +12,7 @@
 - [Memory and blending](#memory-and-blending)
 - [Dirty zones](#dirty-zones)
 
-**[Fonts and anti-aliasing](#layer-management)**
+**[Fonts and anti-aliasing](#fonts-and-anti-aliasing)**
 
 ***
 
@@ -163,6 +163,8 @@ A container can have different pages where each page can have different or the s
 		void (*touchCallback)(GUITouchEvent, uint16_t, uint16_t);
 	};
 
+***
+
 ## Layer management
 
 ### Hardware
@@ -196,5 +198,7 @@ Below is a photo showing the dirty zone redrawing in action (this is usually not
 <p align="center">
   <img src="https://raw.githubusercontent.com/hampussandberg/Serial-Monitor-Project/master/Documentation/version-2/images/simple-gui/simple-gui-dirty-zone-test.jpg" alt="Dirty zone test"/>
 </p>
+
+***
 
 ## Fonts and anti-aliasing
