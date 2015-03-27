@@ -12,6 +12,8 @@
 - [Memory and blending](#memory-and-blending)
 - [Dirty zones](#dirty-zones)
 
+**[Fonts and anti-aliasing](#layer-management)**
+
 ***
 
 ## Introduction
@@ -194,3 +196,5 @@ Below is a photo showing the dirty zone redrawing in action (this is usually not
 <p align="center">
   <img src="https://raw.githubusercontent.com/hampussandberg/Serial-Monitor-Project/master/Documentation/version-2/images/simple-gui/simple-gui-dirty-zone-test.jpg" alt="Dirty zone test"/>
 </p>
+
+## Fonts and anti-aliasing
