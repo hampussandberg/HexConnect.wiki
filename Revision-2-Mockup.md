@@ -4,20 +4,20 @@ I've started working on some mockups for the next revision of the Serial Monitor
 - Have a more general channel where the user can choose to have two inputs, two outputs or one of each
 - Modular design with three major building blocks, **Connector Block**, **Input processing Block**, **UI Block**
 
-## Final Solution
-This is the final solution I've come up with for the second revision of the Serial Monitor. The other solutions below are left for reference purpose.  
+## Final version
+This is the solution I've come up with for the second revision of the Serial Monitor. The other solutions below are left for reference purpose.  
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/hampussandberg/Serial-Monitor-Project/master/Documentation/version-2/images/mockup-final-solution.png" alt="Final solution"/>
+  <img src="https://raw.githubusercontent.com/hampussandberg/Serial-Monitor-Project/master/Documentation/version-2/images/mockup-final-solution.png" alt="Final version"/>
 <br/>
-<em>Final solution</em>
+<em>Final version</em>
 
-## Solutions left for reference
+## Mockups left for reference
 ### FPGA Solution 1
 <p align="center">
-  <img src="https://raw.githubusercontent.com/hampussandberg/Serial-Monitor-Project/master/Documentation/version-2/images/mockup-fpga-solution-1.jpg" alt="FPGA Solution 1"/>
+  <img src="https://raw.githubusercontent.com/hampussandberg/Serial-Monitor-Project/master/Documentation/version-2/images/mockup-fpga-solution-1.jpg" alt="FPGA Mockup 1"/>
 <br/>
-<em>FPGA Solution 1</em>
+<em>FPGA Mockup 1</em>
 
 **Positive**
 - Any resolution on the display can be controlled, only have to change FPGA config
@@ -40,9 +40,9 @@ This is the final solution I've come up with for the second revision of the Seri
 
 ### FPGA Solution 2
 <p align="center">
-  <img src="https://raw.githubusercontent.com/hampussandberg/Serial-Monitor-Project/master/Documentation/version-2/images/mockup-fpga-solution-2.jpg" alt="FPGA Solution 2"/>
+  <img src="https://raw.githubusercontent.com/hampussandberg/Serial-Monitor-Project/master/Documentation/version-2/images/mockup-fpga-solution-2.jpg" alt="FPGA Mockup 2"/>
 <br/>
-<em>FPGA Solution 2</em>
+<em>FPGA Mockup 2</em>
 
 **Positive**
 - Easier to implement the GUI on a MCU
@@ -62,9 +62,9 @@ This is the final solution I've come up with for the second revision of the Seri
 
 ### MCU Only Solution
 <p align="center">
-  <img src="https://raw.githubusercontent.com/hampussandberg/Serial-Monitor-Project/master/Documentation/version-2/images/mockup-mcu-solution.jpg" alt="MCU Only Solution"/>
+  <img src="https://raw.githubusercontent.com/hampussandberg/Serial-Monitor-Project/master/Documentation/version-2/images/mockup-mcu-solution.jpg" alt="MCU Only Mockup"/>
 <br/>
-<em>MCU Only Solution</em>
+<em>MCU Only Mockup</em>
 
 **Positive**
 - Fewer components -> Cheaper?
