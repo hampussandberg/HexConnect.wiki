@@ -47,4 +47,5 @@ typedef struct
 } GUIObject;
 ```
 
-## Example Init
+### Example Init
+None, as GUIObject are not very useful on it's own. This is just a basic building block for all the other GUI elements.
