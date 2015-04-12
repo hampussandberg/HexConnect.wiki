@@ -8,7 +8,9 @@
 [--Link to files--](https://github.com/hampussandberg/Serial-Monitor-Project/tree/master/Software)  
 [freertos-serial-monitor](https://github.com/hampussandberg/Serial-Monitor-Project/wiki/freertos-serial-monitor)  
 [freertos-serial-monitor lcd test](https://github.com/hampussandberg/Serial-Monitor-Project/wiki/freertos-serial-monitor-lcd-test)  
-[Simple GUI](https://github.com/hampussandberg/Serial-Monitor-Project/wiki/Simple-GUI)  
+
+**[Simple GUI:](https://github.com/hampussandberg/Serial-Monitor-Project/wiki/Simple-GUI)**
+[GUIObject](https://github.com/hampussandberg/Serial-Monitor-Project/wiki/GUIObject)  
 
 **Tasks:**  
 [LCD Task Message](https://github.com/hampussandberg/Serial-Monitor-Project/wiki/LCD-Task-Message)
