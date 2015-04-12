@@ -34,31 +34,39 @@ The basic principle behind **Simple GUI** is that each element has an unique ID 
 
 The **GUIObject** is declared as a struct seen below. This is the basic building block of Simple GUI which all other elements have an instance of. It's here the ID is located as well as basic position and size of the object. There's also a layer parameter that controls which layer the object is part of.  
 
-	typedef struct
-	{
-		/* Unique ID set in simple_gui_config.h for each GUI object */
-		uint32_t id;
+```c
+/*
+ * @name	GUIObject
+ * @brief	-	The basic object i Simple GUI. All other elements have a GUIObject in them.
+ * 			-	The GUIObject manages the position and size of the object and it's border.
+ */
+typedef struct
+{
+	/* Unique ID set in simple_gui_config.h for each GUI object */
+	uint32_t id;
 
-		/* Position and size */
-		uint16_t xPos;
-		uint16_t yPos;
-		uint16_t width;
-		uint16_t height;
+	/* Position and size */
+	uint16_t xPos;
+	uint16_t yPos;
+	uint16_t width;
+	uint16_t height;
 
-		/* Layer where the object is */
-		GUILayer layer;
+	/* Layer where the object is */
+	GUILayer layer;
 
-		/* The display state of the object */
-		GUIDisplayState displayState;
+	/* The display state of the object */
+	GUIDisplayState displayState;
 
-		/* Border */
-		GUIBorder border;
-		uint32_t borderThickness;
-		uint16_t borderColor;
+	/* Border */
+	GUIBorder border;
+	uint32_t borderThickness;
+	guiColor borderColor;
 
-		/* Which page in the container the object should be on */
-		GUIContainerPage containerPage;
-	} GUIObject;
+	/* Which page in the container the object should be on */
+	GUIContainerPage containerPage;
+} GUIObject;
+```
+
 
 ### Button (GUIButton)
 <p align="center">
@@ -67,43 +75,78 @@ The **GUIObject** is declared as a struct seen below. This is the basic building
 
 A **GUIButton** is a button that can be pressed by the user and result in an action. Each button can have a callback function that will be called whenever a touch event on that button has happened.  
 
-In order for the user to see if the button is pressed or not one can set the different colors for enabled, disabled and pressed. The difference between enabled and disabled is basically that you can have two different colors depending on the GUIButtonState the button is in. This is useful if for example you want the button to have different colors if something is on or off.  
+```c
+/*
+ * @name	GUIButton
+ * @brief	- 	A button with a callback function which are called when running the function
+ * 				GUI_CheckAllActiveButtonsForTouchEventAt() with appropriate arguments.
+ * 			- 	A button can have either one or two rows of text. No check is done to make
+ * 				sure the text will fit inside the button so the user has to make sure the
+ * 				button is big enough.
+ * 			- 	The maximum length of the text is determined by the text variable you send when
+ * 				calling the GUI_AddButton function. You have to make sure you don't send any bigger
+ * 				text than this using the GUI_SetButtonTextForRow function as that will probably
+ * 				corrupt data! Think of it as static from when compiling.
+ */
+typedef struct
+{
+	/* Basic information about the object */
+	GUIObject object;
 
-Each button can have up to two rows of text. No control is done to make sure the text rows will fit inside the button so care must be taken so that this does not happen.
+	/* Colors */
+	guiColor state1TextColor;
+	guiColor state1BackgroundColor;
+	guiColor state2TextColor;
+	guiColor state2BackgroundColor;
+	guiColor pressedTextColor;
+	guiColor pressedBackgroundColor;
 
-	typedef struct
-	{
-		/* Basic information about the object */
-		GUIObject object;
+	/* The state of the button */
+	GUIButtonState buttonState;
+	GUIButtonState lastButtonState;
 
-		/* Colors */
-		uint16_t enabledTextColor;
-		uint16_t enabledBackgroundColor;
-		uint16_t disabledTextColor;
-		uint16_t disabledBackgroundColor;
-		uint16_t pressedTextColor;
-		uint16_t pressedBackgroundColor;
+	/* Pointer to a callback function called when a touch event has happened */
+	void (*touchCallback)(GUITouchEvent, uint32_t);
 
-		/* The state which the button is in */
-		GUIButtonState state;
+	/* Text - Two rows of text can be displayed and it must have at least one row */
+	char* text[2];
+	FONT* font;
 
-		/* Pointer to a callback function called when a touch event has happened */
-		void (*touchCallback)(GUITouchEvent, uint32_t);
-
-		/* Text - Two rows of text can be displayed and it must have at least one row */
-		uint8_t* text[2];
-		LCDFontEnlarge textSize[2];
-
-		uint32_t numOfChar[2];		/* These three are calculated automatically in GUI_AddButton */
-		uint32_t textWidth[2];		/* --------------------------------------------------------- */
-		uint32_t textHeight[2];		/* --------------------------------------------------------- */
-	} GUIButton;
+	uint32_t numOfChar[2];		/* These three are calculated automatically */
+	uint32_t textWidth[2];		/* ---------------------------------------- */
+	uint32_t textHeight[2];		/* ---------------------------------------- */
+} GUIButton;
+```
 
 ### Label (GUILabel)
 
 A **GUILabel** is a rectangle which can display two rows of text with different color for each row. Texts, colors, fonts in labels can be changed.
 
-**TODO:** Code snippet of the struct
+```c
+/*
+ * @name	GUILabel
+ * @brief	- 	A rectangle which can display two rows of text with different color
+ * 				for each row.
+ * 			-	Texts, colors, fonts in labels can be changed
+ */
+typedef struct
+{
+	/* Basic information about the object */
+	GUIObject object;
+
+	/* Colors */
+	guiColor backgroundColor;
+	guiColor textColor[2];
+
+	/* Text - Two rows of text can be displayed and it must have at least one row */
+	char* text[2];
+	FONT* font;
+
+	uint32_t numOfChar[2];		/* These three are calculated automatically */
+	uint32_t textWidth[2];		/* ---------------------------------------- */
+	uint32_t textHeight[2];		/* ---------------------------------------- */
+} GUILabel;
+```
 
 
 ### Container (GUIContainer)
