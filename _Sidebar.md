@@ -9,8 +9,16 @@
 [freertos-serial-monitor](https://github.com/hampussandberg/Serial-Monitor-Project/wiki/freertos-serial-monitor)  
 [freertos-serial-monitor lcd test](https://github.com/hampussandberg/Serial-Monitor-Project/wiki/freertos-serial-monitor-lcd-test)  
 
-**[Simple GUI:](https://github.com/hampussandberg/Serial-Monitor-Project/wiki/Simple-GUI)**
+**Simple GUI:**  
+[General](https://github.com/hampussandberg/Serial-Monitor-Project/wiki/Simple-GUI)  
 [GUIObject](https://github.com/hampussandberg/Serial-Monitor-Project/wiki/GUIObject)  
+[GUIButton](https://github.com/hampussandberg/Serial-Monitor-Project/wiki/GUIButton)  
+[GUILabel](https://github.com/hampussandberg/Serial-Monitor-Project/wiki/GUILabel)  
+[GUIStaticTextBox](https://github.com/hampussandberg/Serial-Monitor-Project/wiki/GUIStaticTextBox)  
+[GUIAlertBox](https://github.com/hampussandberg/Serial-Monitor-Project/wiki/GUIAlertBox)  
+[GUIButtonGridBox](https://github.com/hampussandberg/Serial-Monitor-Project/wiki/GUIButtonGridBox)  
+[GUIButtonList](https://github.com/hampussandberg/Serial-Monitor-Project/wiki/GUIButtonList)  
+[GUIInfoBox](https://github.com/hampussandberg/Serial-Monitor-Project/wiki/GUIInfoBox)  
 
 **Tasks:**  
 [LCD Task Message](https://github.com/hampussandberg/Serial-Monitor-Project/wiki/LCD-Task-Message)
