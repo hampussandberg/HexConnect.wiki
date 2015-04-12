@@ -52,9 +52,10 @@ typedef struct
 	char* text[2];
 	FONT* font;
 
-	uint32_t numOfChar[2];		/* These three are calculated automatically */
-	uint32_t textWidth[2];		/* ---------------------------------------- */
-	uint32_t textHeight[2];		/* ---------------------------------------- */
+	/* Internal stuff - Do not touch! */
+	uint32_t numOfChar[2];
+	uint32_t textWidth[2];
+	uint32_t textHeight[2];
 } GUIButton;
 ```
 
