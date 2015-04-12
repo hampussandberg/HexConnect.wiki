@@ -37,8 +37,10 @@ The **GUIObject** is declared as a struct seen below. This is the basic building
 ```c
 /*
  * @name	GUIObject
- * @brief	-	The basic object i Simple GUI. All other elements have a GUIObject in them.
- * 			-	The GUIObject manages the position and size of the object and it's border.
+ * @brief	-	The basic object i Simple GUI. All other elements have a
+ * 				GUIObject in them.
+ * 			-	The GUIObject manages the position and size of the object
+ * 				and it's border.
  */
 typedef struct
 {
@@ -78,15 +80,18 @@ A **GUIButton** is a button that can be pressed by the user and result in an act
 ```c
 /*
  * @name	GUIButton
- * @brief	- 	A button with a callback function which are called when running the function
- * 				GUI_CheckAllActiveButtonsForTouchEventAt() with appropriate arguments.
- * 			- 	A button can have either one or two rows of text. No check is done to make
- * 				sure the text will fit inside the button so the user has to make sure the
- * 				button is big enough.
- * 			- 	The maximum length of the text is determined by the text variable you send when
- * 				calling the GUI_AddButton function. You have to make sure you don't send any bigger
- * 				text than this using the GUI_SetButtonTextForRow function as that will probably
- * 				corrupt data! Think of it as static from when compiling.
+ * @brief	- 	A button with a callback function which are called when running
+ * 				the function GUI_CheckAllActiveButtonsForTouchEventAt() with
+ * 				appropriate arguments.
+ * 			- 	A button can have either one or two rows of text. No check is
+ * 				done to make sure the text will fit inside the button so the
+ * 				user has to make sure the button is big enough.
+ * 			- 	The maximum length of the text is determined by the text
+ * 				variable you send when calling the GUI_AddButton function. You
+ * 				have to make sure you don't send any bigger text than this
+ * 				using the GUI_SetButtonTextForRow function as that will
+ * 				probably corrupt data! Think of it as static from when
+ * 				compiling.
  */
 typedef struct
 {
@@ -108,7 +113,7 @@ typedef struct
 	/* Pointer to a callback function called when a touch event has happened */
 	void (*touchCallback)(GUITouchEvent, uint32_t);
 
-	/* Text - Two rows of text can be displayed and it must have at least one row */
+	/* Two rows of text can be displayed and it must have at least one row */
 	char* text[2];
 	FONT* font;
 
@@ -125,8 +130,8 @@ A **GUILabel** is a rectangle which can display two rows of text with different 
 ```c
 /*
  * @name	GUILabel
- * @brief	- 	A rectangle which can display two rows of text with different color
- * 				for each row.
+ * @brief	- 	A rectangle which can display two rows of text with different
+ * 				color for each row.
  * 			-	Texts, colors, fonts in labels can be changed
  */
 typedef struct
@@ -138,7 +143,7 @@ typedef struct
 	guiColor backgroundColor;
 	guiColor textColor[2];
 
-	/* Text - Two rows of text can be displayed and it must have at least one row */
+	/* Two rows of text can be displayed and it must have at least one row */
 	char* text[2];
 	FONT* font;
 
