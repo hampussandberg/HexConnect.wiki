@@ -99,39 +99,11 @@ Each button can have up to two rows of text. No control is done to make sure the
 		uint32_t textHeight[2];		/* --------------------------------------------------------- */
 	} GUIButton;
 
-### Text box (GUITextBox)
-<p align="center">
-  <img src="https://raw.githubusercontent.com/hampussandberg/Serial-Monitor-Project/master/Documentation/version-2/images/simple-gui/simple-gui-guitextBox.png" alt="GUITextBox"/>
-</p>
+### Label (GUILabel)
 
-A **GUITextBox** is a box where a lot of or just a bit of text can be displayed. It can either be set as a static text box by setting the _staticText_ variable during initialization or as a dynamic box by not setting that variable.  
+A **GUILabel** is a rectangle which can display two rows of text with different color for each row. Texts, colors, fonts in labels can be changed.
 
-Both the color of the text and the background can be set. There is no transparent background so if a text box should be displayed on top of some other gui element (like a container with blue background) the background color has to be set to the same color.  
-
-	typedef struct
-	{
-		/* Basic information about the object */
-		GUIObject object;
-
-		/* Colors */
-		uint16_t textColor;
-		uint16_t backgroundColor;
-
-		/* Text */
-		uint8_t* staticText;
-		LCDFontEnlarge textSize;
-
-		uint32_t staticTextNumOfChar;	/* These three are calculated automatically in GUI_AddTextBox */
-		uint32_t staticTextWidth;		/* --------------------------------------------------------- */
-		uint32_t staticTextHeight;		/* --------------------------------------------------------- */
-
-		/* Position where the next character will be written. Referenced from the objects origin (xPos, yPos) */
-		uint16_t xWritePos;
-		uint16_t yWritePos;
-
-		/* Pointer to a callback function called when a touch event has happened */
-		void (*touchCallback)(GUITouchEvent, uint16_t, uint16_t);
-	} GUITextBox;
+**TODO:** Code snippet of the struct
 
 
 ### Container (GUIContainer)
