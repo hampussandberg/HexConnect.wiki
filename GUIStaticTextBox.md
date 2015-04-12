@@ -5,10 +5,6 @@
 
 ***
 ### Info
-<p align="center">
-  <img src="https://raw.githubusercontent.com/hampussandberg/Serial-Monitor-Project/master/Documentation/version-2/images/simple-gui/simple-gui-guibutton.png" alt="GUIButton"/>
-</p>
-
 **TODO**
 
 ### Struct
