@@ -38,6 +38,7 @@
 **Version 2:**  
 [Revision 2 Mockup](https://github.com/hampussandberg/Serial-Monitor-Project/wiki/Revision-2-Mockup)  
 [Module IDs](https://github.com/hampussandberg/Serial-Monitor-Project/wiki/Module-IDs)  
+[UI Processor Board](https://github.com/hampussandberg/Serial-Monitor-Project/wiki/UI-Processor-Board)  
 _FPGA:_  
 [FPGA Main Blocks](https://github.com/hampussandberg/Serial-Monitor-Project/wiki/FPGA-Main-Blocks)  
 [FPGA UART](https://github.com/hampussandberg/Serial-Monitor-Project/wiki/FPGA-UART)  
