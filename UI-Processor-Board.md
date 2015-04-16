@@ -1,5 +1,7 @@
 ### MCU
 
+### Connections
+
 ### LCD-connector
 
 ### USB-connector
