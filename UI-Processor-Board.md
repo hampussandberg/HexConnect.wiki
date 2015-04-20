@@ -51,7 +51,7 @@ The data header is used to communicate with the data processor board and has two
 
 
 ### Power Header
-The power header provides the power to the board in form a 5V supply. It also has a pin with 3.3V coming from the board so that it can power external devices with 3.3V. VBAT is used to power the RTC when no external power is present on the 5V_IN pin, this makes sure the clock is still running. A POWER_STAT pin is used in conjunction with the connector board to tell which power source is in use. The I2C interface can be used for external communication with for example a "smart" battery pack.
+The power header provides the power to the board in from a 5V supply. It also has a pin with 3.3V coming from the board so that it can power external devices with 3.3V. VBAT is used to power the RTC when no external power is present on the 5V_IN pin, this makes sure the clock is still running. A POWER_STAT pin is used in conjunction with the connector board to tell which power source is in use. The I2C interface can be used for external communication with for example a "smart" battery pack.
 
 1. 5V_IN
 2. GND
@@ -106,7 +106,5 @@ The LCD connects to the board using a 40-pin 0.5mm pitch flat flex cable (FPC/FF
 ### SDRAM Memory
 
 ### FLASH Memory
-
-### Power
 
 ### Mechanical
