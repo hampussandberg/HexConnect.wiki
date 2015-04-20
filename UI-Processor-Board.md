@@ -99,7 +99,7 @@ The LCD connects to the board using a 40-pin 0.5mm pitch flat flex cable (FPC/FF
 - 39. CTP_RST (reset for touchcontroller)
 - 40. CTP_INT (interrupt from touchcontroller)
 
-**Please note that a 40-pin LCD can NOT be plugged into this connector directly as the board does not have a LED driver on it.** To avoid any damage to anyone doing this anyway, pin 1 and 2 of the connector is connected to the same voltage BL_VDD which means that no current will flow trough the LCDs backlight which has VLED- on pin 1 and VLED+ on pin 2. The last four pin as also different from most 40-pin LCD which use these for any resistive touch panel that might be present.  
+**Please note that a 40-pin LCD can NOT be plugged into this connector directly as the board does not have a LED driver on it.** To avoid any damage to anyone doing this anyway, pin 1 and 2 of the connector is connected to the same voltage BL_VDD which means that no current will flow trough the LCDs backlight which has VLED- on pin 1 and VLED+ on pin 2. The last four pin are also different from most 40-pin LCD which use these for any resistive touch panel that might be present.  
 **TODO:** Adapter board with LED driver so that one can connect a 40-pin LCD easily without using the big LCD board?
 
 
