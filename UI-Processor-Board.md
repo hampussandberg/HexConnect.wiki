@@ -67,6 +67,7 @@ The power header provides the power to the board in form a 5V supply. It also ha
 
 ### UART1 Header
 UART1 is available here to be used for debugging, bootloading or to connect some external peripheral. The pinout is:
+
 1. 3.3V
 2. GND
 3. UART1_TX
