@@ -68,7 +68,7 @@ The power header provides the power to the board in form a 5V supply. It also ha
 ### LCD-connector
 The LCD connects to the board using a 40-pin 0.5mm pitch flat flex cable (FPC/FFC) which can be found easily on eBay or any other place. The pinout is:
 
-- 1-2. BL_VDD
+- 1-2. BL_VDD (backlight power supply, can be set to 5V or 3.3V using jumper R18 and R17)
 - 3. GND
 - 4. 3.3V
 - 5-6. R0-R1 (grounded)
