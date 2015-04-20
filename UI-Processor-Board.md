@@ -99,6 +99,8 @@ The LCD connects to the board using a 40-pin 0.5mm pitch flat flex cable (FPC/FF
 - 39. CTP_RST (reset for touchcontroller)
 - 40. CTP_INT (interrupt from touchcontroller)
 
+**Please note that a 40-pin LCD can NOT be plugged into this connector directly as the board does not have a LED driver on it.**
+
 ### USB-connector
 
 ### SDRAM Memory
