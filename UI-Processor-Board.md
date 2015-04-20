@@ -101,10 +101,14 @@ The LCD connects to the board using a 40-pin 0.5mm pitch flat flex cable (FPC/FF
 
 ### USB-connector
 
-### EEPROM
-
 ### SDRAM Memory
+A 64Mbit SDRAM is used as a buffer for the LCD and as a buffer for the graphics. More information on how this is handled can be found on the [Simple GUI page](https://github.com/hampussandberg/Serial-Monitor-Project/wiki/Simple-GUI).  
+**TODO:** Leave some memory for the user to store other things from the external flash for example.
 
-### FLASH Memory
+### Flash Memory
+The board has a 16Mbit flash memory that can be used to store large images that are to be used on the display for example.
+
+### EEPROM
+A 256Kbit EEPROM is available on the board for storing data. This can be used to save settings or other things that need to be retained after the power to the board has been removed.
 
 ### Mechanical
