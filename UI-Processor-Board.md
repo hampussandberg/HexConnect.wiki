@@ -112,3 +112,6 @@ The board has a 16Mbit flash memory that can be used to store large images that 
 A 256Kbit EEPROM is available on the board for storing data. This can be used to save settings or other things that need to be retained after the power to the board has been removed.
 
 ### Mechanical
+The board is 85x45 mm. It has three mounting holes that can be used to secure it to a case or another board.
+
+**TODO:* Mechanical drawing
