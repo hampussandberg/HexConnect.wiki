@@ -1,6 +1,13 @@
 ### MCU
+The MCU is a [STM32F429ZI](http://www.st.com/web/catalog/mmc/FM141/SC1169/SS1577/LN1806/PF255419) which is basically an ARM Cortex-M4 with some convenient graphics peripherals. Some key features are:
+- SDRAM interface
+- Chrom-ART Accelerator (DMA2D) for handling graphics
+- LCD controller
+- A lot of communication interfaces (SPI, I2C, etc)
+- 2MB of flash memory
 
-### Connections
+### Data & Power Connections
+
 
 ### LCD-connector
 
