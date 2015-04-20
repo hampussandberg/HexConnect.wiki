@@ -114,4 +114,4 @@ A 256Kbit EEPROM is available on the board for storing data. This can be used to
 ### Mechanical
 The board is 85x45 mm. It has three mounting holes that can be used to secure it to a case or another board.
 
-**TODO:* Mechanical drawing
+**TODO:** Mechanical drawing
