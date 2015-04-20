@@ -20,6 +20,7 @@ The MCU is a [STM32F429ZI](http://www.st.com/web/catalog/mmc/FM141/SC1169/SS1577
 - 2MB of flash memory
 - Real time clock (RTC)
 
+### Debug Header
 The JTAG-SWD connector has the following pinout:
 
 1. 3.3V
@@ -32,6 +33,7 @@ The JTAG-SWD connector has the following pinout:
 8. JTDI
 9. GND
 10. NJTRST
+
 
 ### Data Header
 The data header is used to communicate with the data processor board and has two SPI channels on it (SPI4 and SPI5). It has the following pinout:
@@ -47,6 +49,7 @@ The data header is used to communicate with the data processor board and has two
 9. SPI5_MISO
 10. SPI5_MOSI
 
+
 ### Power Header
 The power header provides the power to the board in form a 5V supply. It also has a pin with 3.3V coming from the board so that it can power external devices with 3.3V. VBAT is used to power the RTC when no external power is present on the 5V_IN pin, this makes sure the clock is still running. A POWER_STAT pin is used in conjunction with the connector board to tell which power source is in use. The I2C interface can be used for external communication with for example a "smart" battery pack.
 
@@ -61,7 +64,31 @@ The power header provides the power to the board in form a 5V supply. It also ha
 9. I2C3_SDA
 10. I2C3_SCL
 
+
 ### LCD-connector
+The LCD connects to the board using a 40-pin 0.5mm pitch flat flex cable (FPC/FFC) which can be found easily on eBay or any other place. The pinout is:
+
+- 1-2. BL_VDD
+- 3. GND
+- 4. 3.3V
+- 5-6. R0-R1 (grounded)
+- 7-12. R2-R7
+- 13-14. G0-G1 (grounded)
+- 15-20. G2-G7
+- 21-22. B0-B1 (grounded)
+- 23-28. B2-B7
+- 29. GND
+- 30. CLK (pixel clock)
+- 31. DISP_EN (display enable)
+- 32. HSYNC (horizontal sync)
+- 33. VSYNC (vertical sync)
+- 34. DE
+- 35. BL_ADJ (backlight PWM adjust)
+- 36. GND
+- 37. SDA (touchcontroller)
+- 38. SCL (touchcontroller)
+- 39. CTP_RST (reset for touchcontroller)
+- 40. CTP_INT (interrupt from touchcontroller)
 
 ### USB-connector
 
