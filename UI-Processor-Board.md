@@ -36,18 +36,16 @@ The JTAG-SWD connector has the following pinout:
 
 
 ### Data Header
-The data header is used to communicate with the data processor board and has two SPI channels on it (SPI4 and SPI5). It has the following pinout:
+The data header is used to communicate with the data processor board. To avoid problems with ground loops and other nasty things the SPI signals coming from the MCU is converted to LVDS signals that are available at the header. It has the following pinout:
 
-1. SPI4_NSS
-2. SPI4_SCK
-3. SPI4_MISO
-4. SPI4_MOSI
-5. GND
-6. GND
-7. SPI5_NSS
-8. SPI5_SCK
-9. SPI5_MISO
-10. SPI5_MOSI
+1. SPI5_CS_N
+2. SPI5_CS_P
+3. SPI5_SCK_N
+4. SPI5_SCK_P
+5. SPI5_MISO_N
+6. SPI5_MISO_P
+7. SPI5_MOSI_N
+8. SPI5_MOSI_P
 
 
 ### Power Header
