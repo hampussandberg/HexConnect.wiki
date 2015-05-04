@@ -8,7 +8,7 @@ For revision 2 the system level design is basically done as can be seen on the [
 
 ### Version 1.0:
 <p align="center">
-  <img src="https://github.com/hampussandberg/Serial-Monitor-Project/raw/master/Documentation/version-1/images/hardware/serial-monitor-case.jpg" alt="The serial monitor in it's case"/>
+  <img src="https://raw.githubusercontent.com/hampussandberg/Serial-Monitor-Project/master/Documentation/version-1/images/hardware/serial-monitor-case.jpg" alt="The serial monitor in it's case"/>
 <br/>
 <em>The serial monitor in it's case</em>
 </p>
