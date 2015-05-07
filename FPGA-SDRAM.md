@@ -21,6 +21,9 @@ In the datasheet for the SDRAM there's a lot of information on how to interface 
 
 After power has been applied to the SDRAM and everything has stabilized the first thing the controller does is wait for a specified time (100us for IS42S16400J). This is part of the initialization where the next step is to load the Mode Register with the settings that you want to use. After this the controller is basically idle.  
 
+Because of how the SDRAM is constructed the data has to be refreshed every now and then. More information about this can be found [here](http://taututorial.yolasite.com/sdram.php). In the controller this is done using a counter which at given intervals (4096 times every 64ms) indicates that a refresh should be done. When the state machine is in the idle state and sees that the counter has expired it will issue a refresh before doing anything else.  
+
+Writing and reading data are both using similar steps. The first thing to do is to open the row where the data is located. After this the column in the row is selected and the read or write command is done. At this point the current controller is kind of "stupid". When a row is opened in the SDRAM it is possible to read/write to many of the columns in that row before closing it, but this controller closes the row after one piece of data has been processed. If you are accessing many positions after each other in the memory you could save some time here but as said before, this optimization can be done later when time is available. After the row is closed the controller goes back to idle again and that's basically it.
 
 ### PLL Phase Shift tuning
 - http://www.alterawiki.com/wiki/Off-chip_Memory_PLL_Tuning_Example  
