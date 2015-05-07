@@ -6,6 +6,19 @@ A quick google search gave me these sites:
 
 An alternative to SDRAM could be FLASH as was used in the first version. With FLASH we could get an enormous amount of storage for a reasonable price but the biggest problem with it is the limited lifetime. Most FLASH chips specify a program/erase cycle of around 100 000 which would limit how many times data could be stored. Data in the serial monitor is stored momentarily so that the user can see what is captured but it should also be possible to quickly erase the latest capture and start a new one. This is where FLASH will be limiting as it both takes time to do an erase but also it's limited number of cycles. Therefore a RAM makes more sense.
 
+### SDRAM Controller
+After trying to get some controllers I found to work I decided to write my own. Even though it's as unoptimized as it can be it is functional and when I have some time left over later I can make it more efficient.  
+
+The controller is basically a state machine with the following main states:
+- Init
+- Idle
+- Open
+- Read
+- Write
+- Close
+
+
+
 
 ### PLL Phase Shift tuning
 - http://www.alterawiki.com/wiki/Off-chip_Memory_PLL_Tuning_Example  
