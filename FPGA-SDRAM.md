@@ -17,7 +17,7 @@ The controller is basically a state machine with the following main states:
 - Write
 - Close
 
-
+In the datasheet for the SDRAM there's a lot of information on how to interface with it. For the HexMon I'm using [IS42S16400J](http://www.issi.com/WW/pdf/42-45S16400J.pdf) (PDF). On page 9 there is information on how to set some of the pins to activate different modes for the SDRAM. There are some extra commands in that list that is not used in my controller as it's a very basic one.
 
 
 ### PLL Phase Shift tuning
