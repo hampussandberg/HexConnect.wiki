@@ -5,3 +5,5 @@ On the board there is a 50 MHz oscillator but inside we would like to use a high
 
 ### Feeding output of PLL to an output pin
 Page 83 (5-21) in Cyclone IV Handbook
+
+### Clock Feedback Modes
