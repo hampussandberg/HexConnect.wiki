@@ -7,3 +7,4 @@ On the board there is a 50 MHz oscillator but inside we would like to use a high
 Page 83 (5-21) in Cyclone IV Handbook
 
 ### Clock Feedback Modes
+Page 85 (5-23) in Cyclone IV Handbook
