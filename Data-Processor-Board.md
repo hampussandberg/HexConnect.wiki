@@ -14,14 +14,14 @@
 ### Data Header
 The data header is used to communicate with the UI processor board. To avoid problems with ground loops and other nasty things the SPI signals coming from the UI processor is converted to LVDS signals that are available at the header. It has the following pinout:
 
-1. SPI5_CS_N
-2. SPI5_CS_P
-3. SPI5_SCK_N
-4. SPI5_SCK_P
-5. SPI5_MISO_N
-6. SPI5_MISO_P
-7. SPI5_MOSI_N
-8. SPI5_MOSI_P
+1. SPI_CS_N
+2. SPI_CS_P
+3. SPI_SCK_N
+4. SPI_SCK_P
+5. SPI_MISO_N
+6. SPI_MISO_P
+7. SPI_MOSI_N
+8. SPI_MOSI_P
 
 
 ### Power Header
