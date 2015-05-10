@@ -38,8 +38,11 @@ The power header provides the power to the board in from a 5V supply. It also ha
 9. NC
 10. NC
 
-### Config MCU
+### FPGA
 
+### SDRAM Memory
+
+### Config MCU
 
 ### UART1 Header
 UART1 is available here to be used for debugging, bootloading or to connect some external peripheral. The pinout is:
@@ -48,11 +51,9 @@ UART1 is available here to be used for debugging, bootloading or to connect some
 2. UART1_TX
 3. UART1_RX
 
-### SDRAM Memory
-
 ### Flash Memory
 
-### LEDs
+### MicroSD Card
 
 ### Mechanical
 The board is 85x45 mm. It has three mounting holes that can be used to secure it to a case or another board.
