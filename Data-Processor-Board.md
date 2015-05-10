@@ -42,6 +42,8 @@ The power header provides the power to the board in from a 5V supply. It also ha
 
 ### SDRAM Memory
 
+### A/D Converter
+
 ### Config MCU
 
 ### UART1 Header
