@@ -10,7 +10,6 @@ Here the main blocks on the FPGA are explained.
 - [Timestamp](#timestamp)
 - [Data formatting](#data-formatting)
 - [ID Reader Controller](#id-reader-controller)
-- [SD Card Controller](#sd-card-controller)
 - [Memory Controller](#memory-controller)
 - [Data Interface Controller](#data-interface-controller)
 
