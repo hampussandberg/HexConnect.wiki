@@ -1,10 +1,23 @@
-## Introduction and specification
+### 3D Renderings
+<p align="center">
+<a href="https://raw.githubusercontent.com/hampussandberg/Serial-Monitor-Project/master/Documentation/version-2/images/can-module/top-3d.png"><img src="https://raw.githubusercontent.com/hampussandberg/Serial-Monitor-Project/master/Documentation/version-2/images/can-module/top-3d.png" alt="Top View"/></a>
+<br/>
+<em>Top View</em>
+</p>
+
+<p align="center">
+<a href="https://raw.githubusercontent.com/hampussandberg/Serial-Monitor-Project/master/Documentation/version-2/images/can-module/bottom-3d.png"><img src="https://raw.githubusercontent.com/hampussandberg/Serial-Monitor-Project/master/Documentation/version-2/images/can-module/bottom-3d.png" alt="Bottom View"/></a>
+<br/>
+<em>Bottom View</em>
+</p>
+
+### Introduction and specification
 * Module ID: 3
 * Fully isolated power and signals
 * Outputs can be disconnected with a relay
 * Termination resistor can be connected with a SSR relay
 
-## Inputs
+### Inputs
 * IN_A+: _nc_
 * IN_A-: _nc_
 * IN_B: _nc_
@@ -14,7 +27,7 @@
 * IN_E+: **SWITCH** - a HIGH signal switches the output relay ON and connects the outputs to the connector
 * IN_E-: **TERMINATION** - a HIGH signal enables the termination resistor between CAN High and CAN Low
 
-## Outputs
+### Outputs
 * OUT_A: 5V isolated
 * OUT_B: GND isolated
 * OUT_C: CAN High (CAN +)
