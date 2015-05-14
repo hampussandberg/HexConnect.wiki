@@ -40,6 +40,10 @@
 [Module IDs](https://github.com/hampussandberg/Serial-Monitor-Project/wiki/Module-IDs)  
 [UI Processor Board](https://github.com/hampussandberg/Serial-Monitor-Project/wiki/UI-Processor-Board)  
 [Data Processor Board](https://github.com/hampussandberg/Serial-Monitor-Project/wiki/Data-Processor-Board)  
+_Modules:_  
+[GPIO Module](https://github.com/hampussandberg/Serial-Monitor-Project/wiki/GPIO-Module)  
+[CAN Module](https://github.com/hampussandberg/Serial-Monitor-Project/wiki/CAN-Module)  
+[RS-232 Module](https://github.com/hampussandberg/Serial-Monitor-Project/wiki/RS-232-Module)  
 _FPGA:_  
 [FPGA Main Blocks](https://github.com/hampussandberg/Serial-Monitor-Project/wiki/FPGA-Main-Blocks)  
 [FPGA UART](https://github.com/hampussandberg/Serial-Monitor-Project/wiki/FPGA-UART)  
@@ -49,10 +53,6 @@ _FPGA:_
 [FPGA PLL](https://github.com/hampussandberg/Serial-Monitor-Project/wiki/FPGA-PLL)  
 [FPGA ID Reader](https://github.com/hampussandberg/Serial-Monitor-Project/wiki/FPGA-ID Reader)  
 [Learning Quartus II](https://github.com/hampussandberg/Serial-Monitor-Project/wiki/Learning-Quartus-II)  
-_Modules:_  
-[GPIO Module](https://github.com/hampussandberg/Serial-Monitor-Project/wiki/GPIO-Module)  
-[CAN Module](https://github.com/hampussandberg/Serial-Monitor-Project/wiki/CAN-Module)  
-[RS-232 Module](https://github.com/hampussandberg/Serial-Monitor-Project/wiki/RS-232-Module)  
 
 
 **Version 1:**  
