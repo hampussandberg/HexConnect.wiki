@@ -38,18 +38,31 @@ The power header provides the power to the board in from a 5V supply. It also ha
 9. NC
 10. NC
 
+
 ### FPGA
 The FPGA on the board is from Altera's [Cyclone IV E](https://www.altera.com/products/fpga/cyclone-series/cyclone-iv/overview.html) family and I chose this because I have a [DE0-Nano](http://www.terasic.com.tw/cgi-bin/page/archive.pl?Language=English&No=593) development board that uses an FPGA from that family as well. As this is my first FPGA design I wanted to make sure it works on a development board first before I moved it over to my custom board. Originally I hade plan on using the EP4CE6E22C8N which is in a 144-EQFP package that is easy to solder but after counting all the I/Os I needed it became obvious this wouldn't work. Therefore I moved to the **EP4CE6F17C8N** that is in a 256-FBGA package. This means there is enough I/Os but because it's an BGA it's not as easy to solder and will require an oven, but it's manageable.  
 
 The EP4CE6F17C8N is the smallest FPGA in the Cyclone IV E family with 6272 logic elements (LEs) and therefore also the cheapest. Hopefully this will be enough but it is always possible to upgrade to EP4CE10F17C8N (10320 LEs), EP4CE15F17C8N (15408 LEs) or EP4CE22F17C8N (22430 LEs) as they are all pin-compatible. It is also possible to upgrade to an FPGA with a higher speed grade as these (C8) are not the fastest available, but again the cost will increase.
 
+
 ### SDRAM Memory
 To store data there is a 64-Mbit SDRAM on the board, the same type that is used for the [UI Processor Board](https://github.com/hampussandberg/Serial-Monitor-Project/wiki/UI-Processor-Board) (to save cost).
+
 
 ### A/D Converter
 Each I/O module has an ID pin that is just an analog voltage that the data processor has to read, more information can be found on the [module ids](https://github.com/hampussandberg/Serial-Monitor-Project/wiki/Module-IDs) page. This is done using a [ADC108S022](http://www.ti.com/product/adc108s022), 8 channel, 10-bit, 50-200ksps A/D converter. As speed is not important and the required resolution is actually 5-bits (32 different IDs) this A/D converter is good enough.
 
+
 ### Config MCU
+The "problem" with FPGAs is that they have to be configured before they do anything useful. Basically when power is first applied and the FPGA goes out of reset it just sits there doing nothing as the HDL-design we want to run on the FPGA is lost when power is removed (simple RAM storage). We therefore have to send all the data for our design to the FPGA so that is can be configured. There are many different ways this can be done and more information about it can be found in chapter 8 of the [Cyclone IV Handbook](https://www.altera.com/en_US/pdfs/literature/hb/cyclone-iv/cyclone4-handbook.pdf) (Caution: Big PDF!!!). I've chosen to use "PS Configuration Using an External Host" (chapter 8-33) which basically means that an MCU sends all the data to the FPGA using a SPI-ish interface.
+
+
+
+### Flash Memory
+
+
+### MicroSD Card
+
 
 ### UART1 Header
 UART1 is available here to be used for debugging, bootloading or to connect some external peripheral. The pinout is:
@@ -58,9 +71,6 @@ UART1 is available here to be used for debugging, bootloading or to connect some
 2. UART1_TX
 3. UART1_RX
 
-### Flash Memory
-
-### MicroSD Card
 
 ### Mechanical
 The board is 85x45 mm. It has three mounting holes that can be used to secure it to a case or another board.
