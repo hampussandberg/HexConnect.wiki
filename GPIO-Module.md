@@ -1,11 +1,24 @@
-## Introduction and specification
+### 3D Renderings
+<p align="center">
+<a href="https://raw.githubusercontent.com/hampussandberg/Serial-Monitor-Project/master/Documentation/version-2/images/gpio-module/top-3d.png"><img src="https://raw.githubusercontent.com/hampussandberg/Serial-Monitor-Project/master/Documentation/version-2/images/gpio-module/top-3d.png" alt="Top View"/></a>
+<br/>
+<em>Top View</em>
+</p>
+
+<p align="center">
+<a href="https://raw.githubusercontent.com/hampussandberg/Serial-Monitor-Project/master/Documentation/version-2/images/gpio-module/bottom-3d.png"><img src="https://raw.githubusercontent.com/hampussandberg/Serial-Monitor-Project/master/Documentation/version-2/images/gpio-module/bottom-3d.png" alt="Bottom View"/></a>
+<br/>
+<em>Bottom View</em>
+</p>
+
+### Introduction and specification
 The GPIO module can be used for any signal that is 3.3V/5V, i.e. UART serial channels, I2C or just as inputs or outputs.  
 * Module ID: 1
 * Fully isolated power and signals
 * Outputs can be disconnected with a relay
 * Two channels that can be set to either TX/OUTPUT or RX/INPUT separately with CTRL pin
 
-## Inputs
+### Inputs
 * IN_A+: **OUT_A** - Outgoing data on channel A
 * IN_A-: **IN_A** - Incoming data on channel A
 * IN_B: **SWITCH** - a HIGH signal switches the output relay ON and connects the outputs to the connector
@@ -15,7 +28,7 @@ The GPIO module can be used for any signal that is 3.3V/5V, i.e. UART serial cha
 * IN_E+: **CTRL_B** - A HIGH signal sets channel B to an output and a LOW signal sets it to an input
 * IN_E-: **CTRL_A** - A HIGH signal sets channel A to an output and a LOW signal sets it to an input
 
-## Outputs
+### Outputs
 * OUT_A: 5V isolated
 * OUT_B: GND isolated
 * OUT_C: **CH_A_SWITCHED** - The switched channel A pin
