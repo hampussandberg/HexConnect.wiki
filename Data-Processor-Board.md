@@ -63,6 +63,8 @@ For this a [STM32F103C8T6](http://www.st.com/web/catalog/mmc/FM141/SC1169/SS1031
 On power-up the MCU will check in the external Flash memory for a valid bit file which it then configures the FPGA with.
 **TODO:** List of all the steps needed during configuration to check for errors and such
 
+A second task for the MCU is to handle the communication with the MicroSD Card. Originally it was planned to implement a soft processor inside the FPGA that would interface to the SD-card but it became obvious it would take more time and also create a problem if a Xilinx FPGA would be used in a future data processor board. By having the MCU control the SD-card it is also possible to use it for FPGA configuration updates. By loading a bit file on the card the MCU can read that and store it in the external Flash and later configure the FPGA with this new bit file.
+
 ### Flash Memory
 
 
