@@ -46,7 +46,7 @@ The EP4CE6F17C8N is the smallest FPGA in the Cyclone IV E family with 6272 logic
 
 
 ### SDRAM Memory
-To store data there is a 64-Mbit SDRAM on the board, the same type that is used for the [UI Processor Board](https://github.com/hampussandberg/Serial-Monitor-Project/wiki/UI-Processor-Board) (to save cost).
+To store data there is a 64-Mbit SDRAM on the board, the same type that is used for the [UI Processor Board](https://github.com/hampussandberg/Serial-Monitor-Project/wiki/UI-Processor-Board) (to save cost). The data bus is 16-bit wide (D0-D15) and the address bus is 13bits (A0-A12) to support bigger SDRAMs.
 
 
 ### A/D Converter
@@ -66,7 +66,9 @@ On power-up the MCU will check in the external Flash memory for a valid bit file
 A second task for the MCU is to handle the communication with the MicroSD Card. Originally it was planned to implement a soft processor inside the FPGA that would interface to the SD-card but it became obvious it would take more time and also create a problem if a Xilinx FPGA would be used in a future data processor board. By having the MCU control the SD-card it is also possible to use it for FPGA configuration updates. By loading a bit file on the card the MCU can read that and store it in the external Flash and later configure the FPGA with this new bit file.
 
 ### Flash Memory
+The external SPI Flash is a 16-Mbit, same as on the UI Processor Board. It is used to store the configuration file for the FPGA. A configuration file for the **EP4CE6F17C8N** is  2944088 bits which means we can store 16777216/2944088 = 5,69 -> 5 configuration files in the flash.
 
+**TODO** Image of memory organization
 
 ### MicroSD Card
 
