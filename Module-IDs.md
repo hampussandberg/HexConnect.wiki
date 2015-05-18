@@ -1,12 +1,14 @@
 ## Description
-The different modules have an ID pin that is used to identify what type of module it is. This is done in an analog way where each module is assigned a voltage range for the ID pin. On each module there is a voltage divider that divides the V_LOGIC supply to whatever voltage that module is assigned to. This is then read by the data processor board with an A/D-converter.
+The different modules have an ID pin that is used to identify what type of module it is. This is done in an analog way where each module is assigned a voltage range for the ID pin. On each module there is a voltage divider that divides the V_LOGIC supply to whatever voltage that module is assigned to. This is then read by the data processor board with an A/D-converter.  
+
+In order to detect when a module is not present the resistor to ground (R2) is located on the connection board which means that the ID pin will be pulled to ground when no module is installed.
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/hampussandberg/Serial-Monitor-Project/master/Documentation/version-2/images/module-id-resistor-divider.png" alt="Resistor divider for module IDs"/>
+  <img src="http://upload.wikimedia.org/wikipedia/commons/thumb/2/21/Resistive_divider2.svg/200px-Resistive_divider2.svg.png" alt="Resistor divider for module IDs"/>
 <br/>
 <em>Resistor divider for module IDs</em>
 </p>
-Schematic drawn using [Scheme-it](http://www.digikey.com/schemeit)
+Image from [Wikipedia](http://commons.wikimedia.org/wiki/File:Resistive_divider2.svg)
 
 ### Available IDs
 In order to make sure more modules can be added in the future there are in total 32 different voltage levels.
@@ -55,7 +57,6 @@ The ID voltages will be different depending on the voltage of V_LOGIC as can be 
 
 ### ID measurement
 When reading the result from the A/D-converter it should be enough to check the 5 MSB bytes which should detect the 32 different ID values. It is also important to note that V_LOGIC has to be present on the module for the ID value to be read. Because of this the first ID 0 should not be used as it is closest to 0 V and therefore if no module is connected the data processor might think it is ID 0 instead.  
-**TODO** Check what happens when no module is connected, floating value a problem??  
 On startup the data processor will toggle each modules power on for a while, take a reading of the ID, power the module off and then do the same for all the other modules.
 
 ## Assigned IDs
