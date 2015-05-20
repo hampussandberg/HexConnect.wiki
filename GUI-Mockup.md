@@ -1,4 +1,10 @@
 ## Version 2
+### Splash Screen
+<p align="center">
+  <img src="https://raw.githubusercontent.com/hampussandberg/Serial-Monitor-Project/master/Documentation/version-2/images/gui/gui-splash-screen.png" alt="Splash screen"/>
+<br/>
+<em>Splash screen</em>
+</p>
 ### First Screen
 <p align="center">
   <img src="https://raw.githubusercontent.com/hampussandberg/Serial-Monitor-Project/master/Documentation/version-2/images/gui/gui-mockup-first-screen.png" alt="First Screen"/>
