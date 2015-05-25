@@ -52,6 +52,7 @@ _FPGA:_
 [FPGA SDRAM](https://github.com/hampussandberg/Serial-Monitor-Project/wiki/FPGA-SDRAM)  
 [FPGA PLL](https://github.com/hampussandberg/Serial-Monitor-Project/wiki/FPGA-PLL)  
 [FPGA ID Reader](https://github.com/hampussandberg/Serial-Monitor-Project/wiki/FPGA-ID Reader)  
+[FPGA LVDS](https://github.com/hampussandberg/Serial-Monitor-Project/wiki/FPGA-LVDS)  
 [Learning Quartus II](https://github.com/hampussandberg/Serial-Monitor-Project/wiki/Learning-Quartus-II)  
 
 
