@@ -1,0 +1,1 @@
+Four LVDS channels are used for communication between the FPGA on the Data Processor Board and the MCU on the UI Processor Board.
