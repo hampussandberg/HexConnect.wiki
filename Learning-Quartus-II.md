@@ -17,3 +17,10 @@ This block is connected to a FIFO block which is generated using a MegaFunction 
 The main error I did was to try using the FIFO "halfway", i.e. only for saving data because I wanted to test that part first. But the compiler is too smart and removes it all together.  
 
 **LESSON:** Always make sure inputs to a block are set up properly so that all parts of the block will function, otherwise the compiler will optimize away things from it. This can be done temporarily by connecting the input to an "input pin object" in Quartus and setting the pins default value to VDD or GND. **IMPORTANT:** You have to propagate this input pin object all the way up to the top-level entity.
+
+### Pin-Out File
+After assigning all the signals in the design and compiling a Pin-Out file will be created. Some things in this file is worth noting:
+
+- Pins marked **GND+** should be connected to GND on the PCB
+
+
