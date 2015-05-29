@@ -11,6 +11,15 @@
 <em>Bottom View</em>
 </p>
 
+### Power
+One of the main task for the connection board is provide power to the other boards that are connected to it. There are two main input power sources:
+- 5V_USB/BATTERY
+- 5V_MODULE
+
+The user can choose to use either one of these. Onboard is also a [LTC4415](http://www.linear.com/product/LTC4415) which is a dual ideal diode, basically a circuit that makes it possible to have two input power sources connected to the same power rail. This chip takes care of switching between the two sources if both are connected at the same time, 5V_MODULE has highest priority. Information on which power source is active is sent to the [UI Processor Board](https://github.com/hampussandberg/Serial-Monitor-Project/wiki/UI-Processor-Board).
+
+As the LTC4415 is a bit expensive it's also possible to skip this chip (don't populate it) and instead put a 0R resistor on R12 and R13. **IMPORTANT NOTE:** If the LTC4415 is not used and both R12 and R13 are mounted the user has to make sure **NOT** to connect both supplies at the same time, only one should be connected.
+
 ### Mechanical
 
 **TODO:** Mechanical drawing
