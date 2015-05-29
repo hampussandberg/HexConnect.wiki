@@ -26,6 +26,9 @@ A socket for a CR1220 battery is located under the UI Processor Board to provide
 
 The battery connecter is for a future attachment.
 
+### Connectors
+
+
 ### Extra peripherals
 As there was space left on the PCB I added an [AD5593R](http://www.analog.com/en/products/application-specific/industrial/ad-da-converter-combinations/ad5593r.html). This is an 8-channel, 12 bit ADC/DAC and it's connected to the [Data Processor Board](https://github.com/hampussandberg/Serial-Monitor-Project/wiki/Data-Processor-Board). 
 
