@@ -20,6 +20,10 @@ The user can choose to use either one of these. Onboard is also a [LTC4415](http
 
 As the LTC4415 is a bit expensive it's also possible to skip this chip (don't populate it) and instead put a 0R resistor on R12 and R13. **IMPORTANT NOTE:** If the LTC4415 is not used and both R12 and R13 are mounted the user has to make sure **NOT** to connect both supplies at the same time, only one should be connected.
 
+Power to each of the six modules is controlled by a [TPS22960](http://www.ti.com/product/tps22960) load switch. All switches are controlled by the [Data Processor Board](https://github.com/hampussandberg/Serial-Monitor-Project/wiki/Data-Processor-Board) trough a PCF8574 I/O expander.
+
+A socket for a CR1220 battery is located under the UI Processor Board to provide power to the RTC when the external power is removed. This also has a small diode in series to protect against reverse polarity.
+
 ### Mechanical
 
 **TODO:** Mechanical drawing
