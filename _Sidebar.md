@@ -38,6 +38,7 @@
 **Version 2:**  
 [Revision 2 Mockup](https://github.com/hampussandberg/Serial-Monitor-Project/wiki/Revision-2-Mockup)  
 [Module IDs](https://github.com/hampussandberg/Serial-Monitor-Project/wiki/Module-IDs)  
+[Connection Board](https://github.com/hampussandberg/Serial-Monitor-Project/wiki/Connection-Board)  
 [UI Processor Board](https://github.com/hampussandberg/Serial-Monitor-Project/wiki/UI-Processor-Board)  
 [Data Processor Board](https://github.com/hampussandberg/Serial-Monitor-Project/wiki/Data-Processor-Board)  
 _Modules:_  
