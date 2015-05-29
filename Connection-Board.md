@@ -24,6 +24,8 @@ Power to each of the six modules is controlled by a [TPS22960](http://www.ti.com
 
 A socket for a CR1220 battery is located under the UI Processor Board to provide power to the RTC when the external power is removed. This also has a small diode in series to protect against reverse polarity.
 
+The battery connecter is for a future attachment.
+
 ### Mechanical
 
 **TODO:** Mechanical drawing
