@@ -20,11 +20,11 @@
 ### Inputs
 * IN_A+: _nc_
 * IN_A-: _nc_
-* IN_B: _nc_
+* IN_B: **SWITCH** - a HIGH signal switches the output relay ON and connects the outputs to the connector
 * IN_C: **ID** - Used to set the module ID
 * IN_D+: **CAN_TX** - Non-isolated TX pin for the CAN transceiver
 * IN_D-: **CAN_RX** - Non-isolated RX pin for the CAN transceiver
-* IN_E+: **SWITCH** - a HIGH signal switches the output relay ON and connects the outputs to the connector
+* IN_E+: _nc_
 * IN_E-: **TERMINATION** - a HIGH signal enables the termination resistor between CAN High and CAN Low
 
 ### Outputs
