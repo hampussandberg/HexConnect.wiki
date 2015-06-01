@@ -11,6 +11,9 @@
 <em>Bottom View</em>
 </p>
 
+### Schematics
+Schematics can be found [here](https://github.com/hampussandberg/Serial-Monitor-Project/blob/master/Documentation/version-2/schematics/Serial%20Monitor%20RS-232%20Module%20Project.PDF).
+
 ### Introduction and specification
 * Module ID: 5
 * Fully isolated power and signals
