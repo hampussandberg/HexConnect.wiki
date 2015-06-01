@@ -41,6 +41,7 @@
 [Connection Board](https://github.com/hampussandberg/Serial-Monitor-Project/wiki/Connection-Board)  
 [UI Processor Board](https://github.com/hampussandberg/Serial-Monitor-Project/wiki/UI-Processor-Board)  
 [Data Processor Board](https://github.com/hampussandberg/Serial-Monitor-Project/wiki/Data-Processor-Board)  
+[Isolated Power Module](https://github.com/hampussandberg/Serial-Monitor-Project/wiki/Isolated-Power-Module)  
 _Modules:_  
 [1. GPIO Module](https://github.com/hampussandberg/Serial-Monitor-Project/wiki/GPIO-Module)  
 [3. CAN Module](https://github.com/hampussandberg/Serial-Monitor-Project/wiki/CAN-Module)  
