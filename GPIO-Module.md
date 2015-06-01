@@ -12,7 +12,7 @@
 </p>
 
 ### Schematics
-Schematics can be found [here](https://github.com/hampussandberg/Serial-Monitor-Project/blob/master/Documentation/version-2/schematics/Serial%20Monitor%20GPIO%20Module%20Project.PDF)
+Schematics can be found [here](https://github.com/hampussandberg/Serial-Monitor-Project/blob/master/Documentation/version-2/schematics/Serial%20Monitor%20GPIO%20Module%20Project.PDF).
 
 
 ### Introduction and specification
