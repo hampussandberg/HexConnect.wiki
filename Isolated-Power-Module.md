@@ -15,3 +15,10 @@
 Schematics can be found [here](https://github.com/hampussandberg/Serial-Monitor-Project/blob/master/Documentation/version-2/schematics/Serial%20Monitor%20Wide-Input%20Isolated%20Power%20Module%20Project.PDF).
 
 ### Introduction and specification
+* ~ 9-36V in
+* 36V TVS on input
+* 0.8A fuse on input
+* Reverse input protected using diode
+* LED on input
+* 5V, 1200mA out
+* LED on output
