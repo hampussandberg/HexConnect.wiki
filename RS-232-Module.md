@@ -25,10 +25,10 @@ Schematics can be found [here](https://github.com/hampussandberg/Serial-Monitor-
 * IN_A-: **IN_A** - Incoming data on channel A
 * IN_B: **SWITCH** - a HIGH signal switches the output relay ON and connects the outputs to the connector
 * IN_C: **ID** - Used to set the module ID
-* IN_D+: **OUT_B** - Outgoing data on channel B
-* IN_D-: **IN_B** - Incoming data on channel B
-* IN_E+: **CTRL_B** - A HIGH signal sets channel B to an output and a LOW signal sets it to an input
-* IN_E-: **CTRL_A** - A HIGH signal sets channel A to an output and a LOW signal sets it to an input
+* IN_D+: **CTRL_B** - A HIGH signal sets channel B to an output and a LOW signal sets it to an input
+* IN_D-: **CTRL_A** - A HIGH signal sets channel A to an output and a LOW signal sets it to an input
+* IN_E+: **OUT_B** - Outgoing data on channel B
+* IN_E-: **IN_B** - Incoming data on channel B
 
 ### Outputs
 * OUT_A: 5V isolated
