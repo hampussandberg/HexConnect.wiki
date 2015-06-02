@@ -18,7 +18,7 @@ Schematics can be found [here](https://github.com/hampussandberg/Serial-Monitor-
 * Module ID: 5
 * Fully isolated power and signals
 * Outputs can be disconnected with a relay
-* Two channels that can be set to either TX/OUTPUT or RX/INPUT separately with CTRL pin
+* Two channels that can be set to either TX or RX independently with CTRL pin
 
 ### Inputs
 * IN_A+: **OUT_A** - Outgoing data on channel A
