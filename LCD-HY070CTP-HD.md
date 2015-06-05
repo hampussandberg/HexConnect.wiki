@@ -1,4 +1,4 @@
-To get around the speed problems of the RA8875 controller in the old [LCD](https://github.com/hampussandberg/Serial-Monitor-Project/wiki/LCD) I went looking for something more "raw".
+To get around the speed problems of the RA8875 controller in the old [LCD](https://github.com/hampussandberg/Serial-Monitor-Project/wiki/LCD-ER_TFTM070_5) I went looking for something more "raw".
 
 After a while I found the HY070CTP-HD from [Haoyu Electronics](http://www.hotmcu.com/7-inch-1024x600-tft-lcd-display-with-capacitive-touch-panel-p-70.html?cPath=6_16). It's a 7-inch 1024x600 display with a RGB interface. It also has the same FT5206 touch controller as the other LCD.
 
