@@ -1,6 +1,6 @@
 ### 3D Renderings
 <p align="center">
-<a href="https://raw.githubusercontent.com/hampussandberg/Serial-Monitor-Project/master/Documentation/version-2/images/isolated-power-module/top-3d.png"><img src="https://raw.githubusercontent.com/hampussandberg/Serial-Monitor-Project/master/Documentation/version-2/images/isolated-power-module/top-3d.png" alt="Top View"/></a>
+<a href="https://raw.githubusercontent.com/hampussandberg/Serial-Monitor-Project/master/Documentation/version-2/images/lcd-board/top-3d.png"><img src="https://raw.githubusercontent.com/hampussandberg/Serial-Monitor-Project/master/Documentation/version-2/images/lcd-board/top-3d.png" alt="Top View"/></a>
 <br/>
 <em>Top View</em>
 </p>
