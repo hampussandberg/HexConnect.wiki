@@ -11,6 +11,9 @@
 <em>Bottom View</em>
 </p>
 
+### Schematics
+Schematics can be found [here](https://github.com/hampussandberg/Serial-Monitor-Project/blob/master/Documentation/version-2/schematics/Serial%20Monitor%20UI%20Processor%20Board%20Project.PDF).
+
 ### MCU
 The MCU is a [STM32F429ZI](http://www.st.com/web/catalog/mmc/FM141/SC1169/SS1577/LN1806/PF255419) which is basically an ARM Cortex-M4 with some convenient graphics peripherals. Some key features are:
 - SDRAM interface
