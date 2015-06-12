@@ -48,6 +48,7 @@ _Modules:_
 [1. GPIO Module](https://github.com/hampussandberg/Serial-Monitor-Project/wiki/GPIO-Module)  
 [3. CAN Module](https://github.com/hampussandberg/Serial-Monitor-Project/wiki/CAN-Module)  
 [5. RS-232 Module](https://github.com/hampussandberg/Serial-Monitor-Project/wiki/RS-232-Module)  
+[Future Module Ideas](https://github.com/hampussandberg/Serial-Monitor-Project/wiki/Future-Module-Ideas)  
 _FPGA:_  
 [FPGA Main Blocks](https://github.com/hampussandberg/Serial-Monitor-Project/wiki/FPGA-Main-Blocks)  
 [FPGA UART](https://github.com/hampussandberg/Serial-Monitor-Project/wiki/FPGA-UART)  
