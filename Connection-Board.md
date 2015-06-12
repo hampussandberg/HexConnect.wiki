@@ -29,6 +29,8 @@ The battery connecter is for a future attachment.
 ### Connectors
 Connection to the different modules is done trough a 4-pin, 5.08mm pitch, pluggable terminal block. These are available from many different manufacturers, for example TE Connectivity [282814-4](http://www.te.com/usa-en/product-282814-4.html) with mating connector [796634-4](http://www.te.com/usa-en/product-796634-4.html). These have a rating of around 15A / 300VAC which should be enough for any present and future module. A similar but 2-pin connector is used for the power module, for example TE Connectivity [282814-2](http://www.te.com/usa-en/product-282814-2.html) with mating connector [796634-2](http://www.te.com/usa-en/product-796634-2.html).
 
+The headers used to connect the modules to the connection board are 10-pin, 2.54mm pitch, female headers. These can be found almost everywhere for a small cost. The distance between the two headers is 20.32mm or 800mil, this way the modules are "breadboard friendly" and a module can be designed using a 100mil pitch prototype board that are commonly available.
+
 ### UI I2C Connector
 The I2C bus connected to the UI Processor is available on a 4-pin 2.54mm pitch header with the following pinout:
 
