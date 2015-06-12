@@ -4,4 +4,4 @@ Here are some ideas for modules that might be made in the future:
 - Thermocouple, [MAX31855K](http://www.maximintegrated.com/en/products/analog/sensors-and-sensor-interface/MAX31855.html)
 - ADC
 - DAC
-- Signal generator / DDS, [AD9834](http://www.analog.com/en/products/rf-microwave/direct-digital-synthesis-modulators/ad9834.html)
+- Function generator / DDS, [AD9834](http://www.analog.com/en/products/rf-microwave/direct-digital-synthesis-modulators/ad9834.html)
