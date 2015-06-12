@@ -27,6 +27,7 @@ A socket for a CR1220 battery is located under the UI Processor Board to provide
 The battery connecter is for a future attachment.
 
 ### Connectors
+Connection to the different modules is done trough a 4-pin, 5.08mm pitch, pluggable terminal block. These are available from many different manufacturers, for example TE Connectivity [282814-4](http://www.te.com/usa-en/product-282814-4.html) with mating connector [796634-4](http://www.te.com/usa-en/product-796634-4.html). These have a rating of around 15A / 300VAC which should be enough for any present and future module. A similar but 2-pin connector is used for the power module, for example TE Connectivity [282814-2](http://www.te.com/usa-en/product-282814-2.html) with mating connector [796634-2](http://www.te.com/usa-en/product-796634-2.html).
 
 ### UI I2C Connector
 The I2C bus connected to the UI Processor is available on a 4-pin 2.54mm pitch header with the following pinout:
