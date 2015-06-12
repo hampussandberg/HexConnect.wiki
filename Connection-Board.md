@@ -28,9 +28,19 @@ The battery connecter is for a future attachment.
 
 ### Connectors
 
+### UI I2C Connector
+The I2C bus connected to the UI Processor is available on a 4-pin 2.54mm pitch header with the following pinout:
+1. PWR (can be set to 3.3V_UI or 5V using two jumpers)
+2. GND
+3. SDA
+4. SCL
+
+This can be used to connect extra peripherals that need to communicate with the UI Processor in the future.
 
 ### Extra peripherals
-As there was space left on the PCB I added an [AD5593R](http://www.analog.com/en/products/application-specific/industrial/ad-da-converter-combinations/ad5593r.html). This is an 8-channel, 12 bit ADC/DAC and it's connected to the [Data Processor Board](https://github.com/hampussandberg/Serial-Monitor-Project/wiki/Data-Processor-Board). 
+As there was space left on the PCB I added an [AD5593R](http://www.analog.com/en/products/application-specific/industrial/ad-da-converter-combinations/ad5593r.html). This is an 8-channel, 12 bit ADC/DAC and it's connected to the [Data Processor Board](https://github.com/hampussandberg/Serial-Monitor-Project/wiki/Data-Processor-Board).
+
+There is also a [MCP9808T](http://www.microchip.com/wwwproducts/Devices.aspx?dDocName=en556182) temperature sensor connected to the UI Processor Board.
 
 ### Mechanical
 
