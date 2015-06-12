@@ -43,6 +43,10 @@ Connection to the different modules is done trough a 4-pin, 5.08mm pitch, plugga
 
 The headers used to connect the modules to the connection board are 10-pin, 2.54mm pitch, female headers. These can be found almost everywhere for a small cost. The distance between the two headers is 20.32mm or 800mil, this way the modules are "breadboard friendly" and a module can be designed using a 100mil pitch prototype board that are commonly available.
 
+Connected to pin 3,4 and 17,18 of each module is two headers called MnR and MnL (where n is the number for the module). At the current moment these pins are not used by any module but can be used in the future if for example the module require a high current/voltage to drive a motor. One possible usage for the connection board could be as a 3D printer controller board with 4 motor driver modules.
+
+In parallel with MnR and MnL are also two [U.FL](https://en.wikipedia.org/wiki/Hirose_U.FL) connectors. As standard these are not populated and are disconnected from MnR and MnL. If a user wants to use these connectors some 0R 0603 resistors has to be soldered to the board. The GND connection of the U.FL connector can either be connected to one pin of MnR/MnL or to the GND plane on the connection board. 
+
 ### UI I2C Connector
 The I2C bus connected to the UI Processor is available on a 4-pin 2.54mm pitch header with the following pinout:
 
