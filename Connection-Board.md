@@ -30,6 +30,7 @@ The battery connecter is for a future attachment.
 
 ### UI I2C Connector
 The I2C bus connected to the UI Processor is available on a 4-pin 2.54mm pitch header with the following pinout:
+
 1. PWR (can be set to 3.3V_UI or 5V using two jumpers)
 2. GND
 3. SDA
