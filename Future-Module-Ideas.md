@@ -5,3 +5,4 @@ Here are some ideas for modules that might be made in the future:
 - ADC
 - DAC
 - Function generator / DDS, [AD9834](http://www.analog.com/en/products/rf-microwave/direct-digital-synthesis-modulators/ad9834.html)
+- [µCurrent](http://www.eevblog.com/projects/ucurrent/)
