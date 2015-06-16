@@ -44,6 +44,20 @@ The FPGA on the board is from Altera's [Cyclone IV E](https://www.altera.com/pro
 
 The EP4CE6F17C8N is the smallest FPGA in the Cyclone IV E family with 6272 logic elements (LEs) and therefore also the cheapest. Hopefully this will be enough but it is always possible to upgrade to EP4CE10F17C8N (10320 LEs) as they are pin-compatible. EP4CE15F17C8N (15408 LEs) and EP4CE22F17C8N (22430 LEs) are not pin-compatible. It is also possible to upgrade to an FPGA with a higher speed grade as these (C8) are not the fastest available, but again the cost will increase.
 
+### LEDs
+Connections:
+
+LED | FPGA
+--- | ---
+LED_0 | D3
+LED_1 | C3
+LED_2 | A2
+LED_3 | B3
+LED_4 | A3
+LED_5 | B4
+LED_6 | A4
+LED_7 | B5
+
 
 ### SDRAM Memory
 To store data there is a 64-Mbit SDRAM on the board, the same type that is used for the [UI Processor Board](https://github.com/hampussandberg/Serial-Monitor-Project/wiki/UI-Processor-Board) (to save cost). The data bus is 16-bit wide (D0-D15) and the address bus is 13bits (A0-A12) to support bigger SDRAMs.
@@ -91,7 +105,7 @@ SDRAM_D12 | A13
 SDRAM_D14 | A12
 SDRAM_D15 | B12
 
-* In Quartus: Go to Assignments > Device > Device and Pin Options > Dual-Purpose Pins
+\* In Quartus: Go to Assignments > Device > Device and Pin Options > Dual-Purpose Pins
 nCEO -> use as regular IO
 
 
