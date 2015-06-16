@@ -14,7 +14,7 @@
 ### Data Header
 The data header is used to communicate with the UI processor board. To avoid problems with ground loops and other nasty things the SPI signals coming from the UI processor is converted to LVDS signals that are available at the header. It has the following connections:
 
-Data Header | Name | FPGA
+Header | Name | FPGA
 --- | --- | ---
 1. | SPI_UI_nCS_P | K2
 2. | SPI_UI_nCS_N | K1
@@ -29,18 +29,18 @@ Data Header | Name | FPGA
 ### Power Header
 The power header provides the power to the board in from a 5V supply. It also has a pin with 3.3V coming from the board so that it can power external devices with 3.3V.
 
-Pwr Header | Name
---- | ---
-1 | 5V_IN
-2 | GND
-3 | 5V_IN
-4 | GND
-5 | 3.3V
-6 | GND
-7 | NC
-8 | NC
-9 | I2C_SDA
-10 | I2C_SCL
+Header | Name | FPGA
+--- | --- | ---
+1 | 5V_IN | -
+2 | GND | -
+3 | 5V_IN | -
+4 | GND | -
+5 | 3.3V | -
+6 | GND | -
+7 | NC | -
+8 | NC | -
+9 | I2C_SDA | N6
+10 | I2C_SCL | L10
 
 
 ### FPGA
