@@ -48,6 +48,52 @@ The EP4CE6F17C8N is the smallest FPGA in the Cyclone IV E family with 6272 logic
 ### SDRAM Memory
 To store data there is a 64-Mbit SDRAM on the board, the same type that is used for the [UI Processor Board](https://github.com/hampussandberg/Serial-Monitor-Project/wiki/UI-Processor-Board) (to save cost). The data bus is 16-bit wide (D0-D15) and the address bus is 13bits (A0-A12) to support bigger SDRAMs.
 
+Connections:
+
+SDRAM | FPGA
+--- | ---
+SDRAM_nCS | N13
+SDRAM_nWE | L13
+SDRAM_nRAS | L16
+SDRAM_nCAS | L15
+SDRAM_CLK | B14
+SDRAM_CKE | C15
+SDRAM_DQM0 | L14
+SDRAM_DQM1 | C14
+SDRAM_BA0 | N14
+SDRAM_BA1 | N15
+SDRAM_A0 | P16
+SDRAM_A1 | R16
+SDRAM_A2 | G16
+SDRAM_A3 | G15
+SDRAM_A4 | F16*
+SDRAM_A5 | F15
+SDRAM_A6 | F14
+SDRAM_A7 | F13
+SDRAM_A8 | D16
+SDRAM_A9 | D15
+SDRAM_A10 | N16
+SDRAM_A11 | C16
+SDRAM_A12 | D14
+SDRAM_D0 | J13
+SDRAM_D1 | J14
+SDRAM_D2 | J12
+SDRAM_D3 | J15
+SDRAM_D4 | J16
+SDRAM_D5 | K12
+SDRAM_D6 | K15
+SDRAM_D7 | K16
+SDRAM_D8 | B16
+SDRAM_D9 | A15
+SDRAM_D10 | A14
+SDRAM_D11 | D12
+SDRAM_D12 | A13
+SDRAM_D14 | A12
+SDRAM_D15 | B12
+
+* In Quartus: Go to Assignments > Device > Device and Pin Options > Dual-Purpose Pins
+nCEO -> use as regular IO
+
 
 ### A/D Converter
 Each I/O module has an ID pin that is just an analog voltage that the data processor has to read, more information can be found on the [module ids](https://github.com/hampussandberg/Serial-Monitor-Project/wiki/Module-IDs) page. This is done using a [ADC108S022](http://www.ti.com/product/adc108s022), 8 channel, 10-bit, 50-200ksps A/D converter. As speed is not important and the required resolution is actually 5-bits (32 different IDs) this A/D converter is good enough.
