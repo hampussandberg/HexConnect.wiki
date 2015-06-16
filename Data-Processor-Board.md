@@ -59,6 +59,14 @@ LED_6 | A4
 LED_7 | B5
 
 
+### DIP Switch
+Connections:
+
+DIP Switch | FPGA
+--- | ---
+DIP_SW0 | M7
+DIP_SW1 | M8
+
 ### SDRAM Memory
 To store data there is a 64-Mbit SDRAM on the board, the same type that is used for the [UI Processor Board](https://github.com/hampussandberg/Serial-Monitor-Project/wiki/UI-Processor-Board) (to save cost). The data bus is 16-bit wide (D0-D15) and the address bus is 13bits (A0-A12) to support bigger SDRAMs.
 
@@ -120,6 +128,42 @@ SPI_AD_SCLK | N12
 SPI_AD_MOSI | P14
 SPI_AD_MISO | P15
 SPI_AD_nCS | R14
+
+### I2C Bus
+Connections:
+
+I2C | FPGA
+--- | ---
+I2C_SDA | N6
+I2C_SCL | L10
+
+### I/O Connectors
+
+Connections:
+
+I/O Connector | FPGA
+--- | ---
+I/O_1A_P | T14
+I/O_1A_N | T15
+I/O_1B | M10
+I/O_1D_P | R13
+I/O_1D_N | T13
+I/O_1E_P | R12
+I/O_1E_N | T12
+I/O_2A_P | R11
+I/O_2A_N | T11
+I/O_2B | M9
+I/O_2D_P | R10
+I/O_2D_N | T10
+I/O_2E_P | R9
+I/O_2E_N | T9
+I/O_3A_P | R8
+I/O_3A_N | T8
+I/O_3B | N9
+I/O_3D_P | N8
+I/O_3D_N | P8
+I/O_3E_P | R7
+I/O_3E_N | T7
 
 
 ### Config MCU
