@@ -202,6 +202,16 @@ I/O_6E_P | D6
 I/O_6E_N | D5
 
 
+### Debug Header
+A three pin 2.54mm pitch header is located near the FPGA marked "DBG". This can be used as and serial port for debug information for example.
+
+DBG Header | Name | FPGA
+--- | --- | ---
+1. | GND | -
+2. | DEBUG_0 | R6
+3. | DEBUG_1 | T6
+
+
 ### Testpads
 Some extra pins on the FPGA are routed to testpads on the top and bottom of the PCB. These are:
 
