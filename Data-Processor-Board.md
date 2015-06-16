@@ -52,6 +52,9 @@ To store data there is a 64-Mbit SDRAM on the board, the same type that is used 
 ### A/D Converter
 Each I/O module has an ID pin that is just an analog voltage that the data processor has to read, more information can be found on the [module ids](https://github.com/hampussandberg/Serial-Monitor-Project/wiki/Module-IDs) page. This is done using a [ADC108S022](http://www.ti.com/product/adc108s022), 8 channel, 10-bit, 50-200ksps A/D converter. As speed is not important and the required resolution is actually 5-bits (32 different IDs) this A/D converter is good enough.
 
+Connections:
+
+
 
 ### Config MCU
 The "problem" with FPGAs is that they have to be configured before they do anything useful. Basically when power is first applied and the FPGA goes out of reset it just sits there doing nothing as the HDL-design we want to run on the FPGA is lost when power is removed (simple RAM storage). We therefore have to send all the data for our design to the FPGA so that is can be configured. There are many different ways this can be done and more information about it can be found in chapter 8 of the [Cyclone IV Handbook](https://www.altera.com/en_US/pdfs/literature/hb/cyclone-iv/cyclone4-handbook.pdf) (Caution: Big PDF!!!). I've chosen to use "PS Configuration Using an External Host" (chapter 8-33) which basically means that an MCU sends all the data to the FPGA using a SPI-ish interface.
