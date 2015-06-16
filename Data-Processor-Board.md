@@ -297,6 +297,23 @@ Header | Name | Config MCU
 3 | UART1_RX | PA10
 
 
+### SWD Header
+
+Header | Name | Config MCU
+--- | --- | ---
+1 | SWCLK | PA14
+2 | GND | -
+3 | SWDIO | PA13
+
+
+### BOOT0 Header
+
+Header | Name | Config MCU
+--- | --- | ---
+1 | 3.3V | -
+2 | BOOT0 | PB2
+
+
 ### Mechanical
 The board is 85x45 mm. It has three mounting holes that can be used to secure it to a case or another board.
 
