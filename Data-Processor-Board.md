@@ -212,6 +212,23 @@ On power-up the MCU will check in the external Flash memory for a valid bit file
 
 A second task for the MCU is to handle the communication with the MicroSD Card. Originally it was planned to implement a soft processor inside the FPGA that would interface to the SD-card but it became obvious it would take more time and also create a problem if a Xilinx FPGA would be used in a future data processor board. By having the MCU control the SD-card it is also possible to use it for FPGA configuration updates. By loading a bit file on the card the MCU can read that and store it in the external Flash and later configure the FPGA with this new bit file.
 
+Connections between FPGA and config MCU:
+
+Config MCU | Function | FPGA
+--- | --- | ---
+PA5 | SPI1_SCK | P3
+PA6 | SPI1_MISO | T3
+PA7 | SPI1_MOSI | R3
+PB0 | FPGA_nCS* | T2
+PB1 | FPGA_INTERRUPT* | T5
+PA8 | nCONFIG | H5
+PB11 | nSTATUS* | F4
+PB10 | CONF_DONE* | H14
+PB13 | SPI2_SCK | H1
+PB15 | SPI2_MOSI | H2
+
+\* Has pull-up resistor to 3.3V
+
 ### Flash Memory
 The external SPI Flash is a 16-Mbit, same as on the UI Processor Board. It is used to store the configuration file for the FPGA. A configuration file for the **EP4CE6F17C8N** is  2944088 bits which means we can store 16777216/2944088 = 5,69 -> 5 configuration files in the flash.
 
