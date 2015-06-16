@@ -53,7 +53,9 @@ To store data there is a 64-Mbit SDRAM on the board, the same type that is used 
 Each I/O module has an ID pin that is just an analog voltage that the data processor has to read, more information can be found on the [module ids](https://github.com/hampussandberg/Serial-Monitor-Project/wiki/Module-IDs) page. This is done using a [ADC108S022](http://www.ti.com/product/adc108s022), 8 channel, 10-bit, 50-200ksps A/D converter. As speed is not important and the required resolution is actually 5-bits (32 different IDs) this A/D converter is good enough.
 
 Connections:
-
+ADC | FPGA
+--- | ---
+0 | 1.5625 % 
 
 
 ### Config MCU
