@@ -206,14 +206,16 @@ Some extra pins on the FPGA are routed to testpads on the top and bottom of the 
 Testpad | FPGA
 --- | ---
 TA5 | A5
-TB1 | B1
-TD4 | D4
-TE5 | E5
+TB1* | B1
+TD4* | D4
+TE5* | E5
 TL12 | L12
-TP1 | P1
-TP2 | P2
+TP1 | P1**
+TP2 | P2**
 TP6 | P6
 
+\* Connected to bank 2 and therefore VCCIO is 2.5V.
+\** Connected to bank 2 and can be used as a differential pair. P2 is positive, P1 is negative.
 
 ### Config MCU
 The "problem" with FPGAs is that they have to be configured before they do anything useful. Basically when power is first applied and the FPGA goes out of reset it just sits there doing nothing as the HDL-design we want to run on the FPGA is lost when power is removed (simple RAM storage). We therefore have to send all the data for our design to the FPGA so that is can be configured. There are many different ways this can be done and more information about it can be found in chapter 8 of the [Cyclone IV Handbook](https://www.altera.com/en_US/pdfs/literature/hb/cyclone-iv/cyclone4-handbook.pdf) (Caution: Big PDF!!!). I've chosen to use "PS Configuration Using an External Host" (chapter 8-33) which basically means that an MCU sends all the data to the FPGA using a SPI-ish interface.
