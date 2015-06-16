@@ -44,6 +44,15 @@ The FPGA on the board is from Altera's [Cyclone IV E](https://www.altera.com/pro
 
 The EP4CE6F17C8N is the smallest FPGA in the Cyclone IV E family with 6272 logic elements (LEs) and therefore also the cheapest. Hopefully this will be enough but it is always possible to upgrade to EP4CE10F17C8N (10320 LEs) as they are pin-compatible. EP4CE15F17C8N (15408 LEs) and EP4CE22F17C8N (22430 LEs) are not pin-compatible. It is also possible to upgrade to an FPGA with a higher speed grade as these (C8) are not the fastest available, but again the cost will increase.
 
+### Clock
+Connections:
+
+Clock | FPGA
+--- | ---
+CLK_50M | M15
+CLK_50M | M16
+
+
 ### LEDs
 Connections:
 
