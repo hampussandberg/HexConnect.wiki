@@ -226,7 +226,7 @@ I/O_2-30 | GND | -
 ### Debug Header
 A three pin 2.54mm pitch header is located near the FPGA marked "DBG". This can be used as a serial port for debug information for example.
 
-DBG Header | Name | FPGA
+Header | Name | FPGA
 --- | --- | ---
 1 | GND | -
 2 | DEBUG_0 | R6
@@ -290,7 +290,7 @@ The external SPI Flash is a 16-Mbit, same as on the UI Processor Board. It is us
 ### UART1 Header
 UART1 is available here to be used for debugging, bootloading or to connect some external peripheral. The pinout is:
 
-Header | Name | MCU
+Header | Name | Config MCU
 --- | --- | ---
 1 | GND | -
 2 | UART1_TX | PA9
