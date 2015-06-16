@@ -203,7 +203,7 @@ I/O_6E_N | D5
 
 
 ### Debug Header
-A three pin 2.54mm pitch header is located near the FPGA marked "DBG". This can be used as and serial port for debug information for example.
+A three pin 2.54mm pitch header is located near the FPGA marked "DBG". This can be used as a serial port for debug information for example.
 
 DBG Header | Name | FPGA
 --- | --- | ---
