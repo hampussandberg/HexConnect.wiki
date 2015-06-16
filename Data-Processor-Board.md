@@ -164,6 +164,27 @@ I/O_3D_P | N8
 I/O_3D_N | P8
 I/O_3E_P | R7
 I/O_3E_N | T7
+I/O_4A_P | D11
+I/O_4A_N | C11
+I/O_4B | F11
+I/O_4D_P | E9
+I/O_4D_N | F10
+I/O_4E_P | B11
+I/O_4E_N | A11
+I/O_5A_P | B10
+I/O_5A_N | A10
+I/O_5B | C9
+I/O_5D_P | B9
+I/O_5D_N | A9
+I/O_5E_P | B8
+I/O_5E_N | A8
+I/O_6A_P | D9
+I/O_6A_N | C8
+I/O_6B | D8
+I/O_6D_P | B6
+I/O_6D_N | A6
+I/O_6E_P | D6
+I/O_6E_N | D5
 
 
 ### Config MCU
