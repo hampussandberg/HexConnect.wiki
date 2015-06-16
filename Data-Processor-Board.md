@@ -37,8 +37,8 @@ The power header provides the power to the board in from a 5V supply. It also ha
 6. GND
 7. NC
 8. NC
-9. NC
-10. NC
+9. I2C_SDA
+10. I2C_SCL
 
 
 ### FPGA
