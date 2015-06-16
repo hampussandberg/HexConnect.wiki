@@ -29,16 +29,18 @@ Data Header | Name | FPGA
 ### Power Header
 The power header provides the power to the board in from a 5V supply. It also has a pin with 3.3V coming from the board so that it can power external devices with 3.3V.
 
-1. 5V_IN
-2. GND
-3. 5V_IN
-4. GND
-5. 3.3V
-6. GND
-7. NC
-8. NC
-9. I2C_SDA
-10. I2C_SCL
+Pwr Header | Name
+--- | ---
+1 | 5V_IN
+2 | GND
+3 | 5V_IN
+4 | GND
+5 | 3.3V
+6 | GND
+7 | NC
+8 | NC
+9 | I2C_SDA
+10 | I2C_SCL
 
 
 ### FPGA
@@ -226,9 +228,9 @@ A three pin 2.54mm pitch header is located near the FPGA marked "DBG". This can 
 
 DBG Header | Name | FPGA
 --- | --- | ---
-1. | GND | -
-2. | DEBUG_0 | R6
-3. | DEBUG_1 | T6
+1 | GND | -
+2 | DEBUG_0 | R6
+3 | DEBUG_1 | T6
 
 
 ### Testpads
@@ -288,9 +290,11 @@ The external SPI Flash is a 16-Mbit, same as on the UI Processor Board. It is us
 ### UART1 Header
 UART1 is available here to be used for debugging, bootloading or to connect some external peripheral. The pinout is:
 
-1. GND
-2. UART1_TX
-3. UART1_RX
+Header | Name | MCU
+--- | --- | ---
+1 | GND | -
+2 | UART1_TX | PA9
+3 | UART1_RX | PA10
 
 
 ### Mechanical
