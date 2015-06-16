@@ -54,6 +54,8 @@ CLK_50M | M16
 
 
 ### LEDs
+There are in total eight LEDs on the board connected to the FPGA. A logic HIGH will turn the LED on and a logic LOW will turn it off.
+ 
 Connections:
 
 LED | FPGA
