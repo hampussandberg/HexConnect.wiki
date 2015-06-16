@@ -12,16 +12,18 @@
 </p>
 
 ### Data Header
-The data header is used to communicate with the UI processor board. To avoid problems with ground loops and other nasty things the SPI signals coming from the UI processor is converted to LVDS signals that are available at the header. It has the following pinout:
+The data header is used to communicate with the UI processor board. To avoid problems with ground loops and other nasty things the SPI signals coming from the UI processor is converted to LVDS signals that are available at the header. It has the following connections:
 
-1. SPI_CS_N
-2. SPI_CS_P
-3. SPI_SCK_N
-4. SPI_SCK_P
-5. SPI_MISO_N
-6. SPI_MISO_P
-7. SPI_MOSI_N
-8. SPI_MOSI_P
+Data Header | Name | FPGA
+--- | --- | ---
+1. | SPI_UI_nCS_P | K2
+2. | SPI_UI_nCS_N | K1
+3. | SPI_UI_SCK_P | J2
+4. | SPI_UI_SCK_N | J1
+5. | SPI_UI_MISO_P | G2
+6. | SPI_UI_MISO_N | G1
+7. | SPI_UI_MOSI_P | F2
+8. | SPI_UI_MOSI_N | F1
 
 
 ### Power Header
