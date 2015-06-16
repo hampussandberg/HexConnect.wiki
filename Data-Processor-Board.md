@@ -16,14 +16,14 @@ The data header is used to communicate with the UI processor board. To avoid pro
 
 Header | Name | FPGA
 --- | --- | ---
-1. | SPI_UI_nCS_P | K2
-2. | SPI_UI_nCS_N | K1
-3. | SPI_UI_SCK_P | J2
-4. | SPI_UI_SCK_N | J1
-5. | SPI_UI_MISO_P | G2
-6. | SPI_UI_MISO_N | G1
-7. | SPI_UI_MOSI_P | F2
-8. | SPI_UI_MOSI_N | F1
+1 | SPI_UI_nCS_P | K2
+2 | SPI_UI_nCS_N | K1
+3 | SPI_UI_SCK_P | J2
+4 | SPI_UI_SCK_N | J1
+5 | SPI_UI_MISO_P | G2
+6 | SPI_UI_MISO_N | G1
+7 | SPI_UI_MOSI_P | F2
+8 | SPI_UI_MOSI_N | F1
 
 
 ### Power Header
