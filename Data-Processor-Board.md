@@ -156,50 +156,69 @@ I2C_SCL | L10
 
 Connections:
 
-I/O Connector | FPGA
---- | ---
-I/O_1A_P | T14
-I/O_1A_N | T15
-I/O_1B | M10
-I/O_1D_P | R13
-I/O_1D_N | T13
-I/O_1E_P | R12
-I/O_1E_N | T12
-I/O_2A_P | R11
-I/O_2A_N | T11
-I/O_2B | M9
-I/O_2D_P | R10
-I/O_2D_N | T10
-I/O_2E_P | R9
-I/O_2E_N | T9
-I/O_3A_P | R8
-I/O_3A_N | T8
-I/O_3B | N9
-I/O_3D_P | N8
-I/O_3D_N | P8
-I/O_3E_P | R7
-I/O_3E_N | T7
-I/O_4A_P | D11
-I/O_4A_N | C11
-I/O_4B | F11
-I/O_4D_P | E9
-I/O_4D_N | F10
-I/O_4E_P | B11
-I/O_4E_N | A11
-I/O_5A_P | B10
-I/O_5A_N | A10
-I/O_5B | C9
-I/O_5D_P | B9
-I/O_5D_N | A9
-I/O_5E_P | B8
-I/O_5E_N | A8
-I/O_6A_P | D9
-I/O_6A_N | C8
-I/O_6B | D8
-I/O_6D_P | B6
-I/O_6D_N | A6
-I/O_6E_P | D6
-I/O_6E_N | D5
+Header Pin | Name | FPGA
+--- | --- | --
+I/O_1 1 | I/O_1A_P | T14
+I/O_1 2 | I/O_1A_N | T15
+I/O_1 3 | I/O_1B | M10
+I/O_1 4 | ID_1 | -
+I/O_1 5 | I/O_1D_P | R13
+I/O_1 6 | I/O_1D_N | T13
+I/O_1 7 | I/O_1E_P | R12
+I/O_1 8 | I/O_1E_N | T12
+I/O_1 9 | 3.3V | -
+I/O_1 10 | GND | -
+I/O_1 11 | I/O_2A_P | R11
+I/O_1 12 | I/O_2A_N | T11
+I/O_1 13 | I/O_2B | M9
+I/O_1 14 | ID_2 | -
+I/O_1 15 | I/O_2D_P | R10
+I/O_1 16 | I/O_2D_N | T10
+I/O_1 17 | I/O_2E_P | R9
+I/O_1 18 | I/O_2E_N | T9
+I/O_1 19 | 3.3V | -
+I/O_1 20 | GND | -
+I/O_1 21 | I/O_3A_P | R8
+I/O_1 22 | I/O_3A_N | T8
+I/O_1 23 | I/O_3B | N9
+I/O_1 24 | ID_3 | -
+I/O_1 25 | I/O_3D_P | N8
+I/O_1 26 | I/O_3D_N | P8
+I/O_1 27 | I/O_3E_P | R7
+I/O_1 28 | I/O_3E_N | T7
+I/O_1 29 | 3.3V | -
+I/O_1 30 | GND | -
+=== | === | ===
+I/O_2 1 | I/O_4A_P | D11
+I/O_2 2 | I/O_4A_N | C11
+I/O_2 3 | I/O_4B | F11
+I/O_2 4 | ID_4 | -
+I/O_2 5 | I/O_4D_P | E9
+I/O_2 6 | I/O_4D_N | F10
+I/O_2 7 | I/O_4E_P | B11
+I/O_2 8 | I/O_4E_N | A11
+I/O_2 9 | 3.3V | -
+I/O_2 10 | GND | -
+I/O_2 11 | I/O_5A_P | B10
+I/O_2 12 | I/O_5A_N | A10
+I/O_2 13 | I/O_5B | C9
+I/O_2 14 | ID_5 | -
+I/O_2 15 | I/O_5D_P | B9
+I/O_2 16 | I/O_5D_N | A9
+I/O_2 17 | I/O_5E_P | B8
+I/O_2 18 | I/O_5E_N | A8
+I/O_2 19 | 3.3V | -
+I/O_2 20 | GND | -
+I/O_2 21 | I/O_6A_P | D9
+I/O_2 22 | I/O_6A_N | C8
+I/O_2 23 | I/O_6B | D8
+I/O_2 24 | ID_6 | -
+I/O_2 25 | I/O_6D_P | B6
+I/O_2 26 | I/O_6D_N | A6
+I/O_2 27 | I/O_6E_P | D6
+I/O_2 28 | I/O_6E_N | D5
+I/O_2 29 | 3.3V | -
+I/O_2 30 | GND | -
 
 
 ### Debug Header
