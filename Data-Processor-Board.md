@@ -11,6 +11,9 @@
 <em>Bottom View</em>
 </p>
 
+### Schematics
+Schematics can be found [here](https://github.com/hampussandberg/Serial-Monitor-Project/blob/master/Documentation/version-2/schematics/Serial%20Monitor%20Data%20Processor%20Board%20Project.PDF).
+
 ### Data Header
 The data header is used to communicate with the UI processor board. To avoid problems with ground loops and other nasty things the SPI signals coming from the UI processor is converted to LVDS signals that are available at the header. It has the following connections:
 
