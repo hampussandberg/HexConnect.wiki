@@ -157,7 +157,7 @@ I2C_SCL | L10
 Connections:
 
 Header Pin | Name | FPGA
---- | --- | --
+--- | --- | ---
 I/O_1 1 | I/O_1A_P | T14
 I/O_1 2 | I/O_1A_N | T15
 I/O_1 3 | I/O_1B | M10
@@ -188,7 +188,7 @@ I/O_1 27 | I/O_3E_P | R7
 I/O_1 28 | I/O_3E_N | T7
 I/O_1 29 | 3.3V | -
 I/O_1 30 | GND | -
-=== | === | ===
+- | - | -
 I/O_2 1 | I/O_4A_P | D11
 I/O_2 2 | I/O_4A_N | C11
 I/O_2 3 | I/O_4B | F11
