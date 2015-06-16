@@ -206,9 +206,9 @@ Some extra pins on the FPGA are routed to testpads on the top and bottom of the 
 Testpad | FPGA
 --- | ---
 TA5 | A5
-TB1* | B1
-TD4* | D4
-TE5* | E5
+TB1 | B1*
+TD4 | D4*
+TE5 | E5*
 TL12 | L12
 TP1 | P1**
 TP2 | P2**
