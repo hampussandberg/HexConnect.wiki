@@ -26,16 +26,18 @@ The MCU is a [STM32F429ZI](http://www.st.com/web/catalog/mmc/FM141/SC1169/SS1577
 ### Debug Header
 The JTAG-SWD connector has the following pinout:
 
-1. 3.3V
-2. JTMS-SWDIO
-3. GND
-4. JTCK-SWCLK
-5. GND
-6. JTDO
-7. (KEY)
-8. JTDI
-9. GND
-10. NJTRST
+Header | Name | MCU
+--- | --- | ---
+1 | 3.3V | -
+2 | JTMS-SWDIO | PA13
+3 | GND | -
+4 | JTCK-SWCLK | PA14
+5 | GND | -
+6 | JTDO | PB3
+7 | (KEY) | -
+8 | JTDI | PA15
+9 | GND | -
+10 | NJTRST | PB4
 
 
 ### Data Header
