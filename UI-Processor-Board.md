@@ -41,38 +41,44 @@ The JTAG-SWD connector has the following pinout:
 ### Data Header
 The data header is used to communicate with the data processor board. To avoid problems with ground loops and other nasty things the SPI signals coming from the MCU is converted to LVDS signals that are available at the header. It has the following pinout:
 
-1. SPI5_CS_N
-2. SPI5_CS_P
-3. SPI5_SCK_N
-4. SPI5_SCK_P
-5. SPI5_MISO_N
-6. SPI5_MISO_P
-7. SPI5_MOSI_N
-8. SPI5_MOSI_P
+Header | Name | MCU After LVDS Driver/Receiver
+--- | --- | ---
+1 | SPI5_nCS_P | PF6
+2 | SPI5_nCS_N | PF6
+3 | SPI5_SCK_P | PF7
+4 | SPI5_SCK_N | PF7
+5 | SPI5_MISO_N | PF8
+6 | SPI5_MISO_P | PF8
+7 | SPI5_MOSI_P | PF9
+8 | SPI5_MOSI_N | PF9
 
 
 ### Power Header
 The power header provides the power to the board in from a 5V supply. It also has a pin with 3.3V coming from the board so that it can power external devices with 3.3V. VBAT is used to power the RTC when no external power is present on the 5V_IN pin, this makes sure the clock is still running. A POWER_STAT pin is used in conjunction with the connector board to tell which power source is in use. The I2C interface can be used for external communication with for example a "smart" battery pack.
 
-1. 5V_IN
-2. GND
-3. 5V_IN
-4. GND
-5. 3.3V
-6. GND
-7. VBAT
-8. POWER_STAT
-9. I2C3_SDA
-10. I2C3_SCL
+Header | Name | MCU
+--- | --- | ---
+1 | 5V_IN | -
+2 | GND | -
+3 | 5V_IN | -
+4 | GND | -
+5 | 3.3V | -
+6 | GND | -
+7 | VBAT | -
+8 | POWER_STAT | PB7
+9 | I2C3_SDA | PC9
+10 | I2C3_SCL | PA8
 
 
 ### UART1 Header
 UART1 is available here to be used for debugging, bootloading or to connect some external peripheral. The pinout is:
 
-1. 3.3V
-2. GND
-3. UART1_TX
-4. UART1_RX
+Header | Name | MCU
+--- | --- | ---
+1 | 3.3V | -
+2 | GND | -
+2 | UART1_TX | PA9
+3 | UART1_RX | PA10
 
 
 ### LCD-connector
