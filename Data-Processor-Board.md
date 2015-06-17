@@ -1,6 +1,8 @@
 ## Index
-- [3D Renderings](#3d-renderings)
-- [Schematics](#schematics)
+**[3D Renderings](#3d-renderings)**
+
+**[Schematics](#schematics)**
+
 - [Data Header](#data-header)
 - [Power Header](#power-header)
 - [FPGA](#fpga)
@@ -14,19 +16,14 @@
 - [Debug Header](#debug-header)
 - [Testpads](#testpads)
 
-- [Config MCU](#config-mcu)
+**[Config MCU](#config-mcu)**
 - [Flash Memory](#flash-memory)
 - [MicroSD Card](#microsd-card)
 - [UART1 Header](#uart1-header)
 - [SWD Header](#swd-header)
 - [BOOT0 Header](#boot0-header)
-- [LEDs](#leds)
-- [LEDs](#leds)
-- [LEDs](#leds)
 
-- [Mechanical](#mechanical)
-
-
+**[Mechanical](#mechanical)**
 
 ***
 
