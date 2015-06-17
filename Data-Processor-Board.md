@@ -4,6 +4,29 @@
 - [Data Header](#data-header)
 - [Power Header](#power-header)
 - [FPGA](#fpga)
+- [Clock](#clock)
+- [LEDs](#leds)
+- [DIP Switch](#dip-switch)
+- [SDRAM Memory](#sdram-memory)
+- [A/D Converter](#ad-converter)
+- [I2C Bus](#i2c-bus)
+- [I/O Connectors](#io-connectors)
+- [Debug Header](#debug-header)
+- [Testpads](#testpads)
+
+- [Config MCU](#config-mcu)
+- [Flash Memory](#flash-memory)
+- [MicroSD Card](#microsd-card)
+- [UART1 Header](#uart1-header)
+- [SWD Header](#swd-header)
+- [BOOT0 Header](#boot0-header)
+- [LEDs](#leds)
+- [LEDs](#leds)
+- [LEDs](#leds)
+
+- [Mechanical](#mechanical)
+
+
 
 ***
 
