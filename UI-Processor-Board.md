@@ -176,9 +176,28 @@ SPI4_MOSI | PE6
 ### EEPROM
 A 256Kbit EEPROM is available on the board for storing data. This can be used to save settings or other things that need to be retained after the power to the board has been removed.
 
+Name | MCU
+--- | ---
+EEPROM_WP | PC8*
+I2C3_SDA | PC9
+I2C3_SCL | PA8
+
+
 ### Buzzer
 
+Name | MCU | Timer
+--- | --- | ---
+BUZZER | PA0 | TIM5_CH1
+
+
 ### LEDs
+
+Name | MCU
+--- | ---
+LED_0 | PD11
+LED_1 | PD12
+LED_2 | PD13
+
 
 ### Mechanical
 The board is 4 layer, 85x45 mm. It has three mounting holes that can be used to secure it to a case or another board.
