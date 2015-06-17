@@ -292,7 +292,7 @@ The external SPI Flash is a 16-Mbit, same as on the UI Processor Board. It is us
 
 uSD-Card Pin | Name | Config MCU
 --- | --- | ---
-1 | nc | -
+1 | - | -
 2 | SD_CARD_nCS* | PB12
 3 | SPI2_MOSI | PB15
 4 | 3.3V | -
