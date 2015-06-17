@@ -118,8 +118,60 @@ The LCD connects to the board using a 40-pin 0.5mm pitch flat flex cable (FPC/FF
 A 64-Mbit SDRAM is used as a buffer for the LCD and as a buffer for the graphics. More information on how this is handled can be found on the [Simple GUI page](https://github.com/hampussandberg/Serial-Monitor-Project/wiki/Simple-GUI).  
 **TODO:** Leave some memory for the user to store other things from the external flash for example.
 
+SDRAM | Signal Name | MCU
+--- | --- | ---
+SDRAM_nCS | SDNE1 | PB6
+SDRAM_nWE | SDNWE | PC0
+SDRAM_nRAS | SDNRAS | PF11
+SDRAM_nCAS | SDNCAS | PG15
+SDRAM_CLK | SDCLK | PG8
+SDRAM_CKE | SDCKE1 | PB5
+SDRAM_DQM0 | NBL0 | PE0
+SDRAM_DQM1 | NBL1 | PE1
+SDRAM_BA0 | BA0 | PG4
+SDRAM_BA1 | BA1 | PG5
+SDRAM_A0 | RAM_A0 | PF0
+SDRAM_A1 | RAM_A1 | PF1
+SDRAM_A2 | RAM_A2 | PF2
+SDRAM_A3 | RAM_A3 | PF3
+SDRAM_A4 | RAM_A4 | PF4
+SDRAM_A5 | RAM_A5 | PF5
+SDRAM_A6 | RAM_A6 | PF12
+SDRAM_A7 | RAM_A7 | PF13
+SDRAM_A8 | RAM_A8 | PF14
+SDRAM_A9 | RAM_A9 | PF15
+SDRAM_A10 | RAM_A10 | PG0
+SDRAM_A11 | RAM_A11 | PG1
+SDRAM_A12 | RAM_A12 | PG2
+SDRAM_D0 | RAM_D0 | PD14
+SDRAM_D1 | RAM_D1 | PD15
+SDRAM_D2 | RAM_D2 | PD0
+SDRAM_D3 | RAM_D3 | PD1
+SDRAM_D4 | RAM_D4 | PE7
+SDRAM_D5 | RAM_D5 | PE8
+SDRAM_D6 | RAM_D6 | PE9
+SDRAM_D7 | RAM_D7 | PE10
+SDRAM_D8 | RAM_D8 | PE11
+SDRAM_D9 | RAM_D9 | PE12
+SDRAM_D10 | RAM_D10 | PE13
+SDRAM_D11 | RAM_D11 | PE14
+SDRAM_D12 | RAM_D12 | PE15
+SDRAM_D13 | RAM_D13 | PD8
+SDRAM_D14 | RAM_D14 | PD9
+SDRAM_D15 | RAM_D15 | PD10
+
+
 ### Flash Memory
 The board has a 16-Mbit flash memory that can be used to store large images that are to be used on the display for example.
+
+Name | MCU
+--- | ---
+SPI4_SCK | PE2
+FLASH_nCS | PE4*
+SPI4_MISO | PE5
+SPI4_MOSI | PE6
+
+\* Has pull-up resistor to 3.3V
 
 ### EEPROM
 A 256Kbit EEPROM is available on the board for storing data. This can be used to save settings or other things that need to be retained after the power to the board has been removed.
