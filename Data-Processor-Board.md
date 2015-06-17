@@ -312,10 +312,10 @@ Header | Name | Config MCU
 
 ### BOOT0 Header
 
-Header | Name | Config MCU
---- | --- | ---
-1 | 3.3V | -
-2 | BOOT0 | PB2
+Header | Name
+--- | ---
+1 | 3.3V
+2 | BOOT0
 
 
 ### Mechanical
