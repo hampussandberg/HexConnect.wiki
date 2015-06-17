@@ -139,6 +139,12 @@ FFC | Name | MCU
 
 ### USB-connector
 
+Name | MCU
+--- | ---
+HS_USB_N | PB14
+HS_USB_P | PB15
+
+
 ### SDRAM Memory
 A 64-Mbit SDRAM is used as a buffer for the LCD and as a buffer for the graphics. More information on how this is handled can be found on the [Simple GUI page](https://github.com/hampussandberg/Serial-Monitor-Project/wiki/Simple-GUI).  
 **TODO:** Leave some memory for the user to store other things from the external flash for example.
@@ -222,6 +228,14 @@ Name | MCU
 LED_0 | PD11
 LED_1 | PD12
 LED_2 | PD13
+
+
+### BOOT0 Header
+
+Header | Name
+--- | ---
+1 | 3.3V
+2 | BOOT0
 
 
 ### Mechanical
