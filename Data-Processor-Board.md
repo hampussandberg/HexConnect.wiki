@@ -290,6 +290,22 @@ The external SPI Flash is a 16-Mbit, same as on the UI Processor Board. It is us
 
 ### MicroSD Card
 
+uSD-Card Pin | Name | Config MCU
+--- | --- | ---
+1 | nc | -
+2 | SD_CARD_nCS* | PB12
+3 | SPI2_MOSI | PB15
+4 | 3.3V | -
+5 | SPI2_SCK | PB13
+6 | GND | -
+7 | SPI2_MISO | PB14
+8 | - | -
+9 | GND** | -
+10 | CARD_DETECT* | PA3
+
+\* Has pull-up resistor to 3.3V  
+\** One contact of the card-detect switch  
+
 
 ### UART1 Header
 UART1 is available here to be used for debugging, bootloading or to connect some external peripheral. The pinout is:
