@@ -86,27 +86,52 @@ Header | Name | MCU
 ### LCD-connector
 The LCD connects to the board using a 40-pin 0.5mm pitch flat flex cable (FPC/FFC) which can be found easily on eBay or any other place. The pinout is:
 
-- 1-2. BL_VDD (backlight power supply, can be set to 5V or 3.3V using jumper R18 and R17)
-- 3. GND
-- 4. 3.3V
-- 5-6. R0-R1 (grounded)
-- 7-12. R2-R7
-- 13-14. G0-G1 (grounded)
-- 15-20. G2-G7
-- 21-22. B0-B1 (grounded)
-- 23-28. B2-B7
-- 29. GND
-- 30. CLK (pixel clock)
-- 31. DISP_EN (display enable)
-- 32. HSYNC (horizontal sync)
-- 33. VSYNC (vertical sync)
-- 34. DE
-- 35. BL_ADJ (backlight PWM adjust)
-- 36. GND
-- 37. SDA (touchcontroller)
-- 38. SCL (touchcontroller)
-- 39. CTP_RST (reset for touchcontroller)
-- 40. CTP_INT (interrupt from touchcontroller)
+FFC | Name | MCU
+--- | --- | ---
+1 | BL_VDD* | -
+2 | BL_VDD* | -
+3 | GND | -
+4 | 3.3V | -
+5 | LCD_R0** | -
+6 | LCD_R1** | -
+7 | LCD_R2 | PC10
+8 | LCD_R3 | PB0
+9 | LCD_R4 | PA11
+10 | LCD_R5 | PA12
+11 | LCD_R6 | PB1
+12 | LCD_R7 | PG6
+13 | LCD_G0** | -
+14 | LCD_G1** | -
+15 | LCD_G2 | PA6
+16 | LCD_G3 | PG10
+17 | LCD_G4 | PB10
+18 | LCD_G5 | PB11
+19 | LCD_G6 | PC7
+20 | LCD_G7 | PD3
+21 | LCD_B0** | -
+22 | LCD_B1** | -
+23 | LCD_B2 | PD6
+24 | LCD_B3 | PG11
+25 | LCD_B4 | PG12
+26 | LCD_B5 | PA3
+27 | LCD_B6 | PB8
+28 | LCD_B7 | PB9
+29 | GND | -
+30 | LCD_CLK | PG7
+31 | LCD_DISP_ENABLE | PC4
+32 | LCD_HSYNC | PC6
+33 | LCD_VSYNC | PA4
+34 | LCD_DE | PF10
+35 | LCD_BL_ADJ*** | PA7
+36 | GND | -
+37 | I2C3_SDA | PC9
+38 | I2C3_SCL | PA8
+39 | CTP_RST | PA2
+40 | CTP_INT | PA1
+
+\* Backlight power supply, can be set to 5V or 3.3V using jumper R18 and R17
+\** Grounded pins
+\*** TIM3_CH2 can be used for PWM on LCD_BL_ADJ
 
 **Please note that a 40-pin LCD can NOT be plugged into this connector directly as the board does not have a LED driver on it.** To avoid any damage to anyone doing this anyway, pin 1 and 2 of the connector is connected to the same voltage BL_VDD which means that no current will flow trough the LCDs backlight which has VLED- on pin 1 and VLED+ on pin 2. The last four pin are also different from most 40-pin LCD which use these for any resistive touch panel that might be present.  
 **TODO:** Adapter board with LED driver so that one can connect a 40-pin LCD easily without using the big LCD board?
