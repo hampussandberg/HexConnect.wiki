@@ -1,3 +1,26 @@
+## Index
+**[3D Renderings](#3d-renderings)**
+
+**[Schematics](#schematics)**
+
+**[MCU](#mcu)**
+- [Debug Header](#debug-header)
+- [Data Header](#data-header)
+- [Power Header](#power-header)
+- [UART1 Header](#uart1-header)
+- [LCD-connector](#lcd-connector)
+- [USB-connector](#usb-connector)
+- [SDRAM Memory](#sdram-memory)
+- [Flash Memory](#flash-memory)
+- [EEPROM](#eeprom)
+- [Buzzer](#buzzer)
+- [LEDs](#leds)
+- [BOOT0 Header](#boot0-header)
+
+**[Mechanical](#mechanical)**
+
+***
+
 ### 3D Renderings
 <p align="center">
 <a href="https://raw.githubusercontent.com/hampussandberg/Serial-Monitor-Project/master/Documentation/version-2/images/ui-processor-board/top-3d.png"><img src="https://raw.githubusercontent.com/hampussandberg/Serial-Monitor-Project/master/Documentation/version-2/images/ui-processor-board/top-3d.png" alt="Top View"/></a>
