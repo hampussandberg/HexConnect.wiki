@@ -11,6 +11,9 @@
 <em>Bottom View</em>
 </p>
 
+### Schematics
+Schematics can be found [here](https://github.com/hampussandberg/Serial-Monitor-Project/blob/master/Documentation/version-2/schematics/Serial%20Monitor%20Connection%20Board%20Project.PDF).
+
 ### Power
 One of the main task for the connection board is provide power to the other boards that are connected to it. There are two main input power sources:
 - 5V_USB/BATTERY
