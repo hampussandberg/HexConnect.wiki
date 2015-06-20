@@ -32,12 +32,14 @@ The battery connecter is for a future attachment.
 ### Battery Connector
 The battery connector has the following pinout:
 
-1. 5V_USB/BATTERY
-2. GND
-3. 5V_USB/BATTERY
-4. GND
-5. I2C_UI_SDA
-6. I2C_UI_SCL
+Header | Name
+--- | ---
+1 | 5V_USB/BATTERY
+2 | GND
+3 | 5V_USB/BATTERY
+4 | GND
+5 | I2C_UI_SDA
+6 | I2C_UI_SCL
 
 The I2C bus is meant to be used to have communication possible between the UI Processor and a potential MCU on the battery board that measures current, battery capacity, etc.
 
@@ -53,10 +55,12 @@ In parallel with MnR and MnL are also two [U.FL](https://en.wikipedia.org/wiki/H
 ### UI I2C Connector
 The I2C bus connected to the UI Processor is available on a 4-pin 2.54mm pitch header with the following pinout:
 
-1. PWR (can be set to 3.3V_UI or 5V using two jumpers)
-2. GND
-3. SDA
-4. SCL
+Header | Name
+--- | ---
+1 | PWR (can be set to 3.3V_UI or 5V using two jumpers)
+2 | GND
+3 | SDA
+4 | SCL
 
 This can be used to connect extra peripherals that need to communicate with the UI Processor in the future.
 
