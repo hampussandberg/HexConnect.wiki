@@ -37,6 +37,8 @@ Inspiration was also taken from the oscilloscope I have, a [Rigol DS1052E](http:
 The first revision of the Serial Monitor has been a success and clearly demonstrated both positive and negative parts of the design that will be addressed in [revision 2](https://github.com/hampussandberg/Serial-Monitor-Project/wiki/Revision-2-Mockup) which is currently worked on.
 
 ## Updates
+**2015-06-25:** Made some small changes to the UI, see the [GUI Mockup](https://github.com/hampussandberg/Serial-Monitor-Project/wiki/GUI-Mockup) page.
+
 **2015-06-01:** Ordered some PCBs for [GPIO Module](https://github.com/hampussandberg/Serial-Monitor-Project/wiki/GPIO-Module), [CAN Module](https://github.com/hampussandberg/Serial-Monitor-Project/wiki/CAN-Module) and [RS-232 Module](https://github.com/hampussandberg/Serial-Monitor-Project/wiki/RS-232-Module) from [OSH Park](https://oshpark.com/) today. This is the first time I've ordered 4-layer board from them so it will be interesting to see how they compare to the 2-layer boards.
 
 **2015-05-29:** Finished the design of the [Connection Board](https://github.com/hampussandberg/Serial-Monitor-Project/wiki/Connection-Board). While doing this I discovered I had forgot to break out six signals from the [Data Processor Board](https://github.com/hampussandberg/Serial-Monitor-Project/wiki/Data-Processor-Board) that will control the load switch for each module. As the connectors on the data board are already 2x15 pins it was hard to add them there. In the end I placed an I2C bus on the two unused pins on the power header instead which is then connected to a PCF8574 I/O expander on the connection board. As the power signals won't be used very often this seems like a reasonable compromise.
