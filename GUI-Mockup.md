@@ -95,6 +95,13 @@
 <em>UART Content Dual Split</em>
 </p>
 
+### RS-232
+<p align="center">
+  <img src="https://raw.githubusercontent.com/hampussandberg/Serial-Monitor-Project/master/Documentation/version-2/images/gui/gui-mockup-rs-232-pinout.png" alt="RS-232 Pinout"/>
+<br/>
+<em>RS-232 Pinout</em>
+</p>
+
 
 ### CAN
 <p align="center">
@@ -107,6 +114,12 @@
   <img src="https://raw.githubusercontent.com/hampussandberg/Serial-Monitor-Project/master/Documentation/version-2/images/gui/gui-mockup-can-filters.png" alt="CAN Filters"/>
 <br/>
 <em>CAN Filters</em>
+</p>
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/hampussandberg/Serial-Monitor-Project/master/Documentation/version-2/images/gui/gui-mockup-can-pinout.png" alt="CAN Pinout"/>
+<br/>
+<em>CAN Pinout</em>
 </p>
 
 
