@@ -37,3 +37,7 @@ The GPIO module can be used for any signal that is 3.3V/5V, i.e. UART serial cha
 * OUT_B: GND isolated
 * OUT_C: **CH_A_SWITCHED** - The switched channel A pin
 * OUT_D: **CH_B_SWITCHED** - The switched channel B pin
+
+### Software Modes
+* GPIO
+* UART
