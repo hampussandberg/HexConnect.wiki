@@ -33,18 +33,23 @@
 <em>Enable Channel</em>
 </p>
 
-### System Clear Memory
+### System
 <p align="center">
   <img src="https://raw.githubusercontent.com/hampussandberg/Serial-Monitor-Project/master/Documentation/version-2/images/gui/gui-mockup-system-clear-memory.png" alt="System Clear Memory"/>
 <br/>
 <em>System Clear Memory</em>
 </p>
 
-### System Refresh IDs
 <p align="center">
   <img src="https://raw.githubusercontent.com/hampussandberg/Serial-Monitor-Project/master/Documentation/version-2/images/gui/gui-mockup-system-refresh-ids.png" alt="System Refresh IDs"/>
 <br/>
 <em>System Refresh IDs</em>
+</p>
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/hampussandberg/Serial-Monitor-Project/master/Documentation/version-2/images/gui/gui-mockup-system-lcd-brightness.png" alt="System LCD Brightness"/>
+<br/>
+<em>System LCD Brightness</em>
 </p>
 
 ### UART
