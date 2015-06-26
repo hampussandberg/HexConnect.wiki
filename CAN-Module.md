@@ -35,3 +35,6 @@ Schematics can be found [here](https://github.com/hampussandberg/Serial-Monitor-
 * OUT_B: GND isolated
 * OUT_C: CAN High (CAN +)
 * OUT_D: CAN Low (CAN -)
+
+### Software Modes
+* CAN
