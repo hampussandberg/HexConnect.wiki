@@ -35,3 +35,6 @@ Schematics can be found [here](https://github.com/hampussandberg/Serial-Monitor-
 * OUT_B: GND isolated
 * OUT_C: **CH_A_SWITCHED** - The switched channel A pin, RS-232 compatible
 * OUT_D: **CH_B_SWITCHED** - The switched channel B pin, RS-232 compatible
+
+### Software Modes
+* RS-232
