@@ -1,4 +1,4 @@
-# Welcome to the Serial Monitor Project wiki!
+# Welcome to the HexConnect Project wiki!
 
 Documentation for the project will be located here as it is written. [Updates](https://github.com/hampussandberg/Serial-Monitor-Project/wiki#updates) are available at the bottom of this page.
 
