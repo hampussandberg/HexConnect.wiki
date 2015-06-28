@@ -1,6 +1,6 @@
 # Welcome to the HexConnect Project wiki!
 
-Documentation for the project will be located here as it is written. [Updates](https://github.com/hampussandberg/Serial-Monitor-Project/wiki#updates) are available at the bottom of this page.
+Documentation for the project will be located here as it is written. [Updates](#updates) are available at the bottom of this page.
 
 ## Current Status
 The first version of the Serial Monitor is done and working. It has been a great way of finding out what things to improve for the next revisions and what's already working as it should.  
