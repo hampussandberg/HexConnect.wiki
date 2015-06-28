@@ -1,4 +1,4 @@
-# Welcome to the HexConnect Project wiki!
+# Welcome to the HexConnect Wiki!
 
 Documentation for the project will be located here as it is written. [Updates](#updates) are available at the bottom of this page.
 
