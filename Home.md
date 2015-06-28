@@ -9,20 +9,20 @@ For version 2 most of the hardware is done and software as well. Parts and PCBs 
 ### Version 2.0:
 More info on the mockup below can be found on the [mockup page](https://github.com/hampussandberg/Serial-Monitor-Project/wiki/Revision-2-Mockup).
 <p align="center">
-  <img src="https://raw.githubusercontent.com/hampussandberg/Serial-Monitor-Project/master/Documentation/version-2/images/mockup-final-solution.png" alt="Mockup of version 2"/>
+  <img src="https://raw.githubusercontent.com/hampussandberg/HexConnect/master/Documentation/version-2/images/mockup-final-solution.png" alt="Mockup of version 2"/>
 <br/>
 <em>Mockup of version 2</em>
 </p>
 
 ### Version 1.0:
 <p align="center">
-  <img src="https://raw.githubusercontent.com/hampussandberg/Serial-Monitor-Project/master/Documentation/version-1/images/hardware/serial-monitor-case.jpg" alt="The serial monitor in it's case"/>
+  <img src="https://raw.githubusercontent.com/hampussandberg/HexConnect/master/Documentation/version-1/images/hardware/serial-monitor-case.jpg" alt="The serial monitor in it's case"/>
 <br/>
 <em>The serial monitor in it's case</em>
 </p>
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/hampussandberg/Serial-Monitor-Project/master/Documentation/version-1/images/hardware/new-case-design.JPG" alt="Rendering of a new case design made from laser cut acrylic"/>
+  <img src="https://raw.githubusercontent.com/hampussandberg/HexConnect/master/Documentation/version-1/images/hardware/new-case-design.JPG" alt="Rendering of a new case design made from laser cut acrylic"/>
 <br/>
 <em>Rendering of a new case design made from laser cut acrylic</em>
 </p>
@@ -73,7 +73,7 @@ The first revision of the Serial Monitor has been a success and clearly demonstr
 
 **2014-10-07:** Note on using STM32F4 TIM1 and TIM8 which are so called "advanced timers". I had connected the GPIO1 pin to TIM8_CH3N but for some reason I couldn't get it to work. The problem was the "N" in the name which implies it's the complementary output so I needed to set that one up which used another function call in the HAL library. The changes can be seen in commit [cbd79ce](https://github.com/hampussandberg/Serial-Monitor-Project/commit/cbd79ce521e3833b397fce8db4825419cc053058)  
 
-**2014-10-06:** I have now printed a first version of the case that actually fits and works. Some small adjustments can be done but this will work for now. An image of the case can be seen [here](https://raw.githubusercontent.com/hampussandberg/Serial-Monitor-Project/master/Documentation/version-1/images/hardware/serial-monitor-case.jpg)  
+**2014-10-06:** I have now printed a first version of the case that actually fits and works. Some small adjustments can be done but this will work for now. An image of the case can be seen [here](https://raw.githubusercontent.com/hampussandberg/HexConnect/master/Documentation/version-1/images/hardware/serial-monitor-case.jpg)  
 
 **2014-09-16:** More hardware bugs found, but fortunately this one was an easy fix. On the CAN transceiver I chose (TJA1050T/3) there's a pin called V_IO that I didn't connect because on other transceivers like the SN65HVD1050 that I looked on first, this pin is called Vref which is an output voltage reference that is Vcc/2. But the V_IO pin on the TJA1051T/3 is an input that determines the voltage of the IO pins so it should be connected to Vcc.
 
