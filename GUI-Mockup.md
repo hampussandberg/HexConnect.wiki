@@ -26,13 +26,6 @@
 <em>N/A Channel</em>
 </p>
 
-### Enable Channel
-<p align="center">
-  <img src="https://raw.githubusercontent.com/hampussandberg/HexConnect/master/Documentation/version-2/images/gui/gui-mockup-enable-channel.png" alt="Enable Channel"/>
-<br/>
-<em>Enable Channel</em>
-</p>
-
 ### System
 <p align="center">
   <img src="https://raw.githubusercontent.com/hampussandberg/HexConnect/master/Documentation/version-2/images/gui/gui-mockup-system-clear-memory.png" alt="System Clear Memory"/>
