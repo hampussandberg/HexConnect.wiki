@@ -15,7 +15,7 @@ More info on the mockup below can be found on the [mockup page](https://github.c
 </p>
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/hampussandberg/HexConnect/master/Documentation/version-2/images/top-3d-rendering.jpg" alt="3D Rendering of the hardware"/>
+  <img src="https://raw.githubusercontent.com/hampussandberg/HexConnect/master/Documentation/version-2/images/angle-3d-rendering.jpg" alt="3D Rendering of the hardware"/>
 <br/>
 <em>3D Rendering of the hardware</em>
 </p>
