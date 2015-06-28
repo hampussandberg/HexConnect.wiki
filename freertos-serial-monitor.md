@@ -24,7 +24,7 @@ To keep the program easy to use and modify a Real-time operating system ([RTOS](
 Each channel has it's own task that is responsible to manage that channel and they are describe separately below.
 
 ### Priorities
-The priorities for the different tasks can be seen in the [main file](https://github.com/hampussandberg/Serial-Monitor-Project/blob/master/Software/freertos-serial-monitor/src/main.c). For now they are set as follows from low to high priority:
+The priorities for the different tasks can be seen in the [main file](https://github.com/hampussandberg/HexConnect/blob/master/Software/freertos-serial-monitor/src/main.c). For now they are set as follows from low to high priority:
 - Background task
 - LCD task
 - All channel tasks
@@ -32,7 +32,7 @@ The priorities for the different tasks can be seen in the [main file](https://gi
 As it's more important to collect data from the channels then to display it their priority should be larger then the LCD task's.
 
 ### background_task
-**FILES:** [Source](https://github.com/hampussandberg/Serial-Monitor-Project/blob/master/Software/freertos-serial-monitor/src/application/background_task.c), [Header](https://github.com/hampussandberg/Serial-Monitor-Project/blob/master/Software/freertos-serial-monitor/include/application/background_task.h)  
+**FILES:** [Source](https://github.com/hampussandberg/HexConnect/blob/master/Software/freertos-serial-monitor/src/application/background_task.c), [Header](https://github.com/hampussandberg/HexConnect/blob/master/Software/freertos-serial-monitor/include/application/background_task.h)  
 In this task we take care of things that aren't that important but still needs to be done. These are:
 - Blinking LED_0 to indicate that the program is actually running
 - Getting the temperature from the internal sensor and display it on the LCD
@@ -50,16 +50,16 @@ The background task should also take care of reading the real time clock (RTC) o
 ***
 
 ### lcd_task
-**FILES:** [Source](https://github.com/hampussandberg/Serial-Monitor-Project/blob/master/Software/freertos-serial-monitor/src/application/lcd_task.c), [Header](https://github.com/hampussandberg/Serial-Monitor-Project/blob/master/Software/freertos-serial-monitor/include/application/lcd_task.h)  
+**FILES:** [Source](https://github.com/hampussandberg/HexConnect/blob/master/Software/freertos-serial-monitor/src/application/lcd_task.c), [Header](https://github.com/hampussandberg/HexConnect/blob/master/Software/freertos-serial-monitor/include/application/lcd_task.h)  
 The lcd_task is responsible of talking to the LCD and it should be the only task that does this. If some other task wants to display something on the LCD they have send a message to this task which in turn will take care of each message one after the other. By doing so we avoid multiple tasks trying to access the LCD data interface at the same time and we get a central point the program where all data to the display is going through.  
 
-Messages that can be sent to the lcd_task are described [here](https://github.com/hampussandberg/Serial-Monitor-Project/wiki/LCD-Task-Messages).  
+Messages that can be sent to the lcd_task are described [here](https://github.com/hampussandberg/HexConnect/wiki/LCD-Task-Messages).  
 
 ***
 
 ### can1_task, can2_task
-**FILES CAN1:** [Source](https://github.com/hampussandberg/Serial-Monitor-Project/blob/master/Software/freertos-serial-monitor/src/application/can1_task.c), [Header](https://github.com/hampussandberg/Serial-Monitor-Project/blob/master/Software/freertos-serial-monitor/include/application/can1_task.h)  
-**FILES CAN2:** [Source](https://github.com/hampussandberg/Serial-Monitor-Project/blob/master/Software/freertos-serial-monitor/src/application/can2_task.c), [Header](https://github.com/hampussandberg/Serial-Monitor-Project/blob/master/Software/freertos-serial-monitor/include/application/can2_task.h)  
+**FILES CAN1:** [Source](https://github.com/hampussandberg/HexConnect/blob/master/Software/freertos-serial-monitor/src/application/can1_task.c), [Header](https://github.com/hampussandberg/HexConnect/blob/master/Software/freertos-serial-monitor/include/application/can1_task.h)  
+**FILES CAN2:** [Source](https://github.com/hampussandberg/HexConnect/blob/master/Software/freertos-serial-monitor/src/application/can2_task.c), [Header](https://github.com/hampussandberg/HexConnect/blob/master/Software/freertos-serial-monitor/include/application/can2_task.h)  
 
 **Bit rate calculation:**
 From [this site](http://www.bittiming.can-wiki.info/) you can find information and suggestions on how to setup the bit rate for the can peripheral. They also reference a document from Bosch found [here](http://www.bosch-semiconductors.de/media/pdf_1/canliteratur/cia99paper.pdf) with an in depth look at the timing.
@@ -69,19 +69,19 @@ From [this site](http://www.bittiming.can-wiki.info/) you can find information a
 ***
 
 ### uart1_task, uart2_task, rs232_task
-**FILES UART1:** [Source](https://github.com/hampussandberg/Serial-Monitor-Project/blob/master/Software/freertos-serial-monitor/src/application/uart1_task.c), [Header](https://github.com/hampussandberg/Serial-Monitor-Project/blob/master/Software/freertos-serial-monitor/include/application/uart1_task.h)  
-**FILES UART2:** [Source](https://github.com/hampussandberg/Serial-Monitor-Project/blob/master/Software/freertos-serial-monitor/src/application/uart2_task.c), [Header](https://github.com/hampussandberg/Serial-Monitor-Project/blob/master/Software/freertos-serial-monitor/include/application/uart2_task.h)  
-**FILES RS232:** [Source](https://github.com/hampussandberg/Serial-Monitor-Project/blob/master/Software/freertos-serial-monitor/src/application/rs232_task.c), [Header](https://github.com/hampussandberg/Serial-Monitor-Project/blob/master/Software/freertos-serial-monitor/include/application/rs232_task.h)  
+**FILES UART1:** [Source](https://github.com/hampussandberg/HexConnect/blob/master/Software/freertos-serial-monitor/src/application/uart1_task.c), [Header](https://github.com/hampussandberg/HexConnect/blob/master/Software/freertos-serial-monitor/include/application/uart1_task.h)  
+**FILES UART2:** [Source](https://github.com/hampussandberg/HexConnect/blob/master/Software/freertos-serial-monitor/src/application/uart2_task.c), [Header](https://github.com/hampussandberg/HexConnect/blob/master/Software/freertos-serial-monitor/include/application/uart2_task.h)  
+**FILES RS232:** [Source](https://github.com/hampussandberg/HexConnect/blob/master/Software/freertos-serial-monitor/src/application/rs232_task.c), [Header](https://github.com/hampussandberg/HexConnect/blob/master/Software/freertos-serial-monitor/include/application/rs232_task.h)  
 These three tasks have basically the same functionality.
 
 **Initialization:**  
-The first thing that happens in these tasks is that they create all FreeRTOS elements that are used and then they initialize the relays and setup the GPIOs for the UART. As mentioned in the [UART library](https://github.com/hampussandberg/Serial-Monitor-Project/blob/master/Software/freertos-serial-monitor/system/src/stm32f4-hal/stm32f4xx_hal_uart.c#L28) the pins should be set as alternate function with pull-ups. The UART peripheral is not initialized here but instead whenever the user decides to connect the channel and when they disconnect the peripheral is deinitialized.  
+The first thing that happens in these tasks is that they create all FreeRTOS elements that are used and then they initialize the relays and setup the GPIOs for the UART. As mentioned in the [UART library](https://github.com/hampussandberg/HexConnect/blob/master/Software/freertos-serial-monitor/system/src/stm32f4-hal/stm32f4xx_hal_uart.c#L28) the pins should be set as alternate function with pull-ups. The UART peripheral is not initialized here but instead whenever the user decides to connect the channel and when they disconnect the peripheral is deinitialized.  
 **IMPORTANT NOTE:** When setting up the UART make sure you are using the **UART** library not the **USART** library as I first did without noticing. They are two completely different modes you can run the UART in and if you by mistake choose the USART you might see some strange behavior when you actually want UART.
 
 **Input buffer:**  
 When one byte of data is received from the outside world this is saved into one of two buffers. The reason for having two buffers is that when one is used for writing the other can be used for reading and by reading I mean reading and saving to SPI FLASH. Once the data is there it can be read by other task whenever they feel like it.
 <p align="center">
-  <img src="https://github.com/hampussandberg/Serial-Monitor-Project/raw/master/Documentation/version-1/images/software/uart-input-buffer.png" alt="UART Input Buffer"/>
+  <img src="https://github.com/hampussandberg/HexConnect/raw/master/Documentation/version-1/images/software/uart-input-buffer.png" alt="UART Input Buffer"/>
 <br/>
 <em>UART Input Buffer</em>
 
@@ -91,8 +91,8 @@ The transmit function is protected with a semaphore to make sure only one task c
 ***
 
 ### gpio0_task, gpio1_task
-**FILES GPIO0:** [Source](https://github.com/hampussandberg/Serial-Monitor-Project/blob/master/Software/freertos-serial-monitor/src/application/gpio0_task.c), [Header](https://github.com/hampussandberg/Serial-Monitor-Project/blob/master/Software/freertos-serial-monitor/include/application/gpio0_task.h)  
-**FILES GPIO1:** [Source](https://github.com/hampussandberg/Serial-Monitor-Project/blob/master/Software/freertos-serial-monitor/src/application/gpio1_task.c), [Header](https://github.com/hampussandberg/Serial-Monitor-Project/blob/master/Software/freertos-serial-monitor/include/application/gpio1_task.h)  
+**FILES GPIO0:** [Source](https://github.com/hampussandberg/HexConnect/blob/master/Software/freertos-serial-monitor/src/application/gpio0_task.c), [Header](https://github.com/hampussandberg/HexConnect/blob/master/Software/freertos-serial-monitor/include/application/gpio0_task.h)  
+**FILES GPIO1:** [Source](https://github.com/hampussandberg/HexConnect/blob/master/Software/freertos-serial-monitor/src/application/gpio1_task.c), [Header](https://github.com/hampussandberg/HexConnect/blob/master/Software/freertos-serial-monitor/include/application/gpio1_task.h)  
 
 The two GPIO channels are identical in their behavior. There are three different modes the GPIO channel can be in:  
 **Output:** When set to output mode the user can select if the channel should be HIGH (3.3V) or LOW (~0V).  

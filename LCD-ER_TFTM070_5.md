@@ -5,22 +5,22 @@ I placed an order for one display on april 27 and received it on may 26 and it w
 ### Images
 Here are some images of the display I received:
 <p align="center">
-  <img src="https://github.com/hampussandberg/Serial-Monitor-Project/raw/master/Documentation/version-1/images/hardware/lcd/lcd-front.png" alt="Front of display"/>
+  <img src="https://github.com/hampussandberg/HexConnect/raw/master/Documentation/version-1/images/hardware/lcd/lcd-front.png" alt="Front of display"/>
 <br/>
 <em>Front of display</em>
 </p>
 <p align="center">
-  <img src="https://github.com/hampussandberg/Serial-Monitor-Project/raw/master/Documentation/version-1/images/hardware/lcd/lcd-back.png" alt="Back of display"/>
+  <img src="https://github.com/hampussandberg/HexConnect/raw/master/Documentation/version-1/images/hardware/lcd/lcd-back.png" alt="Back of display"/>
 <br/>
 <em>Back of display</em>
 </p>
 <p align="center">
-  <img src="https://github.com/hampussandberg/Serial-Monitor-Project/raw/master/Documentation/version-1/images/hardware/lcd/lcd-date.png" alt="Date code of display"/>
+  <img src="https://github.com/hampussandberg/HexConnect/raw/master/Documentation/version-1/images/hardware/lcd/lcd-date.png" alt="Date code of display"/>
 <br/>
 <em>Date code of display</em>
 </p>
 <p align="center">
-  <img src="https://github.com/hampussandberg/Serial-Monitor-Project/raw/master/Documentation/version-1/images/hardware/lcd/lcd-green.png" alt="It's alive!"/>
+  <img src="https://github.com/hampussandberg/HexConnect/raw/master/Documentation/version-1/images/hardware/lcd/lcd-green.png" alt="It's alive!"/>
 <br/>
 <em>It's alive!</em>
 </p>
@@ -91,7 +91,7 @@ Our parameters are: **DATAST = 3** and **ADDSET = 4**. Note that in AN2784 they 
 ### Understanding FSMC addressing
 Now that FSMC is setup the principle should be that by writing to a certain address on the MCU we are actually writing to the external memory (in this case the LCD). On page 1523 in figure 433 in the reference manual it shows the address to where we should write/read. They call that address **HADDR** and it consists of these parts:
 <p align="center">
-  <img src="https://github.com/hampussandberg/Serial-Monitor-Project/raw/master/Documentation/version-1/images/software/fsmc-haddr.png" alt="FSMC HADDR bit explanation"/>
+  <img src="https://github.com/hampussandberg/HexConnect/raw/master/Documentation/version-1/images/software/fsmc-haddr.png" alt="FSMC HADDR bit explanation"/>
 <br/>
 <em>FSMC HADDR bit explanation</em>
 </p>
@@ -110,7 +110,7 @@ This gives us two addresses we can use to communicate with the LCD:
 Datasheet for the controller can be found [here](http://www.buydisplay.com/download/ic/RA8875.pdf)
 ### Image
 <p align="center">
-  <img src="https://github.com/hampussandberg/Serial-Monitor-Project/raw/master/Documentation/version-1/images/hardware/lcd/lcd-ra8875.png" alt="RA8875 Controller on the LCD"/>
+  <img src="https://github.com/hampussandberg/HexConnect/raw/master/Documentation/version-1/images/hardware/lcd/lcd-ra8875.png" alt="RA8875 Controller on the LCD"/>
 <br/>
 <em>RA8875 Controller on the LCD</em>
 </p>
@@ -118,7 +118,7 @@ Datasheet for the controller can be found [here](http://www.buydisplay.com/downl
 ### Block Transfer Engine (BTE)
 The RA8875 controller have a block transfer engine which is used for sending blocks of data to be displayed. In the image below 800*480 = 384 000 16-bit values are sent over the parallell port using the BTE.
 <p align="center">
-  <img src="https://github.com/hampussandberg/Serial-Monitor-Project/raw/master/Documentation/version-1/images/hardware/lcd/lcd-bte-golden-gate.png" alt="Displaying an image using the BTE on RA8875"/>
+  <img src="https://github.com/hampussandberg/HexConnect/raw/master/Documentation/version-1/images/hardware/lcd/lcd-bte-golden-gate.png" alt="Displaying an image using the BTE on RA8875"/>
 <br/>
 <em>Displaying an image using the BTE on RA8875</em>
 </p>
@@ -128,7 +128,7 @@ The RA8875 controller have a block transfer engine which is used for sending blo
 The LCD module is using the FT5206 IC ([datasheet](http://www.buydisplay.com/download/ic/FT5206.pdf)) for the capacitive touch panel.
 ### Image
 <p align="center">
-  <img src="https://github.com/hampussandberg/Serial-Monitor-Project/raw/master/Documentation/version-1/images/hardware/lcd/lcd-ft5206.png" alt="FT5206 on the LCD"/>
+  <img src="https://github.com/hampussandberg/HexConnect/raw/master/Documentation/version-1/images/hardware/lcd/lcd-ft5206.png" alt="FT5206 on the LCD"/>
 <br/>
 <em>FT5206 on the LCD</em>
 </p>

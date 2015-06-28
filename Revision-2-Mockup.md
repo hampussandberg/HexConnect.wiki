@@ -8,14 +8,14 @@ I've started working on some mockups for the next revision of the Serial Monitor
 This is the solution I've come up with for the second revision of the Serial Monitor. The other solutions below are left for reference purpose.  
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/hampussandberg/Serial-Monitor-Project/master/Documentation/version-2/images/mockup-final-solution.png" alt="Final version"/>
+  <img src="https://raw.githubusercontent.com/hampussandberg/HexConnect/master/Documentation/version-2/images/mockup-final-solution.png" alt="Final version"/>
 <br/>
 <em>Final version</em>
 
 ## Mockups left for reference
 ### FPGA Solution 1
 <p align="center">
-  <img src="https://raw.githubusercontent.com/hampussandberg/Serial-Monitor-Project/master/Documentation/version-2/images/mockup-fpga-solution-1.jpg" alt="FPGA Mockup 1"/>
+  <img src="https://raw.githubusercontent.com/hampussandberg/HexConnect/master/Documentation/version-2/images/mockup-fpga-solution-1.jpg" alt="FPGA Mockup 1"/>
 <br/>
 <em>FPGA Mockup 1</em>
 
@@ -40,7 +40,7 @@ This is the solution I've come up with for the second revision of the Serial Mon
 
 ### FPGA Solution 2
 <p align="center">
-  <img src="https://raw.githubusercontent.com/hampussandberg/Serial-Monitor-Project/master/Documentation/version-2/images/mockup-fpga-solution-2.jpg" alt="FPGA Mockup 2"/>
+  <img src="https://raw.githubusercontent.com/hampussandberg/HexConnect/master/Documentation/version-2/images/mockup-fpga-solution-2.jpg" alt="FPGA Mockup 2"/>
 <br/>
 <em>FPGA Mockup 2</em>
 
@@ -62,7 +62,7 @@ This is the solution I've come up with for the second revision of the Serial Mon
 
 ### MCU Only Solution
 <p align="center">
-  <img src="https://raw.githubusercontent.com/hampussandberg/Serial-Monitor-Project/master/Documentation/version-2/images/mockup-mcu-solution.jpg" alt="MCU Only Mockup"/>
+  <img src="https://raw.githubusercontent.com/hampussandberg/HexConnect/master/Documentation/version-2/images/mockup-mcu-solution.jpg" alt="MCU Only Mockup"/>
 <br/>
 <em>MCU Only Mockup</em>
 

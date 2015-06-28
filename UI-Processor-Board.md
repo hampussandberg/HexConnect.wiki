@@ -23,19 +23,19 @@
 
 ### 3D Renderings
 <p align="center">
-<a href="https://raw.githubusercontent.com/hampussandberg/Serial-Monitor-Project/master/Documentation/version-2/images/ui-processor-board/top-3d.png"><img src="https://raw.githubusercontent.com/hampussandberg/Serial-Monitor-Project/master/Documentation/version-2/images/ui-processor-board/top-3d.png" alt="Top View"/></a>
+<a href="https://raw.githubusercontent.com/hampussandberg/HexConnect/master/Documentation/version-2/images/ui-processor-board/top-3d.png"><img src="https://raw.githubusercontent.com/hampussandberg/HexConnect/master/Documentation/version-2/images/ui-processor-board/top-3d.png" alt="Top View"/></a>
 <br/>
 <em>Top View</em>
 </p>
 
 <p align="center">
-<a href="https://raw.githubusercontent.com/hampussandberg/Serial-Monitor-Project/master/Documentation/version-2/images/ui-processor-board/bottom-3d.png"><img src="https://raw.githubusercontent.com/hampussandberg/Serial-Monitor-Project/master/Documentation/version-2/images/ui-processor-board/bottom-3d.png" alt="Bottom View"/></a>
+<a href="https://raw.githubusercontent.com/hampussandberg/HexConnect/master/Documentation/version-2/images/ui-processor-board/bottom-3d.png"><img src="https://raw.githubusercontent.com/hampussandberg/HexConnect/master/Documentation/version-2/images/ui-processor-board/bottom-3d.png" alt="Bottom View"/></a>
 <br/>
 <em>Bottom View</em>
 </p>
 
 ### Schematics
-Schematics can be found [here](https://github.com/hampussandberg/Serial-Monitor-Project/blob/master/Documentation/version-2/schematics/Serial%20Monitor%20UI%20Processor%20Board%20Project.PDF).
+Schematics can be found [here](https://github.com/hampussandberg/HexConnect/blob/master/Documentation/version-2/schematics/Serial%20Monitor%20UI%20Processor%20Board%20Project.PDF).
 
 ### MCU
 The MCU is a [STM32F429ZI](http://www.st.com/web/catalog/mmc/FM141/SC1169/SS1577/LN1806/PF255419) which is basically an ARM Cortex-M4 with some convenient graphics peripherals. Some key features are:
@@ -169,7 +169,7 @@ HS_USB_P | PB15
 
 
 ### SDRAM Memory
-A 64-Mbit SDRAM is used as a buffer for the LCD and as a buffer for the graphics. More information on how this is handled can be found on the [Simple GUI page](https://github.com/hampussandberg/Serial-Monitor-Project/wiki/Simple-GUI).  
+A 64-Mbit SDRAM is used as a buffer for the LCD and as a buffer for the graphics. More information on how this is handled can be found on the [Simple GUI page](https://github.com/hampussandberg/HexConnect/wiki/Simple-GUI).  
 **TODO:** Leave some memory for the user to store other things from the external flash for example.
 
 SDRAM | Signal Name | MCU

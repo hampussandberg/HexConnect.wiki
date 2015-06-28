@@ -29,19 +29,19 @@
 
 ### 3D Renderings
 <p align="center">
-<a href="https://raw.githubusercontent.com/hampussandberg/Serial-Monitor-Project/master/Documentation/version-2/images/data-processor-board/top-3d.png"><img src="https://raw.githubusercontent.com/hampussandberg/Serial-Monitor-Project/master/Documentation/version-2/images/data-processor-board/top-3d.png" alt="Top View"/></a>
+<a href="https://raw.githubusercontent.com/hampussandberg/HexConnect/master/Documentation/version-2/images/data-processor-board/top-3d.png"><img src="https://raw.githubusercontent.com/hampussandberg/HexConnect/master/Documentation/version-2/images/data-processor-board/top-3d.png" alt="Top View"/></a>
 <br/>
 <em>Top View</em>
 </p>
 
 <p align="center">
-<a href="https://raw.githubusercontent.com/hampussandberg/Serial-Monitor-Project/master/Documentation/version-2/images/data-processor-board/bottom-3d.png"><img src="https://raw.githubusercontent.com/hampussandberg/Serial-Monitor-Project/master/Documentation/version-2/images/data-processor-board/bottom-3d.png" alt="Bottom View"/></a>
+<a href="https://raw.githubusercontent.com/hampussandberg/HexConnect/master/Documentation/version-2/images/data-processor-board/bottom-3d.png"><img src="https://raw.githubusercontent.com/hampussandberg/HexConnect/master/Documentation/version-2/images/data-processor-board/bottom-3d.png" alt="Bottom View"/></a>
 <br/>
 <em>Bottom View</em>
 </p>
 
 ### Schematics
-Schematics can be found [here](https://github.com/hampussandberg/Serial-Monitor-Project/blob/master/Documentation/version-2/schematics/Serial%20Monitor%20Data%20Processor%20Board%20Project.PDF).
+Schematics can be found [here](https://github.com/hampussandberg/HexConnect/blob/master/Documentation/version-2/schematics/Serial%20Monitor%20Data%20Processor%20Board%20Project.PDF).
 
 ### Data Header
 The data header is used to communicate with the UI processor board. To avoid problems with ground loops and other nasty things the SPI signals coming from the UI processor is converted to LVDS signals that are available at the header. It has the following connections:
@@ -117,7 +117,7 @@ DIP_SW0 | M7
 DIP_SW1 | M8
 
 ### SDRAM Memory
-To store data there is a 64-Mbit SDRAM on the board, the same type that is used for the [UI Processor Board](https://github.com/hampussandberg/Serial-Monitor-Project/wiki/UI-Processor-Board) (to save cost). The data bus is 16-bit wide (D0-D15) and the address bus is 13bits (A0-A12) to support bigger SDRAMs.
+To store data there is a 64-Mbit SDRAM on the board, the same type that is used for the [UI Processor Board](https://github.com/hampussandberg/HexConnect/wiki/UI-Processor-Board) (to save cost). The data bus is 16-bit wide (D0-D15) and the address bus is 13bits (A0-A12) to support bigger SDRAMs.
 
 Connections:
 
@@ -168,7 +168,7 @@ nCEO -> use as regular IO
 
 
 ### A/D Converter
-Each I/O module has an ID pin that is just an analog voltage that the data processor has to read, more information can be found on the [module ids](https://github.com/hampussandberg/Serial-Monitor-Project/wiki/Module-IDs) page. This is done using a [ADC108S022](http://www.ti.com/product/adc108s022), 8 channel, 10-bit, 50-200ksps A/D converter. As speed is not important and the required resolution is actually 5-bits (32 different IDs) this A/D converter is good enough.
+Each I/O module has an ID pin that is just an analog voltage that the data processor has to read, more information can be found on the [module ids](https://github.com/hampussandberg/HexConnect/wiki/Module-IDs) page. This is done using a [ADC108S022](http://www.ti.com/product/adc108s022), 8 channel, 10-bit, 50-200ksps A/D converter. As speed is not important and the required resolution is actually 5-bits (32 different IDs) this A/D converter is good enough.
 
 Connections:
 

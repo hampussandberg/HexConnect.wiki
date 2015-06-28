@@ -1,29 +1,29 @@
 ### 3D Renderings
 <p align="center">
-<a href="https://raw.githubusercontent.com/hampussandberg/Serial-Monitor-Project/master/Documentation/version-2/images/connection-board/top-3d.png"><img src="https://raw.githubusercontent.com/hampussandberg/Serial-Monitor-Project/master/Documentation/version-2/images/connection-board/top-3d.png" alt="Top View"/></a>
+<a href="https://raw.githubusercontent.com/hampussandberg/HexConnect/master/Documentation/version-2/images/connection-board/top-3d.png"><img src="https://raw.githubusercontent.com/hampussandberg/HexConnect/master/Documentation/version-2/images/connection-board/top-3d.png" alt="Top View"/></a>
 <br/>
 <em>Top View</em>
 </p>
 
 <p align="center">
-<a href="https://raw.githubusercontent.com/hampussandberg/Serial-Monitor-Project/master/Documentation/version-2/images/connection-board/bottom-3d.png"><img src="https://raw.githubusercontent.com/hampussandberg/Serial-Monitor-Project/master/Documentation/version-2/images/connection-board/bottom-3d.png" alt="Bottom View"/></a>
+<a href="https://raw.githubusercontent.com/hampussandberg/HexConnect/master/Documentation/version-2/images/connection-board/bottom-3d.png"><img src="https://raw.githubusercontent.com/hampussandberg/HexConnect/master/Documentation/version-2/images/connection-board/bottom-3d.png" alt="Bottom View"/></a>
 <br/>
 <em>Bottom View</em>
 </p>
 
 ### Schematics
-Schematics can be found [here](https://github.com/hampussandberg/Serial-Monitor-Project/blob/master/Documentation/version-2/schematics/Serial%20Monitor%20Connection%20Board%20Project.PDF).
+Schematics can be found [here](https://github.com/hampussandberg/HexConnect/blob/master/Documentation/version-2/schematics/Serial%20Monitor%20Connection%20Board%20Project.PDF).
 
 ### Power
 One of the main task for the connection board is provide power to the other boards that are connected to it. There are two main input power sources:
 - 5V_USB/BATTERY
 - 5V_MODULE
 
-The user can choose to use either one of these. Onboard is also a [LTC4415](http://www.linear.com/product/LTC4415) which is a dual ideal diode, basically a circuit that makes it possible to have two input power sources connected to the same power rail. This chip takes care of switching between the two sources if both are connected at the same time, 5V_MODULE has highest priority. Information on which power source is active is sent to the [UI Processor Board](https://github.com/hampussandberg/Serial-Monitor-Project/wiki/UI-Processor-Board).
+The user can choose to use either one of these. Onboard is also a [LTC4415](http://www.linear.com/product/LTC4415) which is a dual ideal diode, basically a circuit that makes it possible to have two input power sources connected to the same power rail. This chip takes care of switching between the two sources if both are connected at the same time, 5V_MODULE has highest priority. Information on which power source is active is sent to the [UI Processor Board](https://github.com/hampussandberg/HexConnect/wiki/UI-Processor-Board).
 
 As the LTC4415 is a bit expensive it's also possible to skip this chip (don't populate it) and instead put a 0R resistor on R12 and R13. **IMPORTANT NOTE:** If the LTC4415 is not used and both R12 and R13 are mounted the user has to make sure **NOT** to connect both supplies at the same time, only one should be connected.
 
-Power to each of the six modules is controlled by [TPS22960](http://www.ti.com/product/tps22960) load switches. All switches are controlled by the [Data Processor Board](https://github.com/hampussandberg/Serial-Monitor-Project/wiki/Data-Processor-Board) trough a PCF8574 I/O expander.
+Power to each of the six modules is controlled by [TPS22960](http://www.ti.com/product/tps22960) load switches. All switches are controlled by the [Data Processor Board](https://github.com/hampussandberg/HexConnect/wiki/Data-Processor-Board) trough a PCF8574 I/O expander.
 
 A socket for a CR1220 battery is located under the UI Processor Board to provide power to the RTC when the external power is removed. This also has a small diode in series to protect against reverse polarity.
 
@@ -65,7 +65,7 @@ Header | Name
 This can be used to connect extra peripherals that need to communicate with the UI Processor in the future.
 
 ### Extra peripherals
-On the left side of the board, under the Data Processor there is an [AD5593R](http://www.analog.com/en/products/application-specific/industrial/ad-da-converter-combinations/ad5593r.html). This is an 8-channel, 12 bit ADC/DAC and it's connected to the [Data Processor Board](https://github.com/hampussandberg/Serial-Monitor-Project/wiki/Data-Processor-Board).
+On the left side of the board, under the Data Processor there is an [AD5593R](http://www.analog.com/en/products/application-specific/industrial/ad-da-converter-combinations/ad5593r.html). This is an 8-channel, 12 bit ADC/DAC and it's connected to the [Data Processor Board](https://github.com/hampussandberg/HexConnect/wiki/Data-Processor-Board).
 
 There is also a [MCP9808T](http://www.microchip.com/wwwproducts/Devices.aspx?dDocName=en556182) temperature sensor connected to the UI Processor Board.
 
