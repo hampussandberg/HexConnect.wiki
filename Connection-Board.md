@@ -72,6 +72,7 @@ On the left side of the board, under the Data Processor there is an [AD5593R](ht
 There is also a [MCP9808T](http://www.microchip.com/wwwproducts/Devices.aspx?dDocName=en556182) temperature sensor connected to the UI Processor Board.
 
 ### Mechanical
+The board is 4 layer, 180x100 mm. It has multiple mounting holes that can be used to secure it to a case.
 
 <p align="center">
 <a href="https://raw.githubusercontent.com/hampussandberg/HexConnect/master/Documentation/version-2/images/connection-board/mechanical-drawing.png"><img src="https://raw.githubusercontent.com/hampussandberg/HexConnect/master/Documentation/version-2/images/connection-board/mechanical-drawing.png" alt="Mechanical Drawing"/></a>
