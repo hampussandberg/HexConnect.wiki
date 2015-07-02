@@ -366,4 +366,8 @@ Header | Name
 ### Mechanical
 The board is 85x45 mm. It has three mounting holes that can be used to secure it to a case or another board.
 
-**TODO:** Mechanical drawing
+<p align="center">
+<a href="https://raw.githubusercontent.com/hampussandberg/HexConnect/master/Documentation/version-2/images/data-processor-board/mechanical-drawing.png"><img src="https://raw.githubusercontent.com/hampussandberg/HexConnect/master/Documentation/version-2/images/data-processor-board/mechanical-drawing.png" alt="Mechanical Drawing"/></a>
+<br/>
+<em>Mechanical Drawing</em>
+</p>
