@@ -41,3 +41,11 @@ The GPIO module can be used for any signal that is 3.3V/5V, i.e. UART serial cha
 ### Software Modes
 * GPIO
 * UART
+
+### Mechanical
+
+<p align="center">
+<a href="https://raw.githubusercontent.com/hampussandberg/HexConnect/master/Documentation/version-2/images/gpio-module/mechanical-drawing.png"><img src="https://raw.githubusercontent.com/hampussandberg/HexConnect/master/Documentation/version-2/images/gpio-module/mechanical-drawing.png" alt="Mechanical Drawing"/></a>
+<br/>
+<em>Mechanical Drawing</em>
+</p>
