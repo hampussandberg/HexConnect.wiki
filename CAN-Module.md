@@ -38,3 +38,12 @@ Schematics can be found [here](https://github.com/hampussandberg/HexConnect/blob
 
 ### Software Modes
 * CAN
+
+### Mechanical
+The board is 4 layer, 23.5x28 mm.
+
+<p align="center">
+<a href="https://raw.githubusercontent.com/hampussandberg/HexConnect/master/Documentation/version-2/images/can-module/mechanical-drawing.png"><img src="https://raw.githubusercontent.com/hampussandberg/HexConnect/master/Documentation/version-2/images/can-module/mechanical-drawing.png" alt="Mechanical Drawing"/></a>
+<br/>
+<em>Mechanical Drawing</em>
+</p>
