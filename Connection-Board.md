@@ -57,10 +57,12 @@ The I2C bus connected to the UI Processor is available on a 4-pin 2.54mm pitch h
 
 Header | Name
 --- | ---
-1 | PWR (can be set to 3.3V_UI or 5V using two jumpers)
+1 | PWR*
 2 | GND
 3 | SDA
 4 | SCL
+
+\* PWR can be set to 3.3V_UI or 5V using two jumpers
 
 This can be used to connect extra peripherals that need to communicate with the UI Processor in the future.
 
