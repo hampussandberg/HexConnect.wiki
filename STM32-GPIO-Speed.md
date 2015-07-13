@@ -1,5 +1,8 @@
+### Introduction
+The measurements were done on a STM32F429 Discovery Board using pin PG5 because that pin was close to a GND pin on the header.
 
-### 2 MHz
+### 2MHz
+The 
 <p align="center">
 <a href="https://raw.githubusercontent.com/hampussandberg/HexConnect/master/Documentation/version-2/images/stm32-gpio-speed-measurement/2MHz.png"><img src="https://raw.githubusercontent.com/hampussandberg/HexConnect/master/Documentation/version-2/images/stm32-gpio-speed-measurement/2MHz.png" alt="2MHz Rise Time"/></a>
 <br/>
