@@ -1,5 +1,5 @@
 ### Introduction
-The measurements were done on a STM32F429 Discovery Board using pin PG5 because that pin was close to a GND pin on the header. A Rigol DS1054Z was used to do the measurements.
+The measurements were done on a STM32F429 Discovery Board using pin PG5 because that pin was close to a GND pin on the header. It is using an external crystal of 8MHz and the PLL inside is set to output a 180MHz SYSCLK. A Rigol DS1054Z was used to do the measurements.
 
 ### 2MHz
 GPIO_Speed_2MHz (GPIO_Low_Speed):  
