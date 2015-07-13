@@ -36,6 +36,9 @@
 [LCD HY070CTP-HD](https://github.com/hampussandberg/HexConnect/wiki/LCD-HY070CTP-HD)  
 [LCD YL070MY01](https://github.com/hampussandberg/HexConnect/wiki/LCD-YL070MY01)  
 
+**Measurements:**  
+[STM32 GPIO Speed](https://github.com/hampussandberg/HexConnect/wiki/STM32-GPIO-Speed)  
+
 **Version 2:**  
 [Revision 2 Mockup](https://github.com/hampussandberg/HexConnect/wiki/Revision-2-Mockup)  
 [Module IDs](https://github.com/hampussandberg/HexConnect/wiki/Module-IDs)  
