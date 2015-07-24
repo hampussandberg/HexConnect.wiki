@@ -42,6 +42,7 @@
 **Version 2:**  
 [Revision 2 Mockup](https://github.com/hampussandberg/HexConnect/wiki/Revision-2-Mockup)  
 [Module IDs](https://github.com/hampussandberg/HexConnect/wiki/Module-IDs)  
+_Boards:_  
 [Connection Board](https://github.com/hampussandberg/HexConnect/wiki/Connection-Board)  
 [UI Processor Board](https://github.com/hampussandberg/HexConnect/wiki/UI-Processor-Board)  
 [Data Processor Board](https://github.com/hampussandberg/HexConnect/wiki/Data-Processor-Board)  
