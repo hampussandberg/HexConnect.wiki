@@ -1,4 +1,4 @@
-Four LVDS channels are used for communication between the FPGA on the Data Processor Board and the MCU on the UI Processor Board. This is in fact an SPI bus that it converted to LVDS in order to try minimize any EMC issues.
+Four LVDS channels are used for communication between the FPGA on the Data Processor Board and the MCU on the UI Processor Board. This is in fact an SPI bus that is converted to LVDS to try to minimize any EMC issues.
 
 ## VCCIO issue
 On page 6-12 (table 6-3) in the Cyclone IV handbook it says that the VCCIO level when using the LVDS interface should be 2.5V. Originally I had set all VCCIOs to 3.3V for simplicity but fortunately Quartus gave an error indicating that you could not mix 3.3V interface pins with LVDS pins.
