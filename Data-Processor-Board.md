@@ -1,7 +1,7 @@
 ## Index
 **[3D Renderings](#3d-renderings)**
 
-**[Schematics](#schematics)**
+**[Schematics & BOM](#schematics)**
 
 - [Data Header](#data-header)
 - [Power Header](#power-header)
@@ -40,8 +40,9 @@
 <em>Bottom View</em>
 </p>
 
-### Schematics
-Schematics can be found [here](https://github.com/hampussandberg/HexConnect/blob/master/Documentation/version-2/schematics/Serial%20Monitor%20Data%20Processor%20Board%20Project.PDF).
+### Schematics & BOM
+Schematics can be found [here](https://github.com/hampussandberg/HexConnect/blob/master/Documentation/version-2/schematics/Serial%20Monitor%20Data%20Processor%20Board%20Project.PDF).  
+The BOM can be found [here](https://github.com/hampussandberg/HexConnect/blob/master/Documentation/version-2/boms/Serial%20Monitor%20Data%20Processor%20Board%20Project%20BOM.txt).  
 
 ### Data Header
 The data header is used to communicate with the UI processor board. To avoid problems with ground loops and other nasty things the SPI signals coming from the UI processor is converted to LVDS signals that are available at the header. It has the following connections:
