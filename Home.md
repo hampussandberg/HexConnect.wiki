@@ -43,6 +43,8 @@ Inspiration was also taken from the oscilloscope I have, a [Rigol DS1052E](http:
 The first revision of the Serial Monitor has been a success and clearly demonstrated both positive and negative parts of the design that will be addressed in [revision 2](https://github.com/hampussandberg/HexConnect/wiki/Revision-2-Mockup) which is currently worked on.
 
 ## Updates
+**2015-08-12:** I have started to assemble some of the boards and discovered some errors in the connection board which meant I had to get some new ones made that I'm waiting for. The FPGA on the data processor board was a BGA device which is always scary to solder but after testing it seems like it was a success, all pins are connected where they should be. Now the focus will be on FPGA development and when the new connection board arrives everything can be put together.
+
 **2015-06-25:** Made some small changes to the UI, see the [GUI Mockup](https://github.com/hampussandberg/HexConnect/wiki/GUI-Mockup) page.
 
 **2015-06-01:** Ordered some PCBs for [GPIO Module](https://github.com/hampussandberg/HexConnect/wiki/GPIO-Module), [CAN Module](https://github.com/hampussandberg/HexConnect/wiki/CAN-Module) and [RS-232 Module](https://github.com/hampussandberg/HexConnect/wiki/RS-232-Module) from [OSH Park](https://oshpark.com/) today. This is the first time I've ordered 4-layer board from them so it will be interesting to see how they compare to the 2-layer boards.
