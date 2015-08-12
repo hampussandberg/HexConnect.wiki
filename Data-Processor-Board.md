@@ -1,7 +1,7 @@
 ## Index
 **[3D Renderings](#3d-renderings)**
 
-**[Schematics & BOM](#schematics)**
+**[Schematics & BOM](#schematics--bom)**
 
 - [Data Header](#data-header)
 - [Power Header](#power-header)
