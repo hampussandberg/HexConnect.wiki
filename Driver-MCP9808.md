@@ -1,4 +1,4 @@
 ## Introduction
-**FILES:** [Source](https://github.com/hampussandberg/HexConnect/blob/master/Software/freertos-serial-monitor/src/drivers/mcp9808.c), [Header](https://github.com/hampussandberg/HexConnect/blob/master/Software/freertos-serial-monitor/include/drivers/mcp9808.h)  
+**FILES:** [Source](https://github.com/hampussandberg/HexConnect/blob/master/Software/version-1/freertos-serial-monitor/src/drivers/mcp9808.c), [Header](https://github.com/hampussandberg/HexConnect/blob/master/Software/version-1/freertos-serial-monitor/include/drivers/mcp9808.h)  
 
 The MCP9808 is a digital temperature sensor that is mounted on the PCB to measure the ambient temperature. More information can be found on the manufacturers page [here](http://www.microchip.com/wwwproducts/Devices.aspx?dDocName=en556182). Adafruit also has a good tutorial on how to use this sensor [here](https://learn.adafruit.com/adafruit-mcp9808-precision-i2c-temperature-sensor-guide/overview). It uses I2C for communication and shares the bus with the [FT5206](https://github.com/hampussandberg/HexConnect/wiki/Driver-FT5206) but has a different address of **0x1F**.
