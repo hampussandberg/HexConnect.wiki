@@ -6,6 +6,11 @@
 
 ## Software  
 [--Link to files--](https://github.com/hampussandberg/HexConnect/tree/master/Software)  
+
+**Version 2:**  
+[ui-processor-rtos](https://github.com/hampussandberg/HexConnect/wiki/ui-processor-rtos)  
+
+**Version 1:**  
 [freertos-serial-monitor](https://github.com/hampussandberg/HexConnect/wiki/freertos-serial-monitor)  
 [freertos-serial-monitor lcd test](https://github.com/hampussandberg/HexConnect/wiki/freertos-serial-monitor-lcd-test)  
 
