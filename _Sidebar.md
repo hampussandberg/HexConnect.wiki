@@ -33,8 +33,6 @@
 [MCP9808](https://github.com/hampussandberg/HexConnect/wiki/Driver-MCP9808)  
 
 ## Hardware  
-[--Link to files--](https://github.com/hampussandberg/HexConnect/tree/master/Hardware)  
-
 **LCDs:**  
 [LCD ER-TFT070-4](https://github.com/hampussandberg/HexConnect/wiki/LCD-ER_TFT070_4)  
 [LCD ER-TFTM070-5](https://github.com/hampussandberg/HexConnect/wiki/LCD-ER_TFTM070_5)  
