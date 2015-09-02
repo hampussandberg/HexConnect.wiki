@@ -31,29 +31,17 @@ Bit7 | Bit6 | Bit5 | Bit4 | Bit3 | Bit2 | Bit1 | Bit0
 --- | --- | --- | --- | --- | --- | --- | ---
 x    | x    | x    | x    | x    | Ch[2] | Ch[1] | Ch[0]
 
-**0x20 - Enable Channel Output**  
+**0x20 - Channel Output**  
 Compatible modules: [GPIO Module](https://github.com/hampussandberg/HexConnect/wiki/GPIO-Module), [CAN Module](https://github.com/hampussandberg/HexConnect/wiki/CAN-Module), [RS-232 Module](https://github.com/hampussandberg/HexConnect/wiki/RS-232-Module)  
 Data byte:  
 
 Bit7 | Bit6 | Bit5 | Bit4 | Bit3 | Bit2 | Bit1 | Bit0
 --- | --- | --- | --- | --- | --- | --- | ---
-x    | x    | x    | x    | x    | Ch[2] | Ch[1] | Ch[0]
+res | res | res | Op[1] | Op[0] | Ch[2] | Ch[1] | Ch[0]
 
-**0x21 - Disable Channel Output**  
-Compatible modules: [GPIO Module](https://github.com/hampussandberg/HexConnect/wiki/GPIO-Module), [CAN Module](https://github.com/hampussandberg/HexConnect/wiki/CAN-Module), [RS-232 Module](https://github.com/hampussandberg/HexConnect/wiki/RS-232-Module)  
-Data byte:  
-
-Bit7 | Bit6 | Bit5 | Bit4 | Bit3 | Bit2 | Bit1 | Bit0
---- | --- | --- | --- | --- | --- | --- | ---
-x    | x    | x    | x    | x    | Ch[2] | Ch[1] | Ch[0]
-
-**0x22 - Get Channel Output**  
-Compatible modules: [GPIO Module](https://github.com/hampussandberg/HexConnect/wiki/GPIO-Module), [CAN Module](https://github.com/hampussandberg/HexConnect/wiki/CAN-Module), [RS-232 Module](https://github.com/hampussandberg/HexConnect/wiki/RS-232-Module)  
-Data byte:  
-
-Bit7 | Bit6 | Bit5 | Bit4 | Bit3 | Bit2 | Bit1 | Bit0
---- | --- | --- | --- | --- | --- | --- | ---
-x    | x    | x    | x    | x    | Ch[2] | Ch[1] | Ch[0]
+- Op 0x00 - Enable Output
+- Op 0x01 - Disable Output
+- Op 0x02 - Get Current Output
 
 **0x30 - Get Channel ID**  
 Compatible modules: All  
