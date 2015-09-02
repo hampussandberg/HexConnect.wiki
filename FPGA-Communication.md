@@ -1,4 +1,9 @@
-### General
+### Command Format
+Byte0 | Byte1 
+--- | --- 
+Command | Data
+
+### General Commands
 **0x10 - Enable Channel Power**  
 Compatible modules: All
 
