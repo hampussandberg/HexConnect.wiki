@@ -13,9 +13,13 @@ Bit7 | Bit6 | Bit5 | Bit4 | Bit3 | Bit2 | Bit1 | Bit0
 --- | --- | --- | --- | --- | --- | --- | ---
 res | res | res | Op[1] | Op[0] | Ch[2] | Ch[1] | Ch[0]
 
-- Op 0x0 - Get Current Power
-- Op 0x1 - Enable Power
-- Op 0x2 - Disable Power
+- Op=0x0 - Get Current Power
+- Op=0x1 - Enable Power
+- Op=0x2 - Disable Power
+
+- Ch=0x7 - All channels
+- Ch=0x0 - No channel
+- Ch=0x1-0x6 - Channel no 1 to 6
 
 
 **0x20 - Channel Output**  
@@ -26,9 +30,9 @@ Bit7 | Bit6 | Bit5 | Bit4 | Bit3 | Bit2 | Bit1 | Bit0
 --- | --- | --- | --- | --- | --- | --- | ---
 res | res | res | Op[1] | Op[0] | Ch[2] | Ch[1] | Ch[0]
 
-- Op 0x0 - Get Current Output
-- Op 0x1 - Enable Output
-- Op 0x2 - Disable Output
+- Op=0x0 - Get Current Output
+- Op=0x1 - Enable Output
+- Op=0x2 - Disable Output
 
 **0x30 - Get Channel ID**  
 Compatible modules: All  
