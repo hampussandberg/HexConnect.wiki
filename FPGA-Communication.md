@@ -28,7 +28,7 @@ _Channel (Ch[2:0]):_
 
 ***
 
-**0x20 - Channel Output**  
+**0x11 - Channel Output**  
 Compatible modules: [GPIO Module](https://github.com/hampussandberg/HexConnect/wiki/GPIO-Module), [CAN Module](https://github.com/hampussandberg/HexConnect/wiki/CAN-Module), [RS-232 Module](https://github.com/hampussandberg/HexConnect/wiki/RS-232-Module)  
 Data byte:  
 
@@ -49,7 +49,7 @@ _Channel (Ch[2:0]):_
 
 ***
 
-**0x30 - Channel ID**  
+**0x12 - Channel ID**  
 Compatible modules: All  
 Data byte:  
 
@@ -70,7 +70,7 @@ _Channel (Ch[2:0]):_
 
 ***
 
-**0x40 - Channel Direction**  
+**0x13 - Channel Direction**  
 Compatible modules: [GPIO Module](https://github.com/hampussandberg/HexConnect/wiki/GPIO-Module), [RS-232 Module](https://github.com/hampussandberg/HexConnect/wiki/RS-232-Module)  
 Data byte:  
 
@@ -96,11 +96,7 @@ _Channel (Ch[2:0]):_
 ***
 
 ### CAN Module Specifics
-**Enable Termination**  
-
-**Disable Termination**  
-
-**Get Termination**  
+**Termination**
 
 ### GPIO Module Specifics
 
