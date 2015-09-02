@@ -1,16 +1,22 @@
-## General
-### Enable Channel Power
+### General
+**Enable Channel Power**
 
-### Disable Channel Power
+**Disable Channel Power**
 
-### Enable Channel Output
+**Get Channel Power**
 
-### Disable Channel Output
+**Enable Channel Output**
 
-### Read Channel ID
+**Disable Channel Output**
 
-## CAN Module Specifics
+**Get Channel Output**
 
-## GPIO Module Specifics
+**Get Channel ID**
 
-## RS-232 Module Specifics
+### CAN Module Specifics
+
+### GPIO Module Specifics
+**Set Channel Direction**
+**Get Channel Direction**
+
+### RS-232 Module Specifics
