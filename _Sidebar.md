@@ -58,6 +58,7 @@ _Modules:_
 [Future Module Ideas](https://github.com/hampussandberg/HexConnect/wiki/Future-Module-Ideas)  
 _FPGA:_  
 [FPGA Main Blocks](https://github.com/hampussandberg/HexConnect/wiki/FPGA-Main-Blocks)  
+[FPGA Communication](https://github.com/hampussandberg/HexConnect/wiki/FPGA-Communication)  
 [FPGA UART](https://github.com/hampussandberg/HexConnect/wiki/FPGA-UART)  
 [FPGA GPIO](https://github.com/hampussandberg/HexConnect/wiki/FPGA-GPIO)  
 [FPGA Timestamp](https://github.com/hampussandberg/HexConnect/wiki/FPGA-Timestamp)  
