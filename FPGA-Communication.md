@@ -13,6 +13,12 @@
 
 **Get Channel ID**
 
+**Set Channel Direction**
+Compatible modules: [GPIO Module](https://github.com/hampussandberg/HexConnect/wiki/GPIO-Module), [RS-232 Module](https://github.com/hampussandberg/HexConnect/wiki/RS-232-Module)
+
+**Get Channel Direction**
+Compatible modules: [GPIO Module](https://github.com/hampussandberg/HexConnect/wiki/GPIO-Module), [RS-232 Module](https://github.com/hampussandberg/HexConnect/wiki/RS-232-Module)
+
 ### CAN Module Specifics
 **Enable Termination**
 
@@ -26,7 +32,3 @@
 **Get Channel Direction**
 
 ### RS-232 Module Specifics
-**Set Channel Direction**
-
-**Get Channel Direction**
-
