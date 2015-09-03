@@ -33,11 +33,12 @@
 [MCP9808](https://github.com/hampussandberg/HexConnect/wiki/Driver-MCP9808)  
 
 ## Hardware  
-**LCDs:**  
+**LCD:**  
 [LCD ER-TFT070-4](https://github.com/hampussandberg/HexConnect/wiki/LCD-ER_TFT070_4)  
 [LCD ER-TFTM070-5](https://github.com/hampussandberg/HexConnect/wiki/LCD-ER_TFTM070_5)  
 [LCD HY070CTP-HD](https://github.com/hampussandberg/HexConnect/wiki/LCD-HY070CTP-HD)  
 [LCD YL070MY01](https://github.com/hampussandberg/HexConnect/wiki/LCD-YL070MY01)  
+[Touch Controller](https://github.com/hampussandberg/HexConnect/wiki/Touch-Controller)  
 
 **Measurements:**  
 [STM32 GPIO Speed](https://github.com/hampussandberg/HexConnect/wiki/STM32-GPIO-Speed)  
