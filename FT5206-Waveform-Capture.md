@@ -1,6 +1,8 @@
 ## FT5206 Waveform Capture
 In the following waveform captures channel 1 (yellow) is connected to _RX1_ of the FT5206 and channel 2 (blue) is connected to _TX15_. Note that the captured waveforms are a bit noisy, probably because of the test setup where ~50mm wires were soldered to the connector of the touch panel. Using a ground spring and probing directly on the contact would result in a better waveform but the functional behavior is still visible here.
 
+Note that the waveforms shown here are from one of the many firmwares the FT5206 can be running. This is using a binary filed called "ft5206-sc3037-800X480.bin".
+
 ***
 
 ### No Touch:
@@ -43,4 +45,15 @@ Same as before but now touching column 13 instead.
 <a href="https://raw.githubusercontent.com/hampussandberg/HexConnect/master/Documentation/version-2/images/ft5206-waveform-capture/4-touch-column-13-row-1.png"><img src="https://raw.githubusercontent.com/hampussandberg/HexConnect/master/Documentation/version-2/images/ft5206-waveform-capture/4-touch-column-13-row-1.png" alt="Touch On Column 13, Row 1"/></a>
 <br/>
 <em>Touch On Column 13, Row 1</em>
+</p>
+
+***
+
+### TX15 Active Period
+This waveform shows the period where _TX15_ is active. The signal is toggling 34 times between 0 and ~5.8V. This indicates that there is some kind of boost circuitry inside the chip as the power supply is only 3.3V.
+
+<p align="center">
+<a href="https://raw.githubusercontent.com/hampussandberg/HexConnect/master/Documentation/version-2/images/ft5206-waveform-capture/5-tx15-active.png"><img src="https://raw.githubusercontent.com/hampussandberg/HexConnect/master/Documentation/version-2/images/ft5206-waveform-capture/5-tx15-active.png" alt="TX15 Active"/></a>
+<br/>
+<em>TX15 Active</em>
 </p>
