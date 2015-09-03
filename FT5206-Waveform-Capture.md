@@ -11,3 +11,14 @@ In this capture we can see that the value _RX1_ is the same during the period wh
 <br/>
 <em>No Touch</em>
 </p>
+
+***
+
+### Touch On Column 15, Row 1
+The voltage level of _RX1_ is dropping here as the touching finger is interfering with the electric field between _TX15_ and _RX1_.
+
+<p align="center">
+<a href="https://raw.githubusercontent.com/hampussandberg/HexConnect/master/Documentation/version-2/images/ft5206-waveform-capture/2-touch-column-15-row-1.png"><img src="https://raw.githubusercontent.com/hampussandberg/HexConnect/master/Documentation/version-2/images/ft5206-waveform-capture/2-touch-column-15-row-1.png" alt="Touch On Column 15, Row 1"/></a>
+<br/>
+<em>Touch On Column 15, Row 1</em>
+</p>
