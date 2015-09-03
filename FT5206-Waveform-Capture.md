@@ -83,3 +83,19 @@ The controller stays in the active mode for 10s after the touch is removed as ca
 <em>Time to idle</em>
 </p>
 
+***
+
+### Multitouch
+Because there is 9 separate row signals that can be read at the same time and 15 columns that are scanned it is possible to detect multiple fingers. In the waveforms below _RX6_ is shown as purple. The first shows with no touch and the second shows one finger touching (column 15, row 1) and another touching (column 13, row 6). To separate between which finger is which there has to be some clever algorithm.
+
+<p align="center">
+<a href="https://raw.githubusercontent.com/hampussandberg/HexConnect/master/Documentation/version-2/images/ft5206-waveform-capture/9-rx6-rx1-tx15-no-touch.png"><img src="https://raw.githubusercontent.com/hampussandberg/HexConnect/master/Documentation/version-2/images/ft5206-waveform-capture/9-rx6-rx1-tx15-no-touch.png" alt="RX6, RX1, TX15 - No touch"/></a>
+<br/>
+<em>RX6, RX1, TX15 - No touch</em>
+</p>
+
+<p align="center">
+<a href="https://raw.githubusercontent.com/hampussandberg/HexConnect/master/Documentation/version-2/images/ft5206-waveform-capture/10-rx6-rx1-tx15-dual-touch.png"><img src="https://raw.githubusercontent.com/hampussandberg/HexConnect/master/Documentation/version-2/images/ft5206-waveform-capture/10-rx6-rx1-tx15-dual-touch.png" alt="RX6, RX1, TX15 - Dual touch"/></a>
+<br/>
+<em>RX6, RX1, TX15 - Dual touch</em>
+</p>
