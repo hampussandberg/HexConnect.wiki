@@ -29,7 +29,7 @@ The voltage level of _RX1_ is dropping here as the touching finger is interferin
 Similarly, when touch column 14 the part before _TX15_ is active is affected. This is where _TX14_ is active -> column 14.
 
 <p align="center">
-<a href="https://raw.githubusercontent.com/hampussandberg/HexConnect/master/Documentation/version-2/images/ft5206-waveform-capture/2-touch-column-14-row-1.png"><img src="https://raw.githubusercontent.com/hampussandberg/HexConnect/master/Documentation/version-2/images/ft5206-waveform-capture/2-touch-column-14-row-1.png" alt="Touch On Column 14, Row 1"/></a>
+<a href="https://raw.githubusercontent.com/hampussandberg/HexConnect/master/Documentation/version-2/images/ft5206-waveform-capture/3-touch-column-14-row-1.png"><img src="https://raw.githubusercontent.com/hampussandberg/HexConnect/master/Documentation/version-2/images/ft5206-waveform-capture/3-touch-column-14-row-1.png" alt="Touch On Column 14, Row 1"/></a>
 <br/>
 <em>Touch On Column 14, Row 1</em>
 </p>
