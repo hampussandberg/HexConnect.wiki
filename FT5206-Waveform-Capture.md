@@ -57,3 +57,29 @@ This waveform shows the period where _TX15_ is active. The signal is toggling 34
 <br/>
 <em>TX15 Active</em>
 </p>
+
+***
+
+### Active & Idle Mode
+While testing I noticed that the controller is run in two modes. When a touch is present it samples the row more often than during the idle period. During idle the duty cycle was around 13% while when a touch was present it increased to 44%.
+
+The controller stays in the active mode for 10s after the touch is removed as can be seen in the last waveform.
+
+<p align="center">
+<a href="https://raw.githubusercontent.com/hampussandberg/HexConnect/master/Documentation/version-2/images/ft5206-waveform-capture/6-no-touch-idle.png"><img src="https://raw.githubusercontent.com/hampussandberg/HexConnect/master/Documentation/version-2/images/ft5206-waveform-capture/6-no-touch-idle.png" alt="Idle Mode"/></a>
+<br/>
+<em>Idle Mode</em>
+</p>
+
+<p align="center">
+<a href="https://raw.githubusercontent.com/hampussandberg/HexConnect/master/Documentation/version-2/images/ft5206-waveform-capture/7-touch-active.png"><img src="https://raw.githubusercontent.com/hampussandberg/HexConnect/master/Documentation/version-2/images/ft5206-waveform-capture/7-touch-active.png" alt="Active Mode"/></a>
+<br/>
+<em>Active Mode</em>
+</p>
+
+<p align="center">
+<a href="https://raw.githubusercontent.com/hampussandberg/HexConnect/master/Documentation/version-2/images/ft5206-waveform-capture/8-time-active-to-idle.png"><img src="https://raw.githubusercontent.com/hampussandberg/HexConnect/master/Documentation/version-2/images/ft5206-waveform-capture/8-time-active-to-idle.png" alt="Time to idle"/></a>
+<br/>
+<em>Time to idle</em>
+</p>
+
