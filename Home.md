@@ -43,6 +43,8 @@ Inspiration was also taken from the oscilloscope I have, a [Rigol DS1052E](http:
 The first revision of the Serial Monitor has been a success and clearly demonstrated both positive and negative parts of the design that will be addressed in [revision 2](https://github.com/hampussandberg/HexConnect/wiki/Revision-2-Mockup) which is currently worked on.
 
 ## Updates
+**2015-09-03:** I have had some struggles with the touch controller for a couple of days now. More information about it can be found on the [Touch Controller](https://github.com/hampussandberg/HexConnect/wiki/Touch-Controller) page.
+
 **2015-08-25:** Note for future reference. The SDRAM controller on STM32F429 has two banks called 1 and 2. The different pins for these are called SDCKE0/SDCKE1 and SDNE0/SDNE1. Note that bank 1 maps to pins marked with 0 and bank 2 maps to pins marked with 1.
 
 **2015-08-15:** As I will be writing most of the new software from scratch I've decided to update my software development tools. I'm using Eclipse together with [GNU ARM Eclipse](http://gnuarmeclipse.livius.net/blog/), great pieces of software that I highly recommend for anyone interested in developing for STM32.
