@@ -61,7 +61,7 @@ This waveform shows the period where _TX15_ is active. The signal is toggling 34
 ***
 
 ### Active & Idle Mode
-While testing I noticed that the controller is run in two modes. When a touch is present it samples the row more often than during the idle period. During idle the duty cycle was around 13% while when a touch was present it increased to 44%.
+While testing I noticed that the controller is switching between two different modes. When a touch is present it samples the rows more often than during the idle period. During idle the duty cycle is around 13% and when a touch is present it increases to 44%.
 
 The controller stays in the active mode for 10s after the touch is removed as can be seen in the last waveform.
 
