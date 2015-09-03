@@ -33,3 +33,14 @@ Similarly, when touch column 14 the part before _TX15_ is active is affected. Th
 <br/>
 <em>Touch On Column 14, Row 1</em>
 </p>
+
+***
+
+### Touch On Column 13, Row 1
+Same as before but now touching column 13 instead.
+
+<p align="center">
+<a href="https://raw.githubusercontent.com/hampussandberg/HexConnect/master/Documentation/version-2/images/ft5206-waveform-capture/4-touch-column-13-row-1.png"><img src="https://raw.githubusercontent.com/hampussandberg/HexConnect/master/Documentation/version-2/images/ft5206-waveform-capture/4-touch-column-13-row-1.png" alt="Touch On Column 13, Row 1"/></a>
+<br/>
+<em>Touch On Column 13, Row 1</em>
+</p>
