@@ -8,4 +8,8 @@ A temporary solution was for the seller to desolder some chips they had already 
 ### Moving to Microchip Touch Controllers
 As the documentation for the FT5206 is awful and incomplete I started looking for a replacement for it. At the time being there's not many available that "ordinary" people can buy, i.e. with datasheets available and for sale at Mouser/DigiKey etc.
 
-I did found a controller from Microchip called [MTCH6301](http://www.microchip.com/wwwproducts/Devices.aspx?dDocName=en559101&utm_source=&utm_medium=MicroSolutions&utm_term=&utm_content=HMID&utm_campaign=MTCH6301) which basically is a renamed PIC microcontroller running a firmware they have developed from the looks of it. 
+I did found a controller from Microchip called [MTCH6301](http://www.microchip.com/wwwproducts/Devices.aspx?dDocName=en559101&utm_source=&utm_medium=MicroSolutions&utm_term=&utm_content=HMID&utm_campaign=MTCH6301) which basically is a renamed PIC microcontroller running a firmware they have developed from the looks of it. I have designed a PCB for it so that I can test it together with the [ER-TPC070-3](http://www.buydisplay.com/default/7-capacitive-touch-screen-panel) that I have. Hopefully this controller will work with this touch panel and if that's the case I will be using it instead of FT5206 because the documentation is 100 times better.
+
+Microchip also has another touch controller called [MTCH6303](http://www.microchip.com/wwwproducts/Devices.aspx?product=MTCH6303#utm_medium=Press-Release&utm_term=MTCH6303_PR_6-29-15&utm_content=HMID&utm_campaign=MTCH6303) that has more features but is also more expensive and require more area on the PCB.
+
+Using these controllers instead might make it possible to explore using other touch panels than [ER-TPC070-3](http://www.buydisplay.com/default/7-capacitive-touch-screen-panel).
