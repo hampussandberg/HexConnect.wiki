@@ -42,6 +42,7 @@
 
 **Measurements:**  
 [STM32 GPIO Speed](https://github.com/hampussandberg/HexConnect/wiki/STM32-GPIO-Speed)  
+[FT5206 Waveform Capture](https://github.com/hampussandberg/HexConnect/wiki/FT5206-Waveform-Capture)  
 
 **Version 2:**  
 [Revision 2 Mockup](https://github.com/hampussandberg/HexConnect/wiki/Revision-2-Mockup)  
