@@ -8,7 +8,7 @@ Command | Data
 ***
 
 **0x10 - Channel Power**  
-Compatible modules: All  
+Compatible modules: All
 
 Description: Controls the input of the TPS22960 load switch connected to each module
 
