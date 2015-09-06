@@ -9,6 +9,9 @@ Command | Data
 
 **0x10 - Channel Power**  
 Compatible modules: All  
+
+Description: Controls the input of the TPS22960 load switch connected to each module
+
 Data byte:  
 
 Bit7 | Bit6 | Bit5 | Bit4 | Bit3 | Bit2 | Bit1 | Bit0
@@ -30,6 +33,9 @@ _Channel (Ch[2:0]):_
 
 **0x11 - Channel Output**  
 Compatible modules: [GPIO Module](https://github.com/hampussandberg/HexConnect/wiki/GPIO-Module), [CAN Module](https://github.com/hampussandberg/HexConnect/wiki/CAN-Module), [RS-232 Module](https://github.com/hampussandberg/HexConnect/wiki/RS-232-Module)  
+
+Description: Manages the output switch for the modules that has a relay on the outputs
+
 Data byte:  
 
 Bit7 | Bit6 | Bit5 | Bit4 | Bit3 | Bit2 | Bit1 | Bit0
@@ -51,6 +57,9 @@ _Channel (Ch[2:0]):_
 
 **0x12 - Channel ID**  
 Compatible modules: All  
+
+Description: Manages the channel ID of the modules
+
 Data byte:  
 
 Bit7 | Bit6 | Bit5 | Bit4 | Bit3 | Bit2 | Bit1 | Bit0
@@ -72,6 +81,9 @@ _Channel (Ch[2:0]):_
 
 **0x13 - Channel Direction**  
 Compatible modules: [GPIO Module](https://github.com/hampussandberg/HexConnect/wiki/GPIO-Module), [RS-232 Module](https://github.com/hampussandberg/HexConnect/wiki/RS-232-Module)  
+
+Description: Manages the direction of the data to and from the module
+
 Data byte:  
 
 Bit7 | Bit6 | Bit5 | Bit4 | Bit3 | Bit2 | Bit1 | Bit0
