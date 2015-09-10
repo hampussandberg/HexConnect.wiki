@@ -18,3 +18,5 @@ Page | Startaddress (Hex) | Content
 1440 | 0x0005A000 | FPGA Bit File 2 Header
 1441 | 0x0005A100 | FPGA Bit File 2 first page
 2878 | 0x000B3E00 | FPGA Bit File 2 last page
+- | - | -
+8192 | 0x00200000 | Last page on SPI Flash
