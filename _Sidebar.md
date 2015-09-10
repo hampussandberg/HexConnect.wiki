@@ -10,6 +10,7 @@
 **Version 2:**  
 [ui-processor-rtos](https://github.com/hampussandberg/HexConnect/wiki/ui-processor-rtos)  
 [fpga-config-mcu](https://github.com/hampussandberg/HexConnect/wiki/fpga-config-mcu)  
+[fpga-config-over-uart](https://github.com/hampussandberg/HexConnect/wiki/fpga-config-over-uart)  
 
 **Version 1:**  
 [freertos-serial-monitor](https://github.com/hampussandberg/HexConnect/wiki/freertos-serial-monitor)  
