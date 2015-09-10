@@ -7,9 +7,14 @@ The SPI Flash (S25FL116K0XMFI011) is organized in pages of 256 bytes each. This 
 
 A memory map of the SPI Flash can be seen below.
 
-Page | Address (Hex) | Content
+Page | Startaddress (Hex) | Content
 --- | --- | ---
 0 | 0x00000000 | _reserved_
+- | - | -
 1 | 0x00000100 | FPGA Bit File 1 Header
 2 | 0x00000100 | FPGA Bit File 1 first page
 1439 | 0x00059F00 | FPGA Bit File 1 last page
+- | - | -
+1440 | 0x0005A000 | FPGA Bit File 2 Header
+1441 | 0x0005A100 | FPGA Bit File 2 first page
+2878 | 0x000B3E00 | FPGA Bit File 2 last page
