@@ -43,7 +43,7 @@ Inspiration was also taken from the oscilloscope I have, a [Rigol DS1052E](http:
 The first revision of the Serial Monitor has been a success and clearly demonstrated both positive and negative parts of the design that will be addressed in [revision 2](https://github.com/hampussandberg/HexConnect/wiki/Revision-2-Mockup) which is currently worked on.
 
 ## Updates
-**2015-09-10:** A lot of work has been done on getting the FPGA configuration working. A python script ([fpga-config-over-uart](https://github.com/hampussandberg/HexConnect/wiki/fpga-config-over-uart)) makes it possible to send bit files over uart to the config MCU on the data processor board. This MCU writes this to the correct place in the SPI Flash and can then transfer this to the FPGA at startup and at any time a command to do it is received.
+**2015-09-10:** A lot of work has been done on getting the FPGA configuration working. A python script ([fpga-config-over-uart](https://github.com/hampussandberg/HexConnect/wiki/fpga-config-over-uart)) makes it possible to send bit files over uart to the config MCU on the data processor board. This MCU writes the bit file to the correct place in the SPI Flash and can then transfer it to the FPGA at startup whenever a command to do it is received.
 
 **2015-09-03:** I have had some struggles with the touch controller for a couple of days now. More information about it can be found on the [Touch Controller](https://github.com/hampussandberg/HexConnect/wiki/Touch-Controller) page. Some measurements I did on the FT5206 can be found [here](https://github.com/hampussandberg/HexConnect/wiki/FT5206-Waveform-Capture)
 
