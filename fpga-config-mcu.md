@@ -11,4 +11,5 @@ Page | Address (Hex) | Content
 --- | --- | ---
 0 | 0x00000000 | _reserved_
 1 | 0x00000100 | FPGA Bit File 1 Header
-2 - 1439 | 0x00000100 - 0x00059F00 | FPGA Bit File 1
+2 | 0x00000100 | FPGA Bit File 1 first page
+1439 | 0x00059F00 | FPGA Bit File 1 last page
