@@ -21,7 +21,7 @@ Block | Sector | Page | Startaddress (Hex) | Content
 1 | 16 | 256 | 0x00010000 | FPGA Bit File 1 Header
 1 | 16 | 257 | 0x00010100 | FPGA Bit File 1 Start
 - | - | - | - | -
-2 | 32 | 512 | 0x0005A000 | FPGA Bit File 2 Header
-2 | 32 | 513 | 0x0005A100 | FPGA Bit File 2 first Start
+2 | 32 | 512 | 0x00020000 | FPGA Bit File 2 Header
+2 | 32 | 513 | 0x00020100 | FPGA Bit File 2 first Start
 - | - | - | - | -
 31 | 511 | 8192 | 0x00200000 | Last page on SPI Flash
