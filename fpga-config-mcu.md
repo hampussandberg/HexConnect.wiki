@@ -38,10 +38,10 @@ The basic structure of a command is: ` [0xAA, 0xBB, 0xCC, (1 byte command), (2 b
 Value | Command | Data | Return Value
 --- | --- | --- | ---
 0x10 | SET FLASH WRITE ADDRESS | 4 bytes write address to save | None
-0x11 | GET_FLASH_WRITE_ADDRESS | None | 4 byte write address MSByte first
-0x20 | ERASE_FULL_FLASH | None | None
-0x21 | ERASE_SECTOR_IN_FLASH | 4 bytes address for sector to erase | None
-0x22 | ERASE_FPGA_BIT_FILE | 1 byte number of the bit file | None
-0x30 | WRITE_DATA_TO_FLASH | The data to write, 0 to 512 bytes | None
-0x40 | READ_DATA_FROM_FLASH | 4 bytes read address, 1 byte num of bytes to read | Data read
-0x50 | START_FPGA_CONFIG | 1 byte number of the bit file to config with | None
+0x11 | GET FLASH WRITE ADDRESS | None | 4 byte write address MSByte first
+0x20 | ERASE FULL FLASH | None | None
+0x21 | ERASE SECTOR IN FLASH | 4 bytes address for sector to erase | None
+0x22 | ERASE FPGA BIT FILE | 1 byte number of the bit file | None
+0x30 | WRITE DATA TO FLASH | The data to write, 0 to 512 bytes | None
+0x40 | READ DATA FROM FLASH | 4 bytes read address, 1 byte num of bytes to read | Data read
+0x50 | START FPGA CONFIG | 1 byte number of the bit file to config with | None
