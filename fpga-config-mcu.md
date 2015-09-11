@@ -37,12 +37,13 @@ The basic structure of a command is:
 ` [0xAA, 0xBB, 0xCC, (1 byte command), (2 byte data count), (data), (1 byte checksum)] `  
 Where 0xAA, 0xBB, 0xCC is a header to detect the start of a transmission
 
-Available commands:
-- 0x10: UART_COMM_COMMAND_SET_FLASH_WRITE_ADDRESS, Data = 4 bytes write address to save
-- 0x11: UART_COMM_COMMAND_GET_FLASH_WRITE_ADDRESS, Data = None, returns the 4 byte write address MSByte first
-- 0x20: UART_COMM_COMMAND_ERASE_FULL_FLASH, Data = None
-- 0x21: UART_COMM_COMMAND_ERASE_SECTOR_IN_FLASH, Data = 4 bytes address for sector to erase
-- 0x22: UART_COMM_COMMAND_ERASE_FPGA_BIT_FILE, Data = 1 byte number of the bit file
-- 0x30: UART_COMM_COMMAND_WRITE_DATA_TO_FLASH, Data = The data to write 0 to 255 bytes
-- 0x40: UART_COMM_COMMAND_READ_DATA_FROM_FLASH, Data = 4 bytes read address, 1 byte num of bytes to read, returns the data read
-- 0x50: UART_COMM_COMMAND_START_FPGA_CONFIG, Data = 1 byte number of the bit file to config with
+Value | Command | Data | Return Value
+--- | --- | --- | ---
+0x10 | UART_COMM_COMMAND_SET_FLASH_WRITE_ADDRESS | 4 bytes write address to save | None
+0x11 | UART_COMM_COMMAND_GET_FLASH_WRITE_ADDRESS | None | The 4 byte write address MSByte first
+0x20 | UART_COMM_COMMAND_ERASE_FULL_FLASH | None | None
+0x21 | UART_COMM_COMMAND_ERASE_SECTOR_IN_FLASH | 4 bytes address for sector to erase | None
+0x22 | UART_COMM_COMMAND_ERASE_FPGA_BIT_FILE | 1 byte number of the bit file | None
+0x30 | UART_COMM_COMMAND_WRITE_DATA_TO_FLASH | The data to write, 0 to 512 bytes | None
+0x40 | UART_COMM_COMMAND_READ_DATA_FROM_FLASH | 4 bytes read address, 1 byte num of bytes to read | The data read
+0x50 | UART_COMM_COMMAND_START_FPGA_CONFIG | 1 byte number of the bit file to config with | None
