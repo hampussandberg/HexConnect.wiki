@@ -33,7 +33,7 @@ Block | Sector | Page | Startaddress (Hex) | Content
 ### UART1 Communication
 The UART1 can be used to write bit files to the SPI Flash or to configure the FPGA. To make sure the communication is a bit more reliable there is a checksum byte at the end of a transmission.
 
-The basic structure of a command is: ` [0xAA, 0xBB, 0xCC, (1 byte command), (2 byte data count), (data), (1 byte checksum)] `. Where 0xAA, 0xBB, 0xCC is a header to detect the start of a transmission. The config MCU will either respond with an ACK (0xDD), a NACK (0xEE) or unknown command (0xDE).
+The basic structure of a command is: ` [0xAA, 0xBB, 0xCC, (1 byte command), (2 byte data count), (data), (1 byte checksum)] `. Where 0xAA, 0xBB, 0xCC is a header to detect the start of a transmission. The config MCU will either respond with an **ACK (0xDD)**, a **NACK (0xEE)** or **unknown command (0xDE)**.
 
 Value | Command | Data | Return Value
 --- | --- | --- | ---
