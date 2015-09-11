@@ -1,4 +1,4 @@
-**FILES: ** [fpga-config-mcu](https://github.com/hampussandberg/HexConnect/tree/master/Software/version-2/fpga-config-mcu)
+**FILES:** [fpga-config-mcu](https://github.com/hampussandberg/HexConnect/tree/master/Software/version-2/fpga-config-mcu)
 
 This software is running on the STM32F103C8 on the [Data Processor Board](https://github.com/hampussandberg/HexConnect/wiki/Data-Processor-Board).
 
