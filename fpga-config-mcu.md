@@ -30,10 +30,24 @@ Block | Sector | Page | Startaddress (Hex) | Content
 ### FPGA Bit File Header
 - Bit[0:3]: 32-bit number with the size of the bit file. This is checked before reading a bit file in memory to make sure it's a valid bit file.
 
+
+***
+
+
 ### UART1 Communication
-The UART1 can be used to write bit files to the SPI Flash or to configure the FPGA. To make sure the communication is a bit more reliable there is a checksum byte at the end of a transmission.
+The UART1 can be used to write bit files to the SPI Flash or to configure the FPGA.
+
+**Command Structure:**
 
 The basic structure of a command is: ` [0xAA, 0xBB, 0xCC, (1 byte command), (2 byte data count), (data), (1 byte checksum)] `. Where 0xAA, 0xBB, 0xCC is a header to detect the start of a transmission. The config MCU will either respond with an **ACK (0xDD)**, a **NACK (0xEE)** or **unknown command (0xDE)**.
+
+
+**Checksum:**
+
+To make sure the communication is a bit more reliable there is a checksum byte at the end of a transmission. It is calculated as XOR between all bytes in the message, i.e. ` 0xAA ^ 0xBB ^ 0xCC ^ (command) ^ (data count) ^ (data) `.
+
+
+**Available Commands:**
 
 Value | Command | Data | Return Value
 --- | --- | --- | ---
@@ -45,3 +59,13 @@ Value | Command | Data | Return Value
 0x30 | WRITE DATA TO FLASH | The data to write, 0 to 512 bytes | None
 0x40 | READ DATA FROM FLASH | 4 bytes read address, 1 byte num of bytes to read | Data read
 0x50 | START FPGA CONFIG | 1 byte number of the bit file to config with | None
+
+**Example commands:**  
+- Set write address to 0x00000000: ` AA BB CC 10 00 04 00 00 00 00 C9 `
+- Set write address to 0x11223344: ` AA BB CC 10 00 04 11 22 33 44 8D `
+- Get current write address: ` AA BB CC 11 CC `
+- Erase full flash: ` AA BB CC 20 FD `
+- Erase first sector at 0x00000000: ` AA BB CC 21 00 04 00 00 00 00 F8 `
+- Write "Hello World" to flash: ` AA BB CC 30 00 0B 48 65 6C 6C 6F 20 57 6F 72 6C 64 C6 `
+- Read 11 bytes from flash at address 0x00000000: ` AA BB CC 40 00 05 00 00 00 00 0B 93 `
+- Read 256 bytes from flash at address 0x00000000: ` AA BB CC 40 00 05 00 00 00 00 FF 67 `
