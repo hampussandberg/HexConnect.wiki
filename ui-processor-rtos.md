@@ -6,14 +6,15 @@ The SPI Flash (S25FL116K0XMFI011) has this memory organization:
 
 **This means 1 block = 16 sectors = 256 pages**
 
+The splash image is stored in the SPI Flash. This is ` 800*480*3 = 1152000 bytes `. This will take up ` 1152000/1024/64 = 17,578125 ≈ 18 blocks `, which is a big portion of the SPI Flash. A bigger memory can be installed if more data should be stored on it.
+
 A memory map of the SPI Flash can be seen below.
 
 Block | Sector | Page | Startaddress (Hex) | Content
 --- | --- | --- | --- | ---
 0 | 0 | 0 | 0x00000000 | _reserved_
 - | - | - | - | -
-6 | 96 | 1536 | 0x00060000 | FPGA Bit File 1 Header
-6 | 96 | 1537 | 0x00060100 | FPGA Bit File 1 Data Start
+14 | 224 | 3584 | 0x000E0000 | Splash image start
 - | - | - | - | -
 31 | 511 | 8192 | 0x00200000 | Last page on SPI Flash
 
