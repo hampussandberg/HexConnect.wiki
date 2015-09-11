@@ -44,7 +44,7 @@ The basic structure of a command is: ` [0xAA, 0xBB, 0xCC, (1 byte command), (2 b
 
 **Checksum:**
 
-To make sure the communication is a bit more reliable there is a checksum byte at the end of a transmission. It is calculated as XOR between all bytes in the message, i.e. ` 0xAA ^ 0xBB ^ 0xCC ^ (command) ^ (data count) ^ (data) `.
+To make sure the communication is a bit more reliable there is a checksum byte at the end of a transmission. It is calculated as a bytewise-XOR between all bytes in the message, i.e. ` 0xAA ^ 0xBB ^ 0xCC ^ (command) ^ (data count) ^ (data) `.
 
 
 **Available Commands:**
