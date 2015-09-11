@@ -1,3 +1,24 @@
+### SPI Flash Memory Map
+The SPI Flash (S25FL116K0XMFI011) has this memory organization:
+- 32 blocks with 64 kbytes in each
+- 512 sectors with 4 kbytes in each
+- 8192 pages with 256 bytes in each
+
+**This means 1 block = 16 sectors = 256 pages**
+
+A memory map of the SPI Flash can be seen below.
+
+Block | Sector | Page | Startaddress (Hex) | Content
+--- | --- | --- | --- | ---
+0 | 0 | 0 | 0x00000000 | _reserved_
+- | - | - | - | -
+6 | 96 | 1536 | 0x00060000 | FPGA Bit File 1 Header
+6 | 96 | 1537 | 0x00060100 | FPGA Bit File 1 Data Start
+- | - | - | - | -
+31 | 511 | 8192 | 0x00200000 | Last page on SPI Flash
+
+***
+
 ### HAL_TICK and FreeRTOS
 In the new HAL library there is a tick that has to be updated every ms but FreeRTOS "takes over" the SysTick. Therefore we have to add some code in **port.c** in the function _void xPortSysTickHandler( void )_. It should look something like this:
 ```c
