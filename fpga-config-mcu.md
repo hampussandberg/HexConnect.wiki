@@ -37,7 +37,7 @@ The basic structure of a command is: ` [0xAA, 0xBB, 0xCC, (1 byte command), (2 b
 
 Value | Command | Data | Return Value
 --- | --- | --- | ---
-0x10 | SET_FLASH_WRITE_ADDRESS | 4 bytes write address to save | None
+0x10 | SET FLASH WRITE ADDRESS | 4 bytes write address to save | None
 0x11 | GET_FLASH_WRITE_ADDRESS | None | 4 byte write address MSByte first
 0x20 | ERASE_FULL_FLASH | None | None
 0x21 | ERASE_SECTOR_IN_FLASH | 4 bytes address for sector to erase | None
