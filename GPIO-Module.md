@@ -23,14 +23,14 @@ The GPIO module can be used for any signal that is 3.3V/5V, i.e. UART serial cha
 * Two channels that can be set to TX/OUTPUT or RX/INPUT independently with CTRL pins
 
 ### Inputs
-* IN_A+: **OUT_A** - Outgoing data on channel A
-* IN_A-: **IN_A** - Incoming data on channel A
-* IN_B: **SWITCH** - a HIGH signal switches the output relay ON and connects the outputs to the connector
-* IN_C: **ID** - Used to set the module ID
-* IN_D+: **CTRL_B** - A HIGH signal sets channel B to an output and a LOW signal sets it to an input
-* IN_D-: **CTRL_A** - A HIGH signal sets channel A to an output and a LOW signal sets it to an input
-* IN_E+: **OUT_B** - Outgoing data on channel B
-* IN_E-: **IN_B** - Incoming data on channel B
+* IN_A: **OUT_A** - Outgoing data on channel A
+* IN_B: **IN_A** - Incoming data on channel A
+* IN_C: **SWITCH** - a HIGH signal switches the output relay ON and connects the outputs to the connector
+* IN_D: **ID** - Used to set the module ID
+* IN_E: **CTRL_B** - A HIGH signal sets channel B to an output and a LOW signal sets it to an input
+* IN_F: **CTRL_A** - A HIGH signal sets channel A to an output and a LOW signal sets it to an input
+* IN_G: **OUT_B** - Outgoing data on channel B
+* IN_H: **IN_B** - Incoming data on channel B
 
 ### Outputs
 * OUT_A: 5V isolated
