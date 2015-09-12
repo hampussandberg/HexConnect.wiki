@@ -99,7 +99,23 @@ _Channel (Ch[2:0]):_
 ***
 
 ### CAN Module Specifics
-**Termination**
+**0x30 - Termination**
+
+Description: Manages the switching of the termination resistor between CAN_HIGH and CAN_LOW
+
+Data byte:  
+
+Bit7 | Bit6 | Bit5 | Bit4 | Bit3 | Bit2 | Bit1 | Bit0
+--- | --- | --- | --- | --- | --- | --- | ---
+Op[1] | Op[0] | Ch6 | Ch5 | Ch4 | Ch3 | Ch2 | Ch1
+
+_Operation (Op[1:0]):_
+- Op=0x0: Get current termination
+- Op=0x1: Enable termination
+- Op=0x2: Disable termination
+- Op=0x3: reserved
+
+_Channel (Ch6 - Ch1):_ When a bit is set the operation will be performed for that channel
 
 ### GPIO Module Specifics
 
