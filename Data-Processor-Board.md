@@ -192,69 +192,69 @@ I2C_SCL | L10
 
 Connections:
 
-Header Pin | Name | FPGA
---- | --- | ---
-I/O_1-1 | I/O_1AB_P | T14
-I/O_1-2 | I/O_1AB_N | T15
-I/O_1-3 | I/O_1C | M10
-I/O_1-4 | ID_1 | -
-I/O_1-5 | I/O_1EF_P | R13
-I/O_1-6 | I/O_1EF_N | T13
-I/O_1-7 | I/O_1GH_P | R12
-I/O_1-8 | I/O_1GH_N | T12
-I/O_1-9 | 3.3V | -
-I/O_1-10 | GND | -
-I/O_1-11 | I/O_2AB_P | R11
-I/O_1-12 | I/O_2AB_N | T11
-I/O_1-13 | I/O_2C | M9
-I/O_1-14 | ID_2 | -
-I/O_1-15 | I/O_2EF_P | R10
-I/O_1-16 | I/O_2EF_N | T10
-I/O_1-17 | I/O_2GH_P | R9
-I/O_1-18 | I/O_2GH_N | T9
-I/O_1-19 | 3.3V | -
-I/O_1-20 | GND | -
-I/O_1-21 | I/O_3AB_P | R8
-I/O_1-22 | I/O_3AB_N | T8
-I/O_1-23 | I/O_3C | N9
-I/O_1-24 | ID_3 | -
-I/O_1-25 | I/O_3EF_P | N8
-I/O_1-26 | I/O_3EF_N | P8
-I/O_1-27 | I/O_3GH_P | R7
-I/O_1-28 | I/O_3GH_N | T7
-I/O_1-29 | 3.3V | -
-I/O_1-30 | GND | -
-- | - | -
-I/O_2-1 | I/O_4AB_P | D11
-I/O_2-2 | I/O_4AB_N | C11
-I/O_2-3 | I/O_4C | F11
-I/O_2-4 | ID_4 | -
-I/O_2-5 | I/O_4EF_P | E9
-I/O_2-6 | I/O_4EF_N | F10
-I/O_2-7 | I/O_4GH_P | B11
-I/O_2-8 | I/O_4GH_N | A11
-I/O_2-9 | 3.3V | -
-I/O_2-10 | GND | -
-I/O_2-11 | I/O_5AB_P | B10
-I/O_2-12 | I/O_5AB_N | A10
-I/O_2-13 | I/O_5C | C9
-I/O_2-14 | ID_5 | -
-I/O_2-15 | I/O_5EF_P | B9
-I/O_2-16 | I/O_5EF_N | A9
-I/O_2-17 | I/O_5GH_P | B8
-I/O_2-18 | I/O_5GH_N | A8
-I/O_2-19 | 3.3V | -
-I/O_2-20 | GND | -
-I/O_2-21 | I/O_6AB_P | D9
-I/O_2-22 | I/O_6AB_N | C8
-I/O_2-23 | I/O_6C | D8
-I/O_2-24 | ID_6 | -
-I/O_2-25 | I/O_6EF_P | B6
-I/O_2-26 | I/O_6EF_N | A6
-I/O_2-27 | I/O_6GH_P | D6
-I/O_2-28 | I/O_6GH_N | D5
-I/O_2-29 | 3.3V | -
-I/O_2-30 | GND | -
+Header Pin | Name | Module | FPGA
+--- | --- | --- | ---
+I/O_1-1 | I/O_1AB_P | 1-IN_A | T14
+I/O_1-2 | I/O_1AB_N | 1-IN_B |  T15
+I/O_1-3 | I/O_1C | 1-IN_C |  M10
+I/O_1-4 | ID_1 | 1-IN_D |   -
+I/O_1-5 | I/O_1EF_P | 1-IN_E |  R13
+I/O_1-6 | I/O_1EF_N | 1-IN_F |  T13
+I/O_1-7 | I/O_1GH_P | 1-IN_G |  R12
+I/O_1-8 | I/O_1GH_N | 1-IN_H |  T12
+I/O_1-9 | 3.3V | 1-IN_VLOGIC | -
+I/O_1-10 | GND | - | -
+I/O_1-11 | I/O_2AB_P | 2-IN_A | R11
+I/O_1-12 | I/O_2AB_N | 2-IN_B | T11
+I/O_1-13 | I/O_2C | 2-IN_C | M9
+I/O_1-14 | ID_2 | 2-IN_D | -
+I/O_1-15 | I/O_2EF_P | 2-IN_E | R10
+I/O_1-16 | I/O_2EF_N | 2-IN_F | T10
+I/O_1-17 | I/O_2GH_P | 2-IN_G | R9
+I/O_1-18 | I/O_2GH_N | 2-IN_H | T9
+I/O_1-19 | 3.3V | 2-IN_VLOGIC | -
+I/O_1-20 | GND | - | -
+I/O_1-21 | I/O_3AB_P | 3-IN_A |  R8
+I/O_1-22 | I/O_3AB_N | 3-IN_B | T8
+I/O_1-23 | I/O_3C | 3-IN_C | N9
+I/O_1-24 | ID_3 | 3-IN_D | -
+I/O_1-25 | I/O_3EF_P | 3-IN_E | N8
+I/O_1-26 | I/O_3EF_N | 3-IN_F | P8
+I/O_1-27 | I/O_3GH_P | 3-IN_G | R7
+I/O_1-28 | I/O_3GH_N | 3-IN_H | T7
+I/O_1-29 | 3.3V | 3-IN_VLOGIC | -
+I/O_1-30 | GND | - | -
+- | - | - | -
+I/O_2-1 | I/O_4AB_P | 4-IN_A | D11
+I/O_2-2 | I/O_4AB_N | 4-IN_B | C11
+I/O_2-3 | I/O_4C | 4-IN_C | F11
+I/O_2-4 | ID_4 | 4-IN_D | -
+I/O_2-5 | I/O_4EF_P | 4-IN_E | E9
+I/O_2-6 | I/O_4EF_N | 4-IN_F | F10
+I/O_2-7 | I/O_4GH_P | 4-IN_G | B11
+I/O_2-8 | I/O_4GH_N | 4-IN_H | A11
+I/O_2-9 | 3.3V | 4-IN_VLOGIC | -
+I/O_2-10 | GND | - | -
+I/O_2-11 | I/O_5AB_P | 5-IN_A | B10
+I/O_2-12 | I/O_5AB_N | 5-IN_B | A10
+I/O_2-13 | I/O_5C | 5-IN_C | C9
+I/O_2-14 | ID_5 | 5-IN_D | -
+I/O_2-15 | I/O_5EF_P | 5-IN_E | B9
+I/O_2-16 | I/O_5EF_N | 5-IN_F | A9
+I/O_2-17 | I/O_5GH_P | 5-IN_G | B8
+I/O_2-18 | I/O_5GH_N | 5-IN_H | A8
+I/O_2-19 | 3.3V | 5-IN_VLOGIC | -
+I/O_2-20 | GND | - | -
+I/O_2-21 | I/O_6AB_P | 6-IN_A | D9
+I/O_2-22 | I/O_6AB_N | 6-IN_B | C8
+I/O_2-23 | I/O_6C | 6-IN_C | D8
+I/O_2-24 | ID_6 | 6-IN_D | -
+I/O_2-25 | I/O_6EF_P | 6-IN_E | B6
+I/O_2-26 | I/O_6EF_N | 6-IN_F | A6
+I/O_2-27 | I/O_6GH_P | 6-IN_G | D6
+I/O_2-28 | I/O_6GH_N | 6-IN_H | D5
+I/O_2-29 | 3.3V | 6-IN_VLOGIC | -
+I/O_2-30 | GND | - | -
 
 
 ### Debug Header
