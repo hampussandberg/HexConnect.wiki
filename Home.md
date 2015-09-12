@@ -20,6 +20,12 @@ More info on the mockup below can be found on the [mockup page](https://github.c
 <em>3D Rendering of the hardware</em>
 </p>
 
+<p align="center">
+  <img src="https://raw.githubusercontent.com/hampussandberg/HexConnect/master/Documentation/version-2/images/2015-09-12-under-development.jpg" alt="Under Development"/>
+<br/>
+<em>Under Development</em>
+</p>
+
 ### Version 1.0:
 <p align="center">
   <img src="https://raw.githubusercontent.com/hampussandberg/HexConnect/master/Documentation/version-1/images/hardware/serial-monitor-case.jpg" alt="The serial monitor in its case"/>
