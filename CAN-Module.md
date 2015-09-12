@@ -21,14 +21,14 @@ Schematics can be found [here](https://github.com/hampussandberg/HexConnect/blob
 * Termination resistor can be connected with a SSR relay
 
 ### Inputs
-* IN_A+: _nc_
-* IN_A-: _nc_
-* IN_B: **SWITCH** - a HIGH signal switches the output relay ON and connects the outputs to the connector
-* IN_C: **ID** - Used to set the module ID
-* IN_D+: _nc_
-* IN_D-: **TERMINATION** - a HIGH signal enables the termination resistor between CAN High and CAN Low
-* IN_E+: **CAN_TX** - Non-isolated TX pin for the CAN transceiver
-* IN_E-: **CAN_RX** - Non-isolated RX pin for the CAN transceiver
+* IN_A: _nc_
+* IN_B: _nc_
+* IN_C: **SWITCH** - a HIGH signal switches the output relay ON and connects the outputs to the connector
+* IN_D: **ID** - Used to set the module ID
+* IN_E: _nc_
+* IN_F: **TERMINATION** - a HIGH signal enables the termination resistor between CAN High and CAN Low
+* IN_G: **CAN_TX** - Non-isolated TX pin for the CAN transceiver
+* IN_H: **CAN_RX** - Non-isolated RX pin for the CAN transceiver
 
 ### Outputs
 * OUT_A: 5V isolated
