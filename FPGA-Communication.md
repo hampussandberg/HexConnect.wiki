@@ -69,7 +69,7 @@ res | res | res | Op[1] | Op[0] | Ch[2] | Ch[1] | Ch[0]
 _Operation (Op[1:0]):_
 - Op=0x0: Get channel ID
 - Op=0x1: Update channel ID
-- Op=0x2: reserved
+- Op=0x2: Stop updating channel ID
 - Op=0x3: reserved
 
 _Channel (Ch[2:0]):_
