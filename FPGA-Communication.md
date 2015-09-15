@@ -8,7 +8,7 @@ Command | Data
 **0x00 - Status**  
 Description: Status of the data processor
 
-Data byte:  
+Return byte:  
 
 Bit7 | Bit6 | Bit5 | Bit4 | Bit3 | Bit2 | Bit1 | Bit0
 --- | --- | --- | --- | --- | --- | --- | ---
