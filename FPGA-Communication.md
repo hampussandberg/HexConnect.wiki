@@ -5,6 +5,17 @@ Command | Data
 
 ### General Commands
 
+**0x00 - Status**  
+Description: Status of the data processor
+
+Data byte:  
+
+Bit7 | Bit6 | Bit5 | Bit4 | Bit3 | Bit2 | Bit1 | Bit0
+--- | --- | --- | --- | --- | --- | --- | ---
+res | res | res | res | res | res | res | Ready
+
+_Ready:_ Set to 1 when the data processor is ready, otherwise 0
+
 ***
 
 **0x10 - Channel Power**  
