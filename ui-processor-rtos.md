@@ -20,6 +20,26 @@ Block | Sector | Page | Startaddress (Hex) | Content
 
 ***
 
+### I2C EEPROM Memory Map
+The I2C EEPROM is a 24LC256T with 256kbit = 32kByte capacity. It is divided into 512 pages with 64-byte in each.
+
+A memory map of the I2C EEPROM can be seen below.
+
+Page | Startaddress (Hex) | Content
+--- | --- | ---
+0 | 0x0000 | _reserved_
+- | - | -
+1 | 0x0040 | Channel Id 1
+1 | 0x0041 | Channel Id 2
+1 | 0x0042 | Channel Id 3
+1 | 0x0043 | Channel Id 4
+1 | 0x0044 | Channel Id 5
+1 | 0x0045 | Channel Id 6
+- | - | -
+511 | 0x7FC0 | Last page on I2C EEPROM
+
+***
+
 ### HAL_TICK and FreeRTOS
 In the new HAL library there is a tick that has to be updated every ms but FreeRTOS "takes over" the SysTick. Therefore we have to add some code in **port.c** in the function _void xPortSysTickHandler( void )_. It should look something like this:
 ```c
