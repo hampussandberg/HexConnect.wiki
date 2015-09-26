@@ -29,13 +29,9 @@ Page | Startaddress (Hex) | Content
 --- | --- | ---
 0 | 0x0000 | _reserved_
 - | - | -
-1 | 0x0040 | Channel Id 1
-1 | 0x0041 | Channel Id 2
-1 | 0x0042 | Channel Id 3
-1 | 0x0043 | Channel Id 4
-1 | 0x0044 | Channel Id 5
-1 | 0x0045 | Channel Id 6
-1 | 0x0046 | Buzzer Setting
+1 | 0x0040-0x0045 | Channel Id 1-6
+1 | 0x0046-0x004B | Channel Type 1-6
+1 | 0x004C | Buzzer Setting
 - | - | -
 511 | 0x7FC0 | Last page on I2C EEPROM
 
