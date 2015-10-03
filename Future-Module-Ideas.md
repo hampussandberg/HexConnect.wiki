@@ -6,3 +6,4 @@ Here are some ideas for modules that might be made in the future:
 - DAC
 - Function generator / DDS, [AD9834](http://www.analog.com/en/products/rf-microwave/direct-digital-synthesis-modulators/ad9834.html)
 - [µCurrent](http://www.eevblog.com/projects/ucurrent/)
+- Constant power/current/voltage supply (to test LEDs for example)
