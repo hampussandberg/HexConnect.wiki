@@ -40,6 +40,12 @@ _Operation (Op[1:0]):_
 
 _Channel (Ch6 - Ch1):_ When a bit is set the operation will be performed for that channel
 
+Return byte:  
+
+Bit7 | Bit6 | Bit5 | Bit4 | Bit3 | Bit2 | Bit1 | Bit0
+--- | --- | --- | --- | --- | --- | --- | ---
+0 | 0 | Ch6 | Ch5 | Ch4 | Ch3 | Ch2 | Ch1
+
 ***
 
 **0x11 - Channel Output**  
@@ -60,6 +66,12 @@ _Operation (Op[1:0]):_
 - Op=0x3: reserved
 
 _Channel (Ch6 - Ch1):_ When a bit is set the operation will be performed for that channel
+
+Return byte:  
+
+Bit7 | Bit6 | Bit5 | Bit4 | Bit3 | Bit2 | Bit1 | Bit0
+--- | --- | --- | --- | --- | --- | --- | ---
+0 | 0 | Ch6 | Ch5 | Ch4 | Ch3 | Ch2 | Ch1
 
 ***
 
@@ -138,6 +150,12 @@ _Operation (Op[1:0]):_
 - Op=0x3: reserved
 
 _Channel (Ch6 - Ch1):_ When a bit is set the operation will be performed for that channel
+
+Return byte:  
+
+Bit7 | Bit6 | Bit5 | Bit4 | Bit3 | Bit2 | Bit1 | Bit0
+--- | --- | --- | --- | --- | --- | --- | ---
+0 | 0 | Ch6 | Ch5 | Ch4 | Ch3 | Ch2 | Ch1
 
 ### GPIO Module Specifics
 
