@@ -1,7 +1,10 @@
 ### Command Format
-Byte0 | Byte1
---- | ---
-Command | Data
+To simplify the controller on the FPGA the command format below is used. This gives the FPGA the time it takes to transmit one byte to process the command and data.
+
+Byte: | 0 | 1 | 2 | 3
+--- | --- | --- | --- | ---
+MOSI: | Command | Data | 0x00 | 0x00
+MISO: | reserved | reserved | status | return byte
 
 ### General Commands
 
@@ -78,6 +81,12 @@ _Operation (Op[1:0]):_
 - Op=0x3: reserved
 
 _Channel (Ch6 - Ch1):_ When a bit is set the operation will be performed for that channel
+
+Return byte:  
+
+Bit7 | Bit6 | Bit5 | Bit4 | Bit3 | Bit2 | Bit1 | Bit0
+--- | --- | --- | --- | --- | --- | --- | ---
+0 | 0 | 0 | ID[4] | ID[3] | ID[2] | ID[1] | ID[0]
 
 ***
 
