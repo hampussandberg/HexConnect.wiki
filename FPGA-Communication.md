@@ -6,6 +6,8 @@ Byte: | 0 | 1 | 2 | 3 | _4_ | _5_ | _..._
 MOSI: | Command | Data | don't care | don't care | _don't care_ | _don't care_ | _..._
 MISO: | reserved | reserved | status | return byte 1 | _return byte 2_ | _return byte 3_ | _..._
 
+This means that sending a command that does not return anything will result in two bytes sent, while a command that will return data requires four bytes minimum to be sent.
+
 ### General Commands
 
 **0x00 - Status**  
