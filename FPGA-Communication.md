@@ -2,12 +2,18 @@
 To simplify the controller on the FPGA the command format below is used. This gives the FPGA the time it takes to transmit one byte to process the command and data.
 
 <p align="center">
-<a href="https://raw.githubusercontent.com/hampussandberg/HexConnect/master/Documentation/version-2/images/fpga/fpga-communication-command-format.png"><img src="https://raw.githubusercontent.com/hampussandberg/HexConnect/master/Documentation/version-2/images/fpga/fpga-communication-command-format.png" alt="Command Format"/></a>
+<a href="https://raw.githubusercontent.com/hampussandberg/HexConnect/master/Documentation/version-2/images/fpga/fpga-communication-command-format.png"><img src="https://raw.githubusercontent.com/hampussandberg/HexConnect/master/Documentation/version-2/images/fpga/fpga-communication-command-format.png" alt="Command format with returning data"/></a>
 <br/>
-<em>Command Format</em>
+<em>Command format with returning data</em>
 </p>
 
 This means that sending a command that does not return anything will result in two bytes sent, while a command that will return data requires four bytes minimum to be sent.
+
+<p align="center">
+<a href="https://raw.githubusercontent.com/hampussandberg/HexConnect/master/Documentation/version-2/images/fpga/fpga-communication-command-format-no-return.png"><img src="https://raw.githubusercontent.com/hampussandberg/HexConnect/master/Documentation/version-2/images/fpga/fpga-communication-command-format-no-return.png" alt="Command format without returning data"/></a>
+<br/>
+<em>Command format without returning data</em>
+</p>
 
 ### General Commands
 
