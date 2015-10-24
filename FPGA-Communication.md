@@ -1,10 +1,11 @@
 ### Command Format
 To simplify the controller on the FPGA the command format below is used. This gives the FPGA the time it takes to transmit one byte to process the command and data.
 
-Byte: | 0 | 1 | 2 | 3 | _4_ | _5_ | _..._
---- | --- | --- | --- | --- | --- | --- | ---
-MOSI: | Command | Data | don't care | don't care | _don't care_ | _don't care_ | _..._
-MISO: | reserved | reserved | status | return byte 1 | _return byte 2_ | _return byte 3_ | _..._
+<p align="center">
+<a href="https://raw.githubusercontent.com/hampussandberg/HexConnect/master/Documentation/version-2/images/fpga/fpga-communication-command-format.png"><img src="https://raw.githubusercontent.com/hampussandberg/HexConnect/master/Documentation/version-2/images/fpga/fpga-communication-command-format.png" alt="Command Format"/></a>
+<br/>
+<em>Command Format</em>
+</p>
 
 This means that sending a command that does not return anything will result in two bytes sent, while a command that will return data requires four bytes minimum to be sent.
 
