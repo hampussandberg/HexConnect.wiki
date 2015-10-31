@@ -30,7 +30,7 @@ Block | Sector | Page | Startaddress (Hex) | Content
 
 
 ### FPGA Bit File Header
-- Bit[0:3]: 32-bit number with the size of the bit file. This is checked before reading a bit file in memory to make sure it's a valid bit file.
+- Byte[0:3]: 32-bit number with the size of the bit file. This is checked before reading a bit file in memory to make sure it's a valid bit file.
 
 
 ***
