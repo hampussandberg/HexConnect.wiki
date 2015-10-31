@@ -70,6 +70,7 @@ _FPGA:_
 [FPGA PLL](https://github.com/hampussandberg/HexConnect/wiki/FPGA-PLL)  
 [FPGA ID Reader](https://github.com/hampussandberg/HexConnect/wiki/FPGA-ID Reader)  
 [FPGA LVDS](https://github.com/hampussandberg/HexConnect/wiki/FPGA-LVDS)  
+[FPGA Monitor](https://github.com/hampussandberg/HexConnect/wiki/FPGA-Monitor)  
 [Learning Quartus II](https://github.com/hampussandberg/HexConnect/wiki/Learning-Quartus-II)  
 
 
