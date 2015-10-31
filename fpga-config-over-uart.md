@@ -1,11 +1,11 @@
 ### Parameters
-- -p <serialPort> : Specifiy the serial port to use"
-- -n <bitFileNum> : Specifiy the position the bitfile should be saved"
-- -b <binFile> : Path to the bitfile"
-- -s <bitFileNum> : Start config of the specified bitfile"
-- -v : Verbose mode, i.e. display all information"
-- -l : List the available serial ports"
-- -h : Display this help"
+- -p <serialPort> : Specifiy the serial port to use
+- -n <bitFileNum> : Specifiy the position the bitfile should be saved
+- -b <binFile> : Path to the bitfile
+- -s <bitFileNum> : Start config of the specified bitfile
+- -v : Verbose mode, i.e. display all information
+- -l : List the available serial ports
+- -h : Display this help
 
 ### Examples
 
