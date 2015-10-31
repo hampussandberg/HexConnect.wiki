@@ -11,3 +11,6 @@
 
 - Start configuration using bit file at position 2:  
 ` python fpga-config-over-uart.py -p /dev/cu.usbserial-A800JCSE -s 2 `
+
+- Display the help:  
+` python fpga-config-over-uart.py -h `
