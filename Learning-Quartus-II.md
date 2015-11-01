@@ -23,4 +23,5 @@ After assigning all the signals in the design and compiling a Pin-Out file will 
 
 - Pins marked **GND+** should be connected to GND on the PCB
 
-
+### Bit concatenation
+If we have an output signal out[4..0] and want to assign this to an input in[7..0] we can't connect them directly as the width is not matching. In Quartus you can use a small trick to fix this. The signal that goes to the input can be named (0,0,0,out[4...0]) which will give the correct width with the top 3 bits set to 0.
