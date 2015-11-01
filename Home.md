@@ -50,6 +50,9 @@ Inspiration was also taken from the oscilloscope I have, a [Rigol DS1052E](http:
 The first revision of the Serial Monitor has been a success and clearly demonstrated both positive and negative parts of the design that will be addressed in [revision 2](https://github.com/hampussandberg/HexConnect/wiki/Revision-2-Mockup) which is currently worked on.
 
 ## Updates
+**2015-11-01:** Upgraded to Quartus II 15.0.2. Did not seem to be that much different, some speed improvements were mentioned. One nice thing I've noticed is that in the RTL Viewer the registers are now grouped together more logically. If you have an 8-bit register it will display it as a stack of register instead of spreading each bit out over the screen. It makes it look better and more similar to what I draw by hand.
+
+
 **2015-10-24:** After much hassle I've finally have an SPI slave running on the FPGA that is reliable. The problem I was having was that at random times the data read back from the FPGA would seem corrupt and would therefore mess up everything else. One big mistake was that I tried to implement the SPI slave so that it would process a byte and then immediately afterwards send the correct byte back. This proved to be too hard as we're only talking about half a SPI clock cycle to process the data and then make a decision about it. Therefore I relaxed the requirement and now the FPGA has eight SPI clock cycles to process the data and come up with a response.
 
 **2015-09-10:** A lot of work has been done on getting the FPGA configuration working. A python script ([fpga-config-over-uart](https://github.com/hampussandberg/HexConnect/wiki/fpga-config-over-uart)) makes it possible to send bit files over uart to the config MCU on the data processor board. This MCU writes the bit file to the correct place in the SPI Flash and can then transfer it to the FPGA at startup whenever a command to do it is received.
