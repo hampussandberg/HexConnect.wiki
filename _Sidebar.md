@@ -59,6 +59,7 @@ _Modules:_
 [1. GPIO Module](https://github.com/hampussandberg/HexConnect/wiki/GPIO-Module)  
 [3. CAN Module](https://github.com/hampussandberg/HexConnect/wiki/CAN-Module)  
 [5. RS-232 Module](https://github.com/hampussandberg/HexConnect/wiki/RS-232-Module)  
+[15. nRF24L01 Module](https://github.com/hampussandberg/HexConnect/wiki/nRF24L01-Module)  
 [Future Module Ideas](https://github.com/hampussandberg/HexConnect/wiki/Future-Module-Ideas)  
 _FPGA:_  
 [FPGA Main Blocks](https://github.com/hampussandberg/HexConnect/wiki/FPGA-Main-Blocks)  
