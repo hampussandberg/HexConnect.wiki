@@ -64,9 +64,10 @@ The following module IDs have been assigned. In the beginning I've chosen to tak
 
 ID | Module Name
 --- | ---
-1 | GPIO Module
-3 | CAN Module
-5 | RS-232 Module
+1 | [GPIO Module](https://github.com/hampussandberg/HexConnect/wiki/GPIO-Module)
+3 | [CAN Module](https://github.com/hampussandberg/HexConnect/wiki/CAN-Module)
+5 | [RS-232 Module](https://github.com/hampussandberg/HexConnect/wiki/RS-232-Module)
+15 | [nRF24L01 Module](https://github.com/hampussandberg/HexConnect/wiki/nRF24L01-Module)
 
 <p align="center">
 <em>Table 2. Assigned module IDs</em>
