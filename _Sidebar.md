@@ -39,6 +39,7 @@
 [LCD ER-TFT070-4](https://github.com/hampussandberg/HexConnect/wiki/LCD-ER_TFT070_4)  
 [LCD ER-TFTM070-5](https://github.com/hampussandberg/HexConnect/wiki/LCD-ER_TFTM070_5)  
 [LCD HY070CTP-HD](https://github.com/hampussandberg/HexConnect/wiki/LCD-HY070CTP-HD)  
+[LCD HY101CTP-HD](https://github.com/hampussandberg/HexConnect/wiki/LCD-HY101CTP-HD)  
 [LCD YL070MY01](https://github.com/hampussandberg/HexConnect/wiki/LCD-YL070MY01)  
 [Touch Controller](https://github.com/hampussandberg/HexConnect/wiki/Touch-Controller)  
 
