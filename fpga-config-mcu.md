@@ -26,6 +26,15 @@ Block | Sector | Page | Startaddress (Hex) | Content
 12 | 192 | 3072 | 0x000C0000 | FPGA Bit File 2 Header
 12 | 192 | 3073 | 0x000C0100 | FPGA Bit File 2 Data Start
 - | - | - | - | -
+18 | 288 | 4608 | 0x00120000 | FPGA Bit File 3 Header
+18 | 288 | 4609 | 0x00120100 | FPGA Bit File 3 Data Start
+- | - | - | - | -
+24 | 384 | 6144 | 0x00180000 | FPGA Bit File 4 Header
+24 | 384 | 6145 | 0x00180100 | FPGA Bit File 4 Data Start
+- | - | - | - | -
+30 | 480 | 7680 | 0x001E0000 | FPGA Bit File 5 Header
+30 | 480 | 7681 | 0x001E0100 | FPGA Bit File 5 Data Start
+- | - | - | - | -
 31 | 511 | 8192 | 0x00200000 | Last page on SPI Flash
 
 
