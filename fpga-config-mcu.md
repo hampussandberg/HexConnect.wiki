@@ -44,7 +44,7 @@ Block | Sector | Page | Startaddress (Hex) | Content
 
 
 ### UART1 Communication
-The UART1 can be used to write bit files to the SPI Flash or to configure the FPGA.
+The UART1 can be used to write bit files to the SPI Flash or to configure the FPGA. Baudrate: 115200
 
 **Command Structure:**
 
