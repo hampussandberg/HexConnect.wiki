@@ -38,6 +38,7 @@ Block | Sector | Page | Startaddress (Hex) | Content
 - Byte[71]: Hour of upload (unsigned: 0-23)
 - Byte[72]: Minute of upload (unsigned: 0-59)
 - Byte[73]: Second of upload (unsigned: 0-59)
+- Byte[74:89]: MD5 checksum of the bitfile
 
 
 ***
