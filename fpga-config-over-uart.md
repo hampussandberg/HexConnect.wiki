@@ -30,7 +30,10 @@ Windows: ` python fpga-config-over-uart.py -p COM3 -s 2 `
 
 - Read the bitfile headers:  
 Mac: ` python fpga-config-over-uart.py -p /dev/cu.usbserial-A800JCSE -r `  
-Windows: ` python fpga-config-over-uart.py -p COM3 -r `  
+Windows: ` python fpga-config-over-uart.py -p COM3 -r ` 
+
+- List available serial ports:  
+Mac/Windows: ` python fpga-config-over-uart.py -l `  
 
 - Display the help:  
 Mac/Windows: ` python fpga-config-over-uart.py -h `  
