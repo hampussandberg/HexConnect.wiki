@@ -50,6 +50,8 @@ Inspiration was also taken from the oscilloscope I have, a [Rigol DS1052E](http:
 The first revision of the Serial Monitor has been a success and clearly demonstrated both positive and negative parts of the design that will be addressed in [revision 2](https://github.com/hampussandberg/HexConnect/wiki/Revision-2-Mockup) which is currently worked on.
 
 ## Updates
+**2015-11-28:** Added more functionality to the [fpga-config-over-uart](https://github.com/hampussandberg/HexConnect/wiki/fpga-config-over-uart) software. As can be seen in the memory map for the [fpga-config-mcu](https://github.com/hampussandberg/HexConnect/wiki/fpga-config-mcu) the bit file header now contains more information than just the size of the file. The added information is filename, modification date and a MD5 checksum.
+
 **2015-11-01:** Upgraded to Quartus II 15.0.2. Did not seem to be that much different, some speed improvements were mentioned. One nice thing I've noticed is that in the RTL Viewer the registers are now grouped together more logically. If you have an 8-bit register it will display it as a stack of register instead of spreading each bit out over the screen. It makes it look better and more similar to what I draw by hand.
 
 
