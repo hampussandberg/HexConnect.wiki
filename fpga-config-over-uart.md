@@ -1,3 +1,5 @@
+**FILES:** [fpga-config-mcu](https://github.com/hampussandberg/HexConnect/tree/master/Software/version-2/fpga-config-over-uart)
+
 ### Parameters
 - -p \<serialPort\> : Specifiy the serial port to use
 - -n \<bitFileNum\> : Specifiy the position the bitfile should be saved
