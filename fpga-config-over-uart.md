@@ -17,13 +17,16 @@
 ` python fpga-config-over-uart.py -p /dev/cu.usbserial-A800JCSE -n 2 -b test-uncompressed.rbf `
 
 - Start configuration using bit file at position 1:  
-` python fpga-config-over-uart.py -p /dev/cu.usbserial-A800JCSE -s 1 `
+Mac: ` python fpga-config-over-uart.py -p /dev/cu.usbserial-A800JCSE -s 1 `  
+Windows: ` python fpga-config-over-uart.py -p COM3 -s 1 `  
 
 - Start configuration using bit file at position 2:  
-` python fpga-config-over-uart.py -p /dev/cu.usbserial-A800JCSE -s 2 `
+Mac: ` python fpga-config-over-uart.py -p /dev/cu.usbserial-A800JCSE -s 2 `  
+Windows: ` python fpga-config-over-uart.py -p COM3 -s 2 `  
 
-- Read the bitfile headers:
-` python fpga-config-over-uart.py -p /dev/cu.usbserial-A800JCSE -r `
+- Read the bitfile headers:  
+Mac: ` python fpga-config-over-uart.py -p /dev/cu.usbserial-A800JCSE -r `  
+Windows: ` python fpga-config-over-uart.py -p COM3 -r `  
 
 - Display the help:  
 ` python fpga-config-over-uart.py -h `
