@@ -11,10 +11,12 @@
 ### Examples
 
 - Write the bit file "test-compressed.rbf" to position 1:  
-` python fpga-config-over-uart.py -p /dev/cu.usbserial-A800JCSE -n 1 -b test-compressed.rbf `
+Mac: ` python fpga-config-over-uart.py -p /dev/cu.usbserial-A800JCSE -n 1 -b test-compressed.rbf `  
+Windows: ` python fpga-config-over-uart.py -p COM3 -n 1 -b test-compressed.rbf `  
 
 - Write the bit file "test-uncompressed.rbf" to position 2:  
-` python fpga-config-over-uart.py -p /dev/cu.usbserial-A800JCSE -n 2 -b test-uncompressed.rbf `
+Mac: ` python fpga-config-over-uart.py -p /dev/cu.usbserial-A800JCSE -n 2 -b test-uncompressed.rbf `  
+Windows: ` python fpga-config-over-uart.py -p COM3 -n 2 -b test-uncompressed.rbf `  
 
 - Start configuration using bit file at position 1:  
 Mac: ` python fpga-config-over-uart.py -p /dev/cu.usbserial-A800JCSE -s 1 `  
@@ -29,4 +31,4 @@ Mac: ` python fpga-config-over-uart.py -p /dev/cu.usbserial-A800JCSE -r `
 Windows: ` python fpga-config-over-uart.py -p COM3 -r `  
 
 - Display the help:  
-` python fpga-config-over-uart.py -h `
+Mac/Windows: ` python fpga-config-over-uart.py -h `  
