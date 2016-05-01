@@ -1,7 +1,7 @@
 ## Background Info
 The whole project started when I was searching on eBay after TFT LCDs with capacitive touch and found a company called [BuyDisplay](http://www.buydisplay.com/) with a lot of different displays for sale. They had two 7-inch displays with a capacitive touch panel as an option and I choose the one using the RA8875 controller, [link to the display](http://www.buydisplay.com/default/7-inch-lcd-module-capacitive-touch-screen-panel-i2c-spi-serial). They also have one with the SSD1963 controller but I didn't see that one before my order was placed, [link to the SSD1963 display](http://www.buydisplay.com/default/7-tft-screen-touch-lcd-display-module-w-ssd1963-controller-board-mcu).
 ### Shipping info
-I placed an order for one display on april 27 and received it on may 26 and it was sent from the BuyDisplay on may 7. Worth to note is that I chose the cheapest shipping they had but they offer faster shipping which is probably better to choose of one were to order more than one display at the same time.
+I placed an order for one display on april 27 and received it on may 26 and it was sent from the BuyDisplay on may 7. Worth to note is that I picked the cheapest shipping they had, but they also offer faster shipping which probably is better to choose if you order more than one display at the same time.
 ### Images
 Here are some images of the display I received:
 <p align="center">
