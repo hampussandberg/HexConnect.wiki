@@ -41,12 +41,12 @@ Block | Sector | Page | Startaddress (Hex) | Content
 ### FPGA Bit File Header
 - Byte[0:3]: 32-bit number with the size of the bit file. This is checked before reading a bit file in memory to make sure it's a valid bit file.
 - Byte[4:67]: 64-bytes of filename as ASCII characters
-- Byte[68]: Year of upload (unsigned: 0-99)
-- Byte[69]: Month of upload (unsigned: 0-12)
-- Byte[70]: Day of upload (unsigned: 0-31)
-- Byte[71]: Hour of upload (unsigned: 0-23)
-- Byte[72]: Minute of upload (unsigned: 0-59)
-- Byte[73]: Second of upload (unsigned: 0-59)
+- Byte[68]: Year of bitfile modification (unsigned: 0-99)
+- Byte[69]: Month of bitfile modification (unsigned: 0-12)
+- Byte[70]: Day of bitfile modification (unsigned: 0-31)
+- Byte[71]: Hour of bitfile modification (unsigned: 0-23)
+- Byte[72]: Minute of bitfile modification (unsigned: 0-59)
+- Byte[73]: Second of bitfile modification (unsigned: 0-59)
 - Byte[74:89]: MD5 checksum of the bitfile
 
 
